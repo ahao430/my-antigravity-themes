@@ -191,6 +191,19 @@
       "tags": ["游戏", "海边", "治愈"],
       "themeFile": "themes/doax-misaki.json",
       "logo": "assets/logo.svg"
+    },
+    {
+      "id": "quints-miku-nakano",
+      "pluginName": "quints-miku-nakano-theme",
+      "pluginDir": "plugins/quints-miku-nakano-theme",
+      "title": "中野三玖",
+      "englishTitle": "Miku Nakano",
+      "series": "五等分的花嫁",
+      "tagline": "静谧深海蓝 × 晴蓝耳机 × 抹茶薄荷",
+      "description": "深海蓝菜单搭配标志性晴蓝无线耳机主色与抹茶薄荷代码高亮，营造温柔沉静的星夜学习氛围。",
+      "tags": ["角色", "治愈", "校园"],
+      "themeFile": "themes/quints-miku-nakano.json",
+      "logo": "assets/logo.svg"
     }
   ]
 }

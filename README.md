@@ -2,7 +2,7 @@
 
 [![GitHub Pages](https://img.shields.io/badge/Live_Preview-GitHub_Pages-39c5bb?style=flat-square)](https://ahao430.github.io/my-antigravity-themes/)
 [![Architecture](https://img.shields.io/badge/Architecture-Multi--Plugin_Monorepo-7ec4ff?style=flat-square)](#目录结构)
-[![Themes](https://img.shields.io/badge/Themes-14_Dark_Anime-f497ba?style=flat-square)](#主题一览)
+[![Themes](https://img.shields.io/badge/Themes-15_Dark_Anime-f497ba?style=flat-square)](#主题一览)
 
 面向 **Antigravity** 的深色二次元主题仓库（**方案 B：多插件 Monorepo**）。
 
@@ -30,6 +30,7 @@
 | <img src="plugins/kof-mai-shiranui-theme/assets/home-wallpaper.jpg" width="190" alt="不知火舞"> | **不知火舞** | `kof-mai-shiranui-theme` | 拳皇 | 绯红 `#261518` · 朱红 `#ff6e66` · 火焰琥珀 `#ffcb70` |
 | <img src="plugins/kof-athena-asamiya-theme/assets/home-wallpaper.jpg" width="190" alt="麻宫雅典娜"> | **麻宫雅典娜** | `kof-athena-asamiya-theme` | 拳皇 | 星夜紫 `#1c1736` · 超能幻紫 `#d98cff` · 星光青 `#8be6ff` |
 | <img src="plugins/doax-misaki-theme/assets/home-wallpaper.jpg" width="190" alt="海咲"> | **海咲** | `doax-misaki-theme` | 死或生沙滩排球 | 深海蓝 `#132333` · 珊瑚橘 `#ff9c7a` · 海浪青 `#74ebe5` |
+| <img src="plugins/quints-miku-nakano-theme/assets/home-wallpaper.jpg" width="190" alt="中野三玖"> | **中野三玖** | `quints-miku-nakano-theme` | 五等分的花嫁 | 深海蓝 `#132036` · 晴蓝 `#6cb8ff` · 抹茶薄荷 `#85ebc0` |
 
 ---
 
@@ -112,7 +113,8 @@ my-antigravity-themes/
 │   ├── kof-shermie-theme/
 │   ├── kof-mai-shiranui-theme/
 │   ├── kof-athena-asamiya-theme/
-│   └── doax-misaki-theme/
+│   ├── doax-misaki-theme/
+│   └── quints-miku-nakano-theme/
 ├── scripts/
 │   ├── install.sh                 # macOS / Linux 安装、更新、卸载脚本
 │   └── install.ps1                # Windows PowerShell 安装、卸载脚本

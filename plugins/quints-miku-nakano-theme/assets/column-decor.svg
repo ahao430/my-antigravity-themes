@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6cb8ff" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#6cb8ff" stop-opacity="0.26"/>
+      <stop offset="56%" stop-color="#85ebc0" stop-opacity="0.20"/>
+      <stop offset="86%" stop-color="#6cb8ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6cb8ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowMatcha" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#85ebc0" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#85ebc0" stop-opacity="0.20"/>
+      <stop offset="58%" stop-color="#6cb8ff" stop-opacity="0.24"/>
+      <stop offset="86%" stop-color="#85ebc0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#85ebc0" stop-opacity="0"/>
+    </linearGradient>
+    <g id="tri">
+      <polygon points="0,-7 6.5,5.5 -6.5,5.5" fill="none" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <style>
+      .miku-a { animation: mikuGlow 6.4s ease-in-out infinite; }
+      .miku-b { animation: mikuGlow 8.2s ease-in-out infinite 2s; }
+      @keyframes mikuGlow {
+        0%, 100% { opacity: 0.24; }
+        50% { opacity: 0.56; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .miku-a, .miku-b { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Vertical edge hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="1.5" y="0" width="1.8" height="1000" fill="url(#leftGlowBlue)"/>
+  <rect x="956.7" y="0" width="1.8" height="1000" fill="url(#rightGlowMatcha)"/>
+
+  <!-- Left margin headphone triangles, soundwave arcs & matcha motes (x <= 54) -->
+  <use href="#tri" class="miku-a" transform="translate(26, 138)" stroke="#6cb8ff" stroke-opacity="0.44"/>
+  <path d="M8 290 C28 330 10 374 26 416" fill="none" stroke="#85ebc0" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.32"/>
+  <circle class="miku-b" cx="22" cy="566" r="2.2" fill="#85ebc0" fill-opacity="0.48"/>
+  <use href="#tri" class="miku-b" transform="translate(30, 742) rotate(180) scale(0.9)" stroke="#85ebc0" stroke-opacity="0.38"/>
+  <circle class="miku-a" cx="24" cy="906" r="2.0" fill="#6cb8ff" fill-opacity="0.44"/>
+
+  <!-- Right margin headphone triangles, soundwave arcs & matcha motes (x >= 906) -->
+  <circle class="miku-b" cx="932" cy="118" r="2.1" fill="#6cb8ff" fill-opacity="0.46"/>
+  <use href="#tri" class="miku-a" transform="translate(932, 304) scale(0.95)" stroke="#85ebc0" stroke-opacity="0.40"/>
+  <path d="M952 468 C932 510 948 554 930 598" fill="none" stroke="#6cb8ff" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.30"/>
+  <circle class="miku-a" cx="936" cy="756" r="2.2" fill="#85ebc0" fill-opacity="0.46"/>
+  <use href="#tri" class="miku-b" transform="translate(928, 902) rotate(180) scale(0.9)" stroke="#6cb8ff" stroke-opacity="0.40"/>
+</svg>
