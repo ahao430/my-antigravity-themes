@@ -1,0 +1,62 @@
+{
+  "id": "kof-shermie",
+  "label": "夏尔米 (KOF Shermie)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#16101c",
+    "foreground": "#f7eff4",
+    "primary": "#f57aa6",
+    "primaryForeground": "#1d0b14",
+    "codeForeground": "#cbb8ff",
+    "sidebar": "#211629",
+    "card": "#2b1c36",
+    "homeGlow": "#f57aa638",
+    "border": "#f57aa638",
+    "cardBorder": "#f57aa661",
+    "link": "#7ed4ff",
+    "success": "#7de6be",
+    "warning": "#ffd07a",
+    "error": "#ff788e",
+    "sidebarStrong": "#191020",
+    "cardStrong": "#342242",
+    "borderStrong": "#f57aa654",
+    "cardBorderStrong": "#f57aa685"
+  },
+  "syntax": {
+    "comment": "#aa95ba",
+    "punctuation": "#c3b0d4",
+    "property": "#8cdbff",
+    "deleted": "#ff788e",
+    "inserted": "#7de6be",
+    "tag": "#f57aa6",
+    "constant": "#cbb8ff",
+    "number": "#ffd07a",
+    "string": "#98edc9",
+    "attrName": "#ffd07a",
+    "builtin": "#7ee3eb",
+    "operator": "#f57aa6",
+    "variable": "#f7eff4",
+    "attrValue": "#98edc9",
+    "keyword": "#f78ab1",
+    "function": "#7ed4ff",
+    "className": "#ffe09e",
+    "regex": "#cbb8ff"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

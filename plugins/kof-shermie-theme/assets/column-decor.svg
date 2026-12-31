@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowRose" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f57aa6" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#f57aa6" stop-opacity="0.26"/>
+      <stop offset="56%" stop-color="#cbb8ff" stop-opacity="0.20"/>
+      <stop offset="84%" stop-color="#7ed4ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f57aa6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowBolt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7ed4ff" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#cbb8ff" stop-opacity="0.20"/>
+      <stop offset="56%" stop-color="#f57aa6" stop-opacity="0.24"/>
+      <stop offset="86%" stop-color="#7ed4ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7ed4ff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="rosePetal">
+      <path d="M0 -8 C-5 -6 -6 2 0 8 C6 2 5 -6 0 -8 Z"/>
+    </g>
+    <g id="spark">
+      <path d="M0 -7 L1.6 -1.6 L7 0 L1.6 1.6 L0 7 L-1.6 1.6 L-7 0 L-1.6 -1.6 Z"/>
+    </g>
+    <style>
+      .zap-a { animation: zap 5.6s ease-in-out infinite; }
+      .zap-b { animation: zap 7.4s ease-in-out infinite 1.8s; }
+      @keyframes zap {
+        0%, 100% { opacity: 0.22; }
+        50% { opacity: 0.56; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .zap-a, .zap-b { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Vertical edge hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="1.5" y="0" width="1.8" height="1000" fill="url(#leftGlowRose)"/>
+  <rect x="956.7" y="0" width="1.8" height="1000" fill="url(#rightGlowBolt)"/>
+
+  <!-- Left margin minimalist jagged lightning arcs, petals & sparks (x <= 54) -->
+  <polyline class="zap-a" points="24,140 16,174 28,186 18,224" fill="none" stroke="#7ed4ff" stroke-width="1.8" stroke-linejoin="round" stroke-opacity="0.44"/>
+  <use href="#rosePetal" transform="translate(34, 340) rotate(26) scale(0.95)" fill="#f57aa6" fill-opacity="0.38"/>
+  <use href="#spark" class="zap-b" transform="translate(22, 518) scale(0.85)" fill="#cbb8ff" fill-opacity="0.48"/>
+  <polyline class="zap-b" points="30,660 20,694 32,708 22,742" fill="none" stroke="#cbb8ff" stroke-width="1.6" stroke-linejoin="round" stroke-opacity="0.40"/>
+  <use href="#rosePetal" transform="translate(28, 868) rotate(-22) scale(0.9)" fill="#f57aa6" fill-opacity="0.34"/>
+
+  <!-- Right margin minimalist jagged lightning arcs, petals & sparks (x >= 906) -->
+  <use href="#spark" class="zap-a" transform="translate(932, 118) scale(0.85)" fill="#7ed4ff" fill-opacity="0.48"/>
+  <polyline class="zap-b" points="936,246 926,282 938,296 928,332" fill="none" stroke="#cbb8ff" stroke-width="1.8" stroke-linejoin="round" stroke-opacity="0.42"/>
+  <use href="#rosePetal" transform="translate(924, 496) rotate(-30) scale(0.95)" fill="#f57aa6" fill-opacity="0.36"/>
+  <polyline class="zap-a" points="930,680 940,714 928,728 938,764" fill="none" stroke="#7ed4ff" stroke-width="1.6" stroke-linejoin="round" stroke-opacity="0.42"/>
+  <use href="#spark" class="zap-b" transform="translate(930, 898) scale(0.8)" fill="#f57aa6" fill-opacity="0.44"/>
+</svg>

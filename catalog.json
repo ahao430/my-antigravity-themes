@@ -139,6 +139,19 @@
       "tags": ["经典", "热血", "运动"],
       "themeFile": "themes/slam-dunk.json",
       "logo": "assets/logo.svg"
+    },
+    {
+      "id": "kof-shermie",
+      "pluginName": "kof-shermie-theme",
+      "pluginDir": "plugins/kof-shermie-theme",
+      "title": "夏尔米",
+      "englishTitle": "KOF Shermie",
+      "series": "拳皇",
+      "tagline": "暗夜酒红紫 × 玫红 × 大蛇雷电",
+      "description": "暗夜酒红紫菜单搭配玫红主色与淡紫/电蓝雷光代码高亮，标志性遮眼酒红长发与巴黎暮色雷电氛围。",
+      "tags": ["经典", "格斗", "雷电"],
+      "themeFile": "themes/kof-shermie.json",
+      "logo": "assets/logo.svg"
     }
   ]
 }

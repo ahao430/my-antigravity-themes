@@ -2,7 +2,7 @@
 
 [![GitHub Pages](https://img.shields.io/badge/Live_Preview-GitHub_Pages-39c5bb?style=flat-square)](https://ahao430.github.io/my-antigravity-themes/)
 [![Architecture](https://img.shields.io/badge/Architecture-Multi--Plugin_Monorepo-7ec4ff?style=flat-square)](#目录结构)
-[![Themes](https://img.shields.io/badge/Themes-10_Dark_Anime-f497ba?style=flat-square)](#主题一览)
+[![Themes](https://img.shields.io/badge/Themes-11_Dark_Anime-f497ba?style=flat-square)](#主题一览)
 
 面向 **Antigravity** 的深色二次元主题仓库（**方案 B：多插件 Monorepo**）。
 
@@ -26,6 +26,7 @@
 | <img src="plugins/dragon-ball-theme/assets/home-wallpaper.jpg" width="190" alt="龙珠"> | **龙珠** | `dragon-ball-theme` | 七龙珠 | 黑曜 `#211913` · 龟派橙 `#ff9b3d` · 金焰 `#ffd95c` |
 | <img src="plugins/crayon-shinchan-theme/assets/home-wallpaper.jpg" width="190" alt="蜡笔小新"> | **蜡笔小新** | `crayon-shinchan-theme` | 蜡笔小新 | 睡衣青绿 `#162628` · 蜡笔黄 `#ffd452` · 珊瑚红 `#ff7d7d` |
 | <img src="plugins/slam-dunk-theme/assets/home-wallpaper.jpg" width="190" alt="灌篮高手"> | **灌篮高手** | `slam-dunk-theme` | 灌篮高手 | 暗炭 `#25171a` · 湘北红 `#ff6b70` · 落日橙 `#ffb85c` |
+| <img src="plugins/kof-shermie-theme/assets/home-wallpaper.jpg" width="190" alt="夏尔米"> | **夏尔米** | `kof-shermie-theme` | 拳皇 | 酒红紫 `#211629` · 玫红 `#f57aa6` · 雷电紫 `#cbb8ff` |
 
 ---
 
@@ -104,7 +105,8 @@ my-antigravity-themes/
 │   ├── eva-unit01-theme/
 │   ├── dragon-ball-theme/
 │   ├── crayon-shinchan-theme/
-│   └── slam-dunk-theme/
+│   ├── slam-dunk-theme/
+│   └── kof-shermie-theme/
 ├── scripts/
 │   ├── install.sh                 # macOS / Linux 安装、更新、卸载脚本
 │   └── install.ps1                # Windows PowerShell 安装、卸载脚本
