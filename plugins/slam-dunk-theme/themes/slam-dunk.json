@@ -1,0 +1,62 @@
+{
+  "id": "slam-dunk",
+  "label": "灌篮高手 (Slam Dunk)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1a1214",
+    "foreground": "#f7f1f0",
+    "primary": "#ff6b70",
+    "primaryForeground": "#1f090b",
+    "codeForeground": "#ffa870",
+    "sidebar": "#25171a",
+    "card": "#301d21",
+    "homeGlow": "#ff6b7038",
+    "border": "#ff6b7038",
+    "cardBorder": "#ff6b7061",
+    "link": "#7ccbff",
+    "success": "#84e3b0",
+    "warning": "#ffb85c",
+    "error": "#ff6b70",
+    "sidebarStrong": "#1d1214",
+    "cardStrong": "#3c2429",
+    "borderStrong": "#ff6b7054",
+    "cardBorderStrong": "#ff6b7085"
+  },
+  "syntax": {
+    "comment": "#b5969b",
+    "punctuation": "#cfaeb4",
+    "property": "#8cd3ff",
+    "deleted": "#ff6b70",
+    "inserted": "#84e3b0",
+    "tag": "#ff7a7e",
+    "constant": "#d8b2ff",
+    "number": "#ffb85c",
+    "string": "#9be8be",
+    "attrName": "#ffb85c",
+    "builtin": "#7ce0e8",
+    "operator": "#ff878b",
+    "variable": "#f7f1f0",
+    "attrValue": "#9be8be",
+    "keyword": "#ff7a7e",
+    "function": "#7ccbff",
+    "className": "#ffd28a",
+    "regex": "#ffa870"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 0.82
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

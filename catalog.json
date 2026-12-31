@@ -87,6 +87,58 @@
       "tags": ["番剧", "音乐", "温暖"],
       "themeFile": "themes/nodame-cantabile.json",
       "logo": "assets/logo.svg"
+    },
+    {
+      "id": "eva-unit01",
+      "pluginName": "eva-unit01-theme",
+      "pluginDir": "plugins/eva-unit01-theme",
+      "title": "EVA 初号机",
+      "englishTitle": "EVA Unit-01",
+      "series": "新世纪福音战士",
+      "tagline": "深紫装甲 × 荧光初号机绿 × 力场橙",
+      "description": "第 3 新东京市午夜深紫菜单搭配荧光初号机绿高亮与八边形 A.T. Field 力场橙光描边，锐利极具辨识度。",
+      "tags": ["经典", "机甲", "科技感"],
+      "themeFile": "themes/eva-unit01.json",
+      "logo": "assets/logo.svg"
+    },
+    {
+      "id": "dragon-ball",
+      "pluginName": "dragon-ball-theme",
+      "pluginDir": "plugins/dragon-ball-theme",
+      "title": "龙珠",
+      "englishTitle": "Dragon Ball",
+      "series": "七龙珠",
+      "tagline": "星夜黑曜 × 龟派橙金 × 赛亚金焰",
+      "description": "黑曜星夜深底配龟派橙金菜单、赛亚人金焰代码与电蓝链接，点缀四星球与金色气焰微光。",
+      "tags": ["经典", "热血", "温暖"],
+      "themeFile": "themes/dragon-ball.json",
+      "logo": "assets/logo.svg"
+    },
+    {
+      "id": "crayon-shinchan",
+      "pluginName": "crayon-shinchan-theme",
+      "pluginDir": "plugins/crayon-shinchan-theme",
+      "title": "蜡笔小新",
+      "englishTitle": "Crayon Shin-chan",
+      "series": "蜡笔小新",
+      "tagline": "睡衣青绿 × 蜡笔暖黄 × 珊瑚红",
+      "description": "经典睡衣青绿夜色基底搭配蜡笔暖黄主色、小白弯月与睡衣几何涂鸦，童趣柔和且护眼清晰。",
+      "tags": ["经典", "治愈", "日常"],
+      "themeFile": "themes/crayon-shinchan.json",
+      "logo": "assets/logo.svg"
+    },
+    {
+      "id": "slam-dunk",
+      "pluginName": "slam-dunk-theme",
+      "pluginDir": "plugins/slam-dunk-theme",
+      "title": "灌篮高手",
+      "englishTitle": "Slam Dunk",
+      "series": "灌篮高手",
+      "tagline": "暗炭球场 × 湘北绯红 × 落日橙金",
+      "description": "湘北绯红与暗炭深底搭配落日橙金和湘南晴空蓝，点缀镰仓平交道信号灯与暮色篮框剪影。",
+      "tags": ["经典", "热血", "运动"],
+      "themeFile": "themes/slam-dunk.json",
+      "logo": "assets/logo.svg"
     }
   ]
 }

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7ef25a" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#7ef25a" stop-opacity="0.26"/>
+      <stop offset="56%" stop-color="#ffa447" stop-opacity="0.18"/>
+      <stop offset="84%" stop-color="#7ef25a" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7ef25a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowAmber" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffa447" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#ffa447" stop-opacity="0.20"/>
+      <stop offset="58%" stop-color="#7ef25a" stop-opacity="0.26"/>
+      <stop offset="86%" stop-color="#d6a8ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffa447" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftMist" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7ef25a" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#7ef25a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightMist" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ffa447" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffa447" stop-opacity="0"/>
+    </linearGradient>
+    <g id="atOct">
+      <polygon points="-6,-14 6,-14 14,-6 14,6 6,14 -6,14 -14,6 -14,-6" fill="none" stroke-width="1.5"/>
+      <polygon points="-3.5,-8.5 3.5,-8.5 8.5,-3.5 8.5,3.5 3.5,8.5 -3.5,8.5 -8.5,3.5 -8.5,-3.5" fill="none" stroke-width="1"/>
+    </g>
+    <style>
+      .sync-a { animation: syncPulse 5.6s ease-in-out infinite; }
+      .sync-b { animation: syncPulse 7.2s ease-in-out infinite 1.8s; }
+      @keyframes syncPulse {
+        0%, 100% { opacity: 0.22; }
+        50% { opacity: 0.54; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sync-a, .sync-b { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer mist & vertical hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="0" y="0" width="38" height="1000" fill="url(#leftMist)"/>
+  <rect x="922" y="0" width="38" height="1000" fill="url(#rightMist)"/>
+  <rect x="1.5" y="0" width="1.8" height="1000" fill="url(#leftGlowGreen)"/>
+  <rect x="956.7" y="0" width="1.8" height="1000" fill="url(#rightGlowAmber)"/>
+
+  <!-- Telemetry ruler ticks along outer left (x = 8..22) -->
+  <g fill="#7ef25a" fill-opacity="0.30">
+    <rect x="8" y="180" width="14" height="2"/>
+    <rect x="8" y="192" width="8" height="2"/>
+    <rect x="8" y="204" width="12" height="2"/>
+    <rect x="8" y="216" width="8" height="2" fill="#ffa447"/>
+    <rect x="8" y="228" width="16" height="2"/>
+    <rect x="8" y="720" width="16" height="2"/>
+    <rect x="8" y="732" width="9" height="2" fill="#ffa447"/>
+    <rect x="8" y="744" width="13" height="2"/>
+    <rect x="8" y="756" width="8" height="2"/>
+  </g>
+
+  <!-- Telemetry ruler ticks along outer right (x = 936..952) -->
+  <g fill="#ffa447" fill-opacity="0.30">
+    <rect x="938" y="290" width="14" height="2"/>
+    <rect x="944" y="302" width="8" height="2" fill="#7ef25a"/>
+    <rect x="940" y="314" width="12" height="2"/>
+    <rect x="936" y="326" width="16" height="2"/>
+    <rect x="938" y="810" width="14" height="2" fill="#7ef25a"/>
+    <rect x="944" y="822" width="8" height="2"/>
+    <rect x="940" y="834" width="12" height="2"/>
+  </g>
+
+  <!-- Octagonal A.T. Field frames & pulsing sync pips -->
+  <use href="#atOct" class="sync-a" transform="translate(30, 118)" stroke="#ffa447" stroke-opacity="0.40"/>
+  <use href="#atOct" class="sync-b" transform="translate(28, 520) scale(0.85)" stroke="#7ef25a" stroke-opacity="0.36"/>
+  <use href="#atOct" class="sync-a" transform="translate(32, 872) scale(0.9)" stroke="#ffa447" stroke-opacity="0.38"/>
+
+  <use href="#atOct" class="sync-b" transform="translate(930, 148) scale(0.9)" stroke="#7ef25a" stroke-opacity="0.38"/>
+  <use href="#atOct" class="sync-a" transform="translate(932, 478) scale(0.85)" stroke="#ffa447" stroke-opacity="0.40"/>
+  <use href="#atOct" class="sync-b" transform="translate(928, 902)" stroke="#7ef25a" stroke-opacity="0.36"/>
+
+  <!-- Small sync indicator squares -->
+  <rect class="sync-b" x="22" y="346" width="5" height="5" fill="#7ef25a" fill-opacity="0.46"/>
+  <rect class="sync-a" x="934" y="646" width="5" height="5" fill="#ffa447" fill-opacity="0.46"/>
+</svg>

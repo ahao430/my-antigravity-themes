@@ -1,0 +1,62 @@
+{
+  "id": "dragon-ball",
+  "label": "龙珠 (Dragon Ball)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#16120f",
+    "foreground": "#f8f2ea",
+    "primary": "#ff9b3d",
+    "primaryForeground": "#1f1105",
+    "codeForeground": "#ffd95c",
+    "sidebar": "#211913",
+    "card": "#2b2017",
+    "homeGlow": "#ff9b3d38",
+    "border": "#ff9b3d38",
+    "cardBorder": "#ff9b3d61",
+    "link": "#6cd8ff",
+    "success": "#7ee6a8",
+    "warning": "#ffd95c",
+    "error": "#ff7676",
+    "sidebarStrong": "#19130e",
+    "cardStrong": "#36281d",
+    "borderStrong": "#ff9b3d54",
+    "cardBorderStrong": "#ff9b3d85"
+  },
+  "syntax": {
+    "comment": "#b09c8a",
+    "punctuation": "#ccb9a8",
+    "property": "#80e0ff",
+    "deleted": "#ff7676",
+    "inserted": "#7ee6a8",
+    "tag": "#ff9b3d",
+    "constant": "#d6b0ff",
+    "number": "#ffd95c",
+    "string": "#9be8b8",
+    "attrName": "#ffd95c",
+    "builtin": "#6cd8ff",
+    "operator": "#ff9b3d",
+    "variable": "#f8f2ea",
+    "attrValue": "#9be8b8",
+    "keyword": "#ff9b3d",
+    "function": "#6cd8ff",
+    "className": "#ffe484",
+    "regex": "#ff8e70"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 0.82
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

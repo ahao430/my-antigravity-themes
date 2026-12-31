@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b70" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#ff6b70" stop-opacity="0.26"/>
+      <stop offset="58%" stop-color="#ffb85c" stop-opacity="0.18"/>
+      <stop offset="86%" stop-color="#ff6b70" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#ff6b70" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowSunset" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffb85c" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#7ccbff" stop-opacity="0.16"/>
+      <stop offset="56%" stop-color="#ff6b70" stop-opacity="0.24"/>
+      <stop offset="86%" stop-color="#ffb85c" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffb85c" stop-opacity="0"/>
+    </linearGradient>
+    <g id="ember">
+      <circle cx="0" cy="0" r="2.4"/>
+    </g>
+    <style>
+      .em-a { animation: emPulse 5.4s ease-in-out infinite; }
+      .em-b { animation: emPulse 7.4s ease-in-out infinite 1.7s; }
+      @keyframes emPulse {
+        0%, 100% { opacity: 0.24; }
+        50% { opacity: 0.56; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .em-a, .em-b { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Vertical edge hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="1.5" y="0" width="1.8" height="1000" fill="url(#leftGlowRed)"/>
+  <rect x="956.7" y="0" width="1.8" height="1000" fill="url(#rightGlowSunset)"/>
+
+  <!-- Left margin diagonal Shohoku jersey stripes & court arc ticks (x <= 48) -->
+  <g stroke="#ff6b70" stroke-opacity="0.34" stroke-width="2.5" stroke-linecap="round">
+    <line x1="10" y1="210" x2="28" y2="192"/>
+    <line x1="10" y1="224" x2="28" y2="206" stroke="#f7f1f0" stroke-opacity="0.26"/>
+    <line x1="10" y1="238" x2="28" y2="220"/>
+  </g>
+  <path d="M0 490 A42 42 0 0 1 42 532 A42 42 0 0 1 0 574" fill="none" stroke="#ff6b70" stroke-opacity="0.26" stroke-width="1.6"/>
+  <g stroke="#ffb85c" stroke-opacity="0.32" stroke-width="2.5" stroke-linecap="round">
+    <line x1="10" y1="780" x2="28" y2="762"/>
+    <line x1="10" y1="794" x2="28" y2="776"/>
+  </g>
+
+  <!-- Right margin diagonal Shohoku jersey stripes & court arc ticks (x >= 912) -->
+  <g stroke="#ff6b70" stroke-opacity="0.34" stroke-width="2.5" stroke-linecap="round">
+    <line x1="932" y1="292" x2="950" y2="274"/>
+    <line x1="932" y1="306" x2="950" y2="288" stroke="#f7f1f0" stroke-opacity="0.26"/>
+    <line x1="932" y1="320" x2="950" y2="302"/>
+  </g>
+  <path d="M960 560 A42 42 0 0 0 918 602 A42 42 0 0 0 960 644" fill="none" stroke="#ffb85c" stroke-opacity="0.26" stroke-width="1.6"/>
+
+  <!-- Glowing embers along far edges -->
+  <use href="#ember" class="em-a" transform="translate(24, 98)" fill="#ff6b70" fill-opacity="0.48"/>
+  <use href="#ember" class="em-b" transform="translate(36, 368)" fill="#ffb85c" fill-opacity="0.44"/>
+  <use href="#ember" class="em-a" transform="translate(20, 672)" fill="#7ccbff" fill-opacity="0.40"/>
+  <use href="#ember" class="em-b" transform="translate(32, 912)" fill="#ff6b70" fill-opacity="0.46"/>
+
+  <use href="#ember" class="em-b" transform="translate(936, 118)" fill="#7ccbff" fill-opacity="0.44"/>
+  <use href="#ember" class="em-a" transform="translate(926, 448)" fill="#ff6b70" fill-opacity="0.48"/>
+  <use href="#ember" class="em-b" transform="translate(938, 764)" fill="#ffb85c" fill-opacity="0.46"/>
+  <use href="#ember" class="em-a" transform="translate(926, 908)" fill="#ff6b70" fill-opacity="0.44"/>
+</svg>

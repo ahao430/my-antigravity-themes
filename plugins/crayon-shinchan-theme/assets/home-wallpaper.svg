@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1315"/>
+      <stop offset="56%" stop-color="#111b1c"/>
+      <stop offset="100%" stop-color="#111b1c"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="80%" cy="30%" r="28%">
+      <stop offset="0%" stop-color="#ffd452" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#7be3d6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#111b1c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="doodleGlow" cx="17%" cy="25%" r="26%">
+      <stop offset="0%" stop-color="#7be3d6" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#ff7d7d" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#111b1c" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .twk-slow { animation: twkSlow 6.8s ease-in-out infinite; }
+      .twk-alt { animation: twkSlow 8.2s ease-in-out infinite 2s; }
+      @keyframes twkSlow {
+        0%, 100% { opacity: 0.32; }
+        50% { opacity: 0.72; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .twk-slow, .twk-alt { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Cozy pine-teal night sky -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#moonGlow)"/>
+  <rect width="1600" height="900" fill="url(#doodleGlow)"/>
+
+  <!-- Playful distant crayon-dot stars -->
+  <g fill="#f5f4ec" opacity="0.45">
+    <circle cx="490" cy="86" r="1.4"/>
+    <circle cx="645" cy="142" r="1.1"/>
+    <circle cx="795" cy="64" r="1.5"/>
+    <circle cx="940" cy="118" r="1.1"/>
+    <circle cx="1065" cy="76" r="1.3"/>
+    <circle cx="1495" cy="108" r="1.4"/>
+    <circle cx="545" cy="212" r="1"/>
+    <circle cx="885" cy="224" r="0.9"/>
+  </g>
+
+  <!-- Upper-left floating iconic Shin-chan pajama geometric doodles -->
+  <g opacity="0.62">
+    <circle cx="156" cy="158" r="32" fill="none" stroke="#7be3d6" stroke-width="5.5"/>
+    <circle cx="348" cy="114" r="20" fill="#7be3d6" opacity="0.32"/>
+    <polygon points="246,192 288,266 204,266" fill="none" stroke="#ffd452" stroke-width="5.5" stroke-linejoin="round"/>
+    <polygon points="108,298 134,344 82,344" fill="#ffd452" opacity="0.32"/>
+    <rect x="316" y="218" width="44" height="44" rx="8" transform="rotate(18 338 240)" fill="none" stroke="#ff7d7d" stroke-width="5"/>
+    <rect x="196" y="332" width="28" height="28" rx="6" transform="rotate(-14 210 346)" fill="#ff7d7d" opacity="0.34"/>
+  </g>
+  <g class="twk-slow" fill="#ffd452">
+    <path d="M402 184 L405 193 L414 196 L405 199 L402 208 L399 199 L390 196 L399 193 Z"/>
+    <path d="M128 214 L130 220 L136 222 L130 224 L128 230 L126 224 L120 222 L126 220 Z" fill="#7be3d6"/>
+  </g>
+
+  <!-- Upper-right crescent moon with fluffy white Shiro-inspired puppy -->
+  <g transform="translate(1285, 255)">
+    <!-- Soft pastel yellow crescent moon -->
+    <path d="M-82 -95 C-118 -38 -118 46 -72 104 C-20 168 78 176 144 128 C122 162 84 186 38 190 C-58 198 -142 126 -148 28 C-152 -24 -126 -72 -82 -95 Z" fill="#ffd452" opacity="0.88"/>
+    <!-- Cute fluffy white dog silhouette perched inside the crescent curve -->
+    <g transform="translate(-32, 36)">
+      <!-- Fluffy body -->
+      <path d="M-56 36 C-74 36 -82 14 -66 0 C-72 -18 -56 -36 -38 -30 C-28 -48 2 -48 16 -32 C34 -42 54 -28 52 -10 C70 -4 76 16 62 32 C68 48 52 58 34 52 C24 62 -2 62 -16 52 C-34 62 -56 54 -56 36 Z" fill="#f5f4ec" opacity="0.92"/>
+      <!-- Floppy cloud ears -->
+      <ellipse cx="-26" cy="-42" rx="18" ry="12" transform="rotate(-24 -26 -42)" fill="#e8e5d8"/>
+      <ellipse cx="16" cy="-44" rx="18" ry="12" transform="rotate(24 16 -44)" fill="#e8e5d8"/>
+      <!-- Sleepy happy face -->
+      <circle cx="-12" cy="4" r="3.4" fill="#162628"/>
+      <circle cx="16" cy="4" r="3.4" fill="#162628"/>
+      <ellipse cx="2" cy="14" rx="4.2" ry="3.2" fill="#162628"/>
+      <circle cx="-24" cy="14" r="5" fill="#ff9a8f" opacity="0.45"/>
+      <circle cx="28" cy="14" r="5" fill="#ff9a8f" opacity="0.45"/>
+    </g>
+    <!-- Surrounding playful stars -->
+    <path class="twk-alt" d="M126 -108 L130 -96 L142 -92 L130 -88 L126 -76 L122 -88 L110 -92 L122 -96 Z" fill="#ffd452"/>
+    <path class="twk-slow" d="M-158 -124 L-155 -116 L-147 -113 L-155 -110 L-158 -102 L-161 -110 L-169 -113 L-161 -116 Z" fill="#f5f4ec"/>
+    <circle cx="96" cy="-18" r="3" fill="#7be3d6" opacity="0.65"/>
+  </g>
+
+  <!-- Cozy suburban Kasukabe rooftop silhouette & distant warm streetlamp -->
+  <g fill="#0a1112" opacity="0.94">
+    <path d="M0 900 L0 822 L62 822 L116 786 L170 822 L212 822 L212 848 L272 848 L322 818 L372 848 L430 848 L430 874 L1170 874 L1170 842 L1238 808 L1306 842 L1358 842 L1358 814 L1428 776 L1498 814 L1498 836 L1600 836 L1600 900 Z"/>
+  </g>
+  <!-- Warm distant streetlamp on lower-left -->
+  <g>
+    <rect x="242" y="790" width="3" height="60" fill="#1d2f32"/>
+    <circle cx="243.5" cy="790" r="18" fill="#ffd452" opacity="0.16"/>
+    <circle cx="243.5" cy="790" r="4" fill="#ffe899" opacity="0.72"/>
+  </g>
+  <!-- Cozy warm window glow -->
+  <g fill="#ffd452" opacity="0.34">
+    <rect x="108" y="832" width="14" height="12" rx="1.5"/>
+    <rect x="1420" y="828" width="14" height="12" rx="1.5"/>
+    <rect x="1442" y="828" width="14" height="12" rx="1.5"/>
+  </g>
+</svg>

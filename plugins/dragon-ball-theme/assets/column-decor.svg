@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowOrange" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff9b3d" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#ff9b3d" stop-opacity="0.26"/>
+      <stop offset="58%" stop-color="#ffd95c" stop-opacity="0.20"/>
+      <stop offset="86%" stop-color="#6cd8ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ff9b3d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6cd8ff" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#6cd8ff" stop-opacity="0.18"/>
+      <stop offset="56%" stop-color="#ff9b3d" stop-opacity="0.24"/>
+      <stop offset="84%" stop-color="#ffd95c" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6cd8ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftMist" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff9b3d" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ff9b3d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightMist" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#6cd8ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#6cd8ff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="kiSpark">
+      <path d="M0 -8 L1.8 -1.8 L8 0 L1.8 1.8 L0 8 L-1.8 1.8 L-8 0 L-1.8 -1.8 Z"/>
+    </g>
+    <g id="miniOrb">
+      <circle cx="0" cy="0" r="9" fill="none" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="2.2" fill="#ff7676" fill-opacity="0.55"/>
+    </g>
+    <style>
+      .ki-a { animation: kiGlow 5.8s ease-in-out infinite; }
+      .ki-b { animation: kiGlow 7.6s ease-in-out infinite 1.9s; }
+      @keyframes kiGlow {
+        0%, 100% { opacity: 0.24; }
+        50% { opacity: 0.56; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .ki-a, .ki-b { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer mist & vertical hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="0" y="0" width="38" height="1000" fill="url(#leftMist)"/>
+  <rect x="922" y="0" width="38" height="1000" fill="url(#rightMist)"/>
+  <rect x="1.5" y="0" width="1.8" height="1000" fill="url(#leftGlowOrange)"/>
+  <rect x="956.7" y="0" width="1.8" height="1000" fill="url(#rightGlowCyan)"/>
+
+  <!-- Left margin ki-sparks & miniature orb outlines (x <= 56) -->
+  <use href="#miniOrb" transform="translate(26, 138)" stroke="#ff9b3d" stroke-opacity="0.42"/>
+  <use href="#kiSpark" class="ki-a" transform="translate(36, 268) scale(0.9)" fill="#ffd95c" fill-opacity="0.50"/>
+  <path d="M12 430 L12 480" stroke="#ffd95c" stroke-opacity="0.28" stroke-width="1.8" stroke-linecap="round"/>
+  <circle class="ki-b" cx="24" cy="596" r="2.1" fill="#6cd8ff" fill-opacity="0.46"/>
+  <use href="#miniOrb" transform="translate(32, 742) scale(0.85)" stroke="#ffd95c" stroke-opacity="0.36"/>
+  <use href="#kiSpark" class="ki-b" transform="translate(22, 886) scale(0.8)" fill="#ff9b3d" fill-opacity="0.48"/>
+
+  <!-- Right margin ki-sparks & miniature orb outlines (x >= 904) -->
+  <use href="#kiSpark" class="ki-b" transform="translate(932, 108) scale(0.85)" fill="#6cd8ff" fill-opacity="0.46"/>
+  <use href="#miniOrb" transform="translate(928, 304) scale(0.9)" stroke="#ff9b3d" stroke-opacity="0.40"/>
+  <path d="M946 470 L946 520" stroke="#6cd8ff" stroke-opacity="0.28" stroke-width="1.8" stroke-linecap="round"/>
+  <use href="#kiSpark" class="ki-a" transform="translate(934, 658) scale(0.9)" fill="#ffd95c" fill-opacity="0.50"/>
+  <circle class="ki-a" cx="924" cy="792" r="2.0" fill="#ff9b3d" fill-opacity="0.44"/>
+  <use href="#miniOrb" transform="translate(930, 908) scale(0.85)" stroke="#6cd8ff" stroke-opacity="0.36"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowYellow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd452" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#ffd452" stop-opacity="0.22"/>
+      <stop offset="56%" stop-color="#7be3d6" stop-opacity="0.18"/>
+      <stop offset="84%" stop-color="#ff7d7d" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffd452" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowMint" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7be3d6" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#ff7d7d" stop-opacity="0.16"/>
+      <stop offset="58%" stop-color="#7be3d6" stop-opacity="0.22"/>
+      <stop offset="86%" stop-color="#ffd452" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7be3d6" stop-opacity="0"/>
+    </linearGradient>
+    <g id="doodleStar">
+      <path d="M0 -6.5 L1.6 -1.6 L6.5 0 L1.6 1.6 L0 6.5 L-1.6 1.6 L-6.5 0 L-1.6 -1.6 Z"/>
+    </g>
+    <style>
+      .twk-a { animation: twk 6.8s ease-in-out infinite; }
+      .twk-b { animation: twk 8.6s ease-in-out infinite 2.1s; }
+      @keyframes twk {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.56; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .twk-a, .twk-b { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Vertical edge hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="1.5" y="0" width="1.8" height="1000" fill="url(#leftGlowYellow)"/>
+  <rect x="956.7" y="0" width="1.8" height="1000" fill="url(#rightGlowMint)"/>
+
+  <!-- Left margin pajama shapes & doodle stars (x <= 56) -->
+  <circle cx="28" cy="136" r="6.5" fill="none" stroke="#7be3d6" stroke-width="2" stroke-opacity="0.42"/>
+  <polygon points="32,298 40,312 24,312" fill="none" stroke="#ffd452" stroke-width="2" stroke-opacity="0.42"/>
+  <use href="#doodleStar" class="twk-a" transform="translate(22, 468) scale(0.85)" fill="#ffd452" fill-opacity="0.48"/>
+  <rect x="20" y="640" width="12" height="12" rx="2" transform="rotate(16 26 646)" fill="none" stroke="#ff7d7d" stroke-width="2" stroke-opacity="0.38"/>
+  <circle cx="36" cy="812" r="5" fill="#7be3d6" fill-opacity="0.30"/>
+  <use href="#doodleStar" class="twk-b" transform="translate(26, 916) scale(0.8)" fill="#f5f4ec" fill-opacity="0.42"/>
+
+  <!-- Right margin pajama shapes & doodle stars (x >= 904) -->
+  <use href="#doodleStar" class="twk-b" transform="translate(932, 108) scale(0.8)" fill="#7be3d6" fill-opacity="0.46"/>
+  <rect x="926" y="256" width="12" height="12" rx="2" transform="rotate(-14 932 262)" fill="none" stroke="#ff7d7d" stroke-width="2" stroke-opacity="0.38"/>
+  <circle cx="934" cy="436" r="6.5" fill="none" stroke="#7be3d6" stroke-width="2" stroke-opacity="0.40"/>
+  <polygon points="928,608 936,622 920,622" fill="none" stroke="#ffd452" stroke-width="2" stroke-opacity="0.42"/>
+  <use href="#doodleStar" class="twk-a" transform="translate(936, 782) scale(0.85)" fill="#ffd452" fill-opacity="0.48"/>
+  <circle cx="924" cy="908" r="4.5" fill="#ff7d7d" fill-opacity="0.32"/>
+</svg>

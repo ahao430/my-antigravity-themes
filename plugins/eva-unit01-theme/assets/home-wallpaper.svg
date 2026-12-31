@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c0818"/>
+      <stop offset="52%" stop-color="#151024"/>
+      <stop offset="100%" stop-color="#151024"/>
+    </linearGradient>
+    <radialGradient id="nebulaRight" cx="80%" cy="34%" r="36%">
+      <stop offset="0%" stop-color="#4e2d87" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#2c1952" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#151024" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="atGlowLeft" cx="16%" cy="28%" r="28%">
+      <stop offset="0%" stop-color="#ffa447" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#7ef25a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#151024" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="evaFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="68%" stop-color="#fff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="evaMask">
+      <rect x="980" y="0" width="620" height="650" fill="url(#evaFade)"/>
+    </mask>
+    <linearGradient id="armorDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5d3b99"/>
+      <stop offset="55%" stop-color="#351f5c"/>
+      <stop offset="100%" stop-color="#1d1236"/>
+    </linearGradient>
+    <linearGradient id="armorSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#462b78"/>
+      <stop offset="100%" stop-color="#1b1130"/>
+    </linearGradient>
+    <style>
+      .at-pulse { animation: atPulse 6.5s ease-in-out infinite; }
+      .eye-glow { animation: eyeGlow 4.8s ease-in-out infinite; }
+      @keyframes atPulse {
+        0%, 100% { opacity: 0.36; }
+        50% { opacity: 0.68; }
+      }
+      @keyframes eyeGlow {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .at-pulse, .eye-glow { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Deep midnight violet sky -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#nebulaRight)"/>
+  <rect width="1600" height="900" fill="url(#atGlowLeft)"/>
+
+  <!-- Subtle distant stars (sparse, low opacity) -->
+  <g fill="#f1eefc" opacity="0.45">
+    <circle cx="480" cy="84" r="1.2"/>
+    <circle cx="620" cy="142" r="1"/>
+    <circle cx="760" cy="64" r="1.3"/>
+    <circle cx="910" cy="118" r="0.9"/>
+    <circle cx="1020" cy="72" r="1.2"/>
+    <circle cx="1480" cy="96" r="1.1"/>
+    <circle cx="380" cy="210" r="0.9"/>
+    <circle cx="560" cy="54" r="1.1"/>
+    <circle cx="845" cy="196" r="0.8"/>
+    <circle cx="1140" cy="158" r="1"/>
+  </g>
+
+  <!-- Upper-left A.T. Field octagonal rings & subtle telemetry lines -->
+  <g transform="translate(245, 255)">
+    <g class="at-pulse" fill="none" stroke="#ffa447" stroke-linejoin="round">
+      <polygon points="-78,-188 78,-188 188,-78 188,78 78,188 -78,188 -188,78 -188,-78" stroke-width="2" opacity="0.34"/>
+      <polygon points="-58,-140 58,-140 140,-58 140,58 58,140 -58,140 -140,58 -140,-58" stroke-width="2.4" opacity="0.58"/>
+      <polygon points="-38,-92 38,-92 92,-38 92,38 38,92 -38,92 -92,38 -92,-38" stroke-width="1.8" opacity="0.72"/>
+      <polygon points="-20,-48 20,-48 48,-20 48,20 20,48 -20,48 -48,20 -48,-20" stroke-width="1.4" opacity="0.48"/>
+    </g>
+    <!-- Faint lime telemetry crosshair ticks -->
+    <g stroke="#7ef25a" stroke-opacity="0.28" stroke-width="1.2">
+      <line x1="-220" y1="0" x2="-156" y2="0"/>
+      <line x1="156" y1="0" x2="230" y2="0"/>
+      <line x1="0" y1="-220" x2="0" y2="-156"/>
+      <line x1="0" y1="156" x2="0" y2="210"/>
+      <line x1="-185" y1="185" x2="-125" y2="125" stroke-dasharray="4 6"/>
+      <line x1="125" y1="-125" x2="195" y2="-195" stroke-dasharray="4 6"/>
+    </g>
+    <circle cx="0" cy="0" r="3.2" fill="#ffa447" opacity="0.65"/>
+  </g>
+
+  <!-- Upper-right geometric EVA Unit-01 silhouette (fades cleanly into #151024 below) -->
+  <g mask="url(#evaMask)">
+    <!-- Subtle halo octagon behind head -->
+    <polygon points="1225,95 1355,95 1445,185 1445,315 1355,405 1225,405 1135,315 1135,185" fill="none" stroke="#7ef25a" stroke-opacity="0.16" stroke-width="1.8"/>
+
+    <!-- Left & right shoulder pylons -->
+    <g>
+      <polygon points="1090,620 1055,345 1095,295 1148,365 1168,620" fill="url(#armorSide)" stroke="#7ef25a" stroke-opacity="0.45" stroke-width="2"/>
+      <polygon points="1078,348 1102,316 1126,352 1108,455 1092,455" fill="#7ef25a" opacity="0.34"/>
+      <polygon points="1490,620 1525,345 1485,295 1432,365 1412,620" fill="url(#armorSide)" stroke="#7ef25a" stroke-opacity="0.45" stroke-width="2"/>
+      <polygon points="1502,348 1478,316 1454,352 1472,455 1488,455" fill="#7ef25a" opacity="0.34"/>
+      <!-- Orange shoulder pylon accents -->
+      <polygon points="1074,398 1122,404 1124,418 1076,412" fill="#ffa447" opacity="0.48"/>
+      <polygon points="1506,398 1458,404 1456,418 1504,412" fill="#ffa447" opacity="0.48"/>
+    </g>
+
+    <!-- Neck / collar armor -->
+    <polygon points="1220,415 1360,415 1398,615 1182,615" fill="#21143a" stroke="#4d3180" stroke-width="2"/>
+    <polygon points="1255,445 1325,445 1335,515 1245,515" fill="#2e1c52"/>
+    <line x1="1220" y1="472" x2="1360" y2="472" stroke="#7ef25a" stroke-opacity="0.35" stroke-width="2"/>
+
+    <!-- Iconic Unit-01 Head -->
+    <!-- Side cranial fins -->
+    <polygon points="1182,175 1222,258 1196,356 1168,262" fill="#2d1c4d" stroke="#7ef25a" stroke-opacity="0.58" stroke-width="2"/>
+    <polygon points="1398,175 1358,258 1384,356 1412,262" fill="#2d1c4d" stroke="#7ef25a" stroke-opacity="0.58" stroke-width="2"/>
+    <!-- Central horn blade -->
+    <polygon points="1290,72 1314,225 1290,262 1266,225" fill="url(#armorDark)" stroke="#a5fa89" stroke-opacity="0.72" stroke-width="2"/>
+    <polygon points="1286,105 1294,105 1293,232 1287,232" fill="#7ef25a" opacity="0.82"/>
+    <!-- Main helmet & jawline -->
+    <polygon points="1205,222 1290,188 1375,222 1386,320 1338,412 1290,432 1242,412 1194,320" fill="url(#armorDark)" stroke="#7ef25a" stroke-opacity="0.6" stroke-width="2"/>
+    <!-- Forehead crest plates -->
+    <polygon points="1226,238 1290,218 1354,238 1344,284 1290,268 1236,284" fill="#2a194a"/>
+    <polygon points="1256,282 1290,270 1324,282 1312,324 1290,332 1268,324" fill="#7ef25a" opacity="0.7"/>
+    <!-- Glowing eye slits -->
+    <g class="eye-glow">
+      <polygon points="1214,296 1272,312 1262,328 1218,314" fill="#ffa447"/>
+      <polygon points="1366,296 1308,312 1318,328 1362,314" fill="#ffa447"/>
+      <polygon points="1224,303 1264,314 1258,322 1226,312" fill="#fff3c4"/>
+      <polygon points="1356,303 1316,314 1322,322 1354,312" fill="#fff3c4"/>
+    </g>
+    <!-- Lower jaw & chin vents -->
+    <polygon points="1248,364 1290,356 1332,364 1318,414 1290,424 1262,414" fill="#241540" stroke="#7ef25a" stroke-opacity="0.4" stroke-width="1.4"/>
+    <rect x="1266" y="384" width="48" height="6" rx="2" fill="#7ef25a" opacity="0.72"/>
+  </g>
+
+  <!-- Tokyo-3 dark skyline & transmission pylons along bottom edge -->
+  <g fill="#0c0816" opacity="0.92">
+    <path d="M0 900 L0 835 L48 835 L48 805 L94 805 L94 848 L160 848 L160 792 L212 792 L212 830 L270 830 L270 858 L355 858 L355 820 L398 820 L398 866 L520 866 L520 845 L580 845 L580 878 L1080 878 L1080 846 L1155 846 L1155 812 L1205 812 L1205 852 L1285 852 L1285 796 L1335 796 L1335 838 L1420 838 L1420 806 L1485 806 L1485 844 L1600 844 L1600 900 Z"/>
+  </g>
+  <!-- Distant power pylon silhouette on lower-left -->
+  <g stroke="#24193d" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M126 848 L142 748 L158 848"/>
+    <line x1="120" y1="774" x2="164" y2="774"/>
+    <line x1="126" y1="802" x2="158" y2="802"/>
+    <path d="M120 774 C210 798 295 812 365 820" stroke-width="1" opacity="0.45"/>
+  </g>
+  <!-- Tiny window lights along bottom edge -->
+  <g fill="#ffa447" opacity="0.32">
+    <rect x="176" y="812" width="4" height="4"/>
+    <rect x="190" y="828" width="4" height="4"/>
+    <rect x="1298" y="818" width="4" height="4"/>
+    <rect x="1442" y="824" width="4" height="4"/>
+  </g>
+  <g fill="#7ef25a" opacity="0.28">
+    <rect x="66" y="822" width="4" height="4"/>
+    <rect x="1172" y="828" width="4" height="4"/>
+  </g>
+</svg>

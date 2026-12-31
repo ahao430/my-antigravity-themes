@@ -1,0 +1,62 @@
+{
+  "id": "eva-unit01",
+  "label": "EVA 初号机 (Unit-01)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#151024",
+    "foreground": "#f1eefc",
+    "primary": "#7ef25a",
+    "primaryForeground": "#0d1a0a",
+    "codeForeground": "#a5fa89",
+    "sidebar": "#1e1636",
+    "card": "#271d45",
+    "homeGlow": "#7ef25a33",
+    "border": "#7ef25a38",
+    "cardBorder": "#7ef25a5e",
+    "link": "#9cd2ff",
+    "success": "#7ef25a",
+    "warning": "#ffa447",
+    "error": "#ff7383",
+    "sidebarStrong": "#17112b",
+    "cardStrong": "#302454",
+    "borderStrong": "#7ef25a54",
+    "cardBorderStrong": "#7ef25a85"
+  },
+  "syntax": {
+    "comment": "#9a8ec4",
+    "punctuation": "#b6acde",
+    "property": "#9cd2ff",
+    "deleted": "#ff7383",
+    "inserted": "#7ef25a",
+    "tag": "#7ef25a",
+    "constant": "#d6a8ff",
+    "number": "#ffa447",
+    "string": "#a5fa89",
+    "attrName": "#ffa447",
+    "builtin": "#7ae8d8",
+    "operator": "#ff9e57",
+    "variable": "#f1eefc",
+    "attrValue": "#a5fa89",
+    "keyword": "#d6a8ff",
+    "function": "#9cd2ff",
+    "className": "#ffd27a",
+    "regex": "#ff9e57"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 0.82
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.svg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}
