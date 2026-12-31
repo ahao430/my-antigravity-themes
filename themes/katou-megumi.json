@@ -1,0 +1,62 @@
+{
+  "id": "katou-megumi",
+  "label": "加藤惠 (Katou Megumi)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1c1519",
+    "foreground": "#f7eff1",
+    "primary": "#f2a7b5",
+    "primaryForeground": "#201318",
+    "codeForeground": "#f8c6cf",
+    "sidebar": "#251b21",
+    "card": "#2e2129",
+    "homeGlow": "#f2a7b538",
+    "border": "#f2b0bc38",
+    "cardBorder": "#f2a7b561",
+    "link": "#9fd2e8",
+    "success": "#8fdcb5",
+    "warning": "#f7cb88",
+    "error": "#ff8596",
+    "sidebarStrong": "#1e161b",
+    "cardStrong": "#372831",
+    "borderStrong": "#f2b0bc54",
+    "cardBorderStrong": "#f2a7b585"
+  },
+  "syntax": {
+    "comment": "#b29ba3",
+    "punctuation": "#c9b3bb",
+    "property": "#a8daf0",
+    "deleted": "#ff8596",
+    "inserted": "#8fdcb5",
+    "tag": "#f2a7b5",
+    "constant": "#d9b8f5",
+    "number": "#f7cb88",
+    "string": "#a4e6c4",
+    "attrName": "#f7cb88",
+    "builtin": "#92dce0",
+    "operator": "#f2a7b5",
+    "variable": "#f7eff1",
+    "attrValue": "#a4e6c4",
+    "keyword": "#f5b0be",
+    "function": "#9fd2e8",
+    "className": "#fce0b0",
+    "regex": "#f8c6cf"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/katou-megumi/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/katou-megumi/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/katou-megumi/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

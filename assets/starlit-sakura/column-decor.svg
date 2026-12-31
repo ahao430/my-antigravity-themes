@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowPink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f497ba" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#f497ba" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#94ccff" stop-opacity="0.16"/>
+      <stop offset="82%" stop-color="#f497ba" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f497ba" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94ccff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#94ccff" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#f497ba" stop-opacity="0.22"/>
+      <stop offset="85%" stop-color="#94ccff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#94ccff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftMist" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f497ba" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#f497ba" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightMist" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#94ccff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#94ccff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="sakuraPetal">
+      <path d="M0 -8 C-5 -6 -6 2 0 8 C6 2 5 -6 0 -8 Z"/>
+      <path d="M0 -8 L-1.2 -5 L0 -3.5 L1.2 -5 Z" fill="#171429" fill-opacity="0.35"/>
+    </g>
+    <g id="sparkle">
+      <path d="M0 -7 L1.7 -1.7 L7 0 L1.7 1.7 L0 7 L-1.7 1.7 L-7 0 L-1.7 -1.7 Z"/>
+    </g>
+    <style>
+      .twinkle-a { animation: twinkle 6.5s ease-in-out infinite; }
+      .twinkle-b { animation: twinkle 8.2s ease-in-out infinite 1.8s; }
+      .twinkle-c { animation: twinkle 7.4s ease-in-out infinite 3.1s; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.58; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .twinkle-a, .twinkle-b, .twinkle-c { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Subtle outer mist & vertical edge hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="0" y="0" width="38" height="1000" fill="url(#leftMist)"/>
+  <rect x="922" y="0" width="38" height="1000" fill="url(#rightMist)"/>
+  <rect x="1.5" y="0" width="1.5" height="1000" fill="url(#leftGlowPink)"/>
+  <rect x="957" y="0" width="1.5" height="1000" fill="url(#rightGlowBlue)"/>
+
+  <!-- Left margin sakura petals (x <= 56) -->
+  <g>
+    <use href="#sakuraPetal" transform="translate(26, 138) rotate(28) scale(1.05)" fill="#f497ba" fill-opacity="0.36"/>
+    <use href="#sakuraPetal" transform="translate(42, 342) rotate(-36) scale(0.85)" fill="#f8bdd3" fill-opacity="0.32"/>
+    <use href="#sakuraPetal" transform="translate(19, 610) rotate(52) scale(0.95)" fill="#f497ba" fill-opacity="0.30"/>
+    <use href="#sakuraPetal" transform="translate(38, 845) rotate(-18) scale(1.1)" fill="#f8bdd3" fill-opacity="0.38"/>
+  </g>
+
+  <!-- Right margin sakura petals (x >= 904) -->
+  <g>
+    <use href="#sakuraPetal" transform="translate(932, 195) rotate(-24) scale(0.95)" fill="#f8bdd3" fill-opacity="0.38"/>
+    <use href="#sakuraPetal" transform="translate(918, 455) rotate(42) scale(1.1)" fill="#f497ba" fill-opacity="0.34"/>
+    <use href="#sakuraPetal" transform="translate(938, 705) rotate(-54) scale(0.85)" fill="#f8bdd3" fill-opacity="0.30"/>
+    <use href="#sakuraPetal" transform="translate(924, 895) rotate(20) scale(0.9)" fill="#f497ba" fill-opacity="0.40"/>
+  </g>
+
+  <!-- Left margin sparkles & star dots (x <= 56) -->
+  <use href="#sparkle" class="twinkle-a" transform="translate(34, 82) scale(0.9)" fill="#94ccff" fill-opacity="0.48"/>
+  <circle class="twinkle-b" cx="16" cy="242" r="1.8" fill="#f0ecf8" fill-opacity="0.42"/>
+  <use href="#sparkle" class="twinkle-c" transform="translate(22, 488) scale(0.75)" fill="#f0ecf8" fill-opacity="0.38"/>
+  <circle class="twinkle-a" cx="46" cy="726" r="1.6" fill="#94ccff" fill-opacity="0.40"/>
+  <use href="#sparkle" class="twinkle-b" transform="translate(20, 922) scale(0.7)" fill="#94ccff" fill-opacity="0.44"/>
+
+  <!-- Right margin sparkles & star dots (x >= 904) -->
+  <circle class="twinkle-c" cx="944" cy="96" r="1.7" fill="#f0ecf8" fill-opacity="0.45"/>
+  <use href="#sparkle" class="twinkle-b" transform="translate(926, 318) scale(0.8)" fill="#94ccff" fill-opacity="0.50"/>
+  <circle class="twinkle-a" cx="946" cy="568" r="1.9" fill="#94ccff" fill-opacity="0.36"/>
+  <use href="#sparkle" class="twinkle-c" transform="translate(916, 622) scale(0.65)" fill="#f0ecf8" fill-opacity="0.36"/>
+  <use href="#sparkle" class="twinkle-a" transform="translate(940, 818) scale(0.85)" fill="#f0ecf8" fill-opacity="0.48"/>
+</svg>

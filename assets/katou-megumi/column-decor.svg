@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowBlush" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2a7b5" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#f2a7b5" stop-opacity="0.24"/>
+      <stop offset="56%" stop-color="#f7eff1" stop-opacity="0.16"/>
+      <stop offset="84%" stop-color="#f7cb88" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f2a7b5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowIvory" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7eff1" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#f7cb88" stop-opacity="0.14"/>
+      <stop offset="58%" stop-color="#f2a7b5" stop-opacity="0.24"/>
+      <stop offset="85%" stop-color="#f7eff1" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#f7eff1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftMist" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f2a7b5" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#f2a7b5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightMist" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#f7eff1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#f7eff1" stop-opacity="0"/>
+    </linearGradient>
+    <g id="sakuraPetal">
+      <path d="M0 -8 C-5 -6 -6 2 0 8 C6 2 5 -6 0 -8 Z"/>
+      <path d="M0 -8 L-1.2 -5 L0 -3.5 L1.2 -5 Z" fill="#1c1519" fill-opacity="0.34"/>
+    </g>
+    <g id="sparkle">
+      <path d="M0 -6 L1.4 -1.4 L6 0 L1.4 1.4 L0 6 L-1.4 1.4 L-6 0 L-1.4 -1.4 Z"/>
+    </g>
+    <style>
+      .drift-a { animation: driftGlow 7.2s ease-in-out infinite; }
+      .drift-b { animation: driftGlow 8.8s ease-in-out infinite 2.0s; }
+      .drift-c { animation: driftGlow 6.6s ease-in-out infinite 3.5s; }
+      @keyframes driftGlow {
+        0%, 100% { opacity: 0.24; }
+        50% { opacity: 0.54; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .drift-a, .drift-b, .drift-c { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Subtle outer mist & vertical hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="0" y="0" width="38" height="1000" fill="url(#leftMist)"/>
+  <rect x="922" y="0" width="38" height="1000" fill="url(#rightMist)"/>
+  <rect x="1.5" y="0" width="1.6" height="1000" fill="url(#leftGlowBlush)"/>
+  <rect x="956.9" y="0" width="1.6" height="1000" fill="url(#rightGlowIvory)"/>
+
+  <!-- Subtle ribbon-breeze arcs on far edges (x <= 42, x >= 918) -->
+  <path d="M6 260 C24 310 10 355 24 410" fill="none" stroke="#f7eff1" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.18"/>
+  <path d="M952 510 C934 558 948 612 932 664" fill="none" stroke="#f2a7b5" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.22"/>
+
+  <!-- Left margin warm sakura petals (x <= 56) -->
+  <use href="#sakuraPetal" transform="translate(26, 128) rotate(24) scale(1.0)" fill="#f2a7b5" fill-opacity="0.40"/>
+  <use href="#sakuraPetal" transform="translate(40, 326) rotate(-32) scale(0.85)" fill="#f8c6cf" fill-opacity="0.34"/>
+  <use href="#sakuraPetal" transform="translate(20, 588) rotate(48) scale(0.95)" fill="#f2a7b5" fill-opacity="0.32"/>
+  <use href="#sakuraPetal" transform="translate(36, 828) rotate(-20) scale(1.08)" fill="#f8c6cf" fill-opacity="0.38"/>
+
+  <!-- Right margin warm sakura petals (x >= 904) -->
+  <use href="#sakuraPetal" transform="translate(932, 186) rotate(-28) scale(0.95)" fill="#f8c6cf" fill-opacity="0.38"/>
+  <use href="#sakuraPetal" transform="translate(918, 438) rotate(36) scale(1.05)" fill="#f2a7b5" fill-opacity="0.34"/>
+  <use href="#sakuraPetal" transform="translate(938, 704) rotate(-46) scale(0.85)" fill="#f8c6cf" fill-opacity="0.32"/>
+  <use href="#sakuraPetal" transform="translate(924, 888) rotate(18) scale(0.92)" fill="#f2a7b5" fill-opacity="0.40"/>
+
+  <!-- Gently glowing dusk motes & sparkles (outer margins only) -->
+  <use href="#sparkle" class="drift-a" transform="translate(32, 74) scale(0.85)" fill="#f7cb88" fill-opacity="0.46"/>
+  <circle class="drift-b" cx="18" cy="218" r="1.8" fill="#f7eff1" fill-opacity="0.42"/>
+  <use href="#sparkle" class="drift-c" transform="translate(24, 488) scale(0.75)" fill="#f8c6cf" fill-opacity="0.40"/>
+  <circle class="drift-a" cx="44" cy="716" r="1.7" fill="#f7cb88" fill-opacity="0.38"/>
+  <use href="#sparkle" class="drift-b" transform="translate(22, 926) scale(0.7)" fill="#f7eff1" fill-opacity="0.44"/>
+
+  <circle class="drift-c" cx="944" cy="96" r="1.7" fill="#f7eff1" fill-opacity="0.44"/>
+  <use href="#sparkle" class="drift-b" transform="translate(926, 304) scale(0.8)" fill="#f7cb88" fill-opacity="0.48"/>
+  <circle class="drift-a" cx="946" cy="598" r="1.8" fill="#f8c6cf" fill-opacity="0.38"/>
+  <use href="#sparkle" class="drift-c" transform="translate(938, 804) scale(0.8)" fill="#f7eff1" fill-opacity="0.44"/>
+</svg>

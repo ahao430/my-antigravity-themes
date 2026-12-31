@@ -1,0 +1,62 @@
+{
+  "id": "shiina-mashiro",
+  "label": "椎名真白 (Shiina Mashiro)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#19161f",
+    "foreground": "#f5f0e8",
+    "primary": "#f0cd80",
+    "primaryForeground": "#1c1610",
+    "codeForeground": "#f7dc9c",
+    "sidebar": "#221d28",
+    "card": "#2a2432",
+    "homeGlow": "#f0cd8038",
+    "border": "#f0d08a38",
+    "cardBorder": "#f0d08a61",
+    "link": "#9ec8f5",
+    "success": "#8cd9a8",
+    "warning": "#f7b76c",
+    "error": "#f28593",
+    "sidebarStrong": "#1b1721",
+    "cardStrong": "#332b3d",
+    "borderStrong": "#f0d08a54",
+    "cardBorderStrong": "#f0cd8085"
+  },
+  "syntax": {
+    "comment": "#a89fb2",
+    "punctuation": "#bfb7c9",
+    "property": "#a8d2ff",
+    "deleted": "#f28593",
+    "inserted": "#8cd9a8",
+    "tag": "#f0cd80",
+    "constant": "#d8b8ff",
+    "number": "#f7b76c",
+    "string": "#a4e3b8",
+    "attrName": "#f0cd80",
+    "builtin": "#8cd4e6",
+    "operator": "#f296a3",
+    "variable": "#f5f0e8",
+    "attrValue": "#a4e3b8",
+    "keyword": "#f296a3",
+    "function": "#9ec8f5",
+    "className": "#fae1a8",
+    "regex": "#f7b76c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shiina-mashiro/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/shiina-mashiro/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/shiina-mashiro/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

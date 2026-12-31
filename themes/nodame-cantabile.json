@@ -1,0 +1,62 @@
+{
+  "id": "nodame-cantabile",
+  "label": "交响情人梦 (Nodame Cantabile)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1b1412",
+    "foreground": "#f7f1e6",
+    "primary": "#eab866",
+    "primaryForeground": "#1e130c",
+    "codeForeground": "#f5d38e",
+    "sidebar": "#251a17",
+    "card": "#30211d",
+    "homeGlow": "#eab86638",
+    "border": "#eab86638",
+    "cardBorder": "#eab86661",
+    "link": "#9ecae8",
+    "success": "#94dbab",
+    "warning": "#f7c46c",
+    "error": "#f5828a",
+    "sidebarStrong": "#1d1412",
+    "cardStrong": "#3b2924",
+    "borderStrong": "#eab86654",
+    "cardBorderStrong": "#eab86685"
+  },
+  "syntax": {
+    "comment": "#b09d93",
+    "punctuation": "#c9b8ae",
+    "property": "#a8d3f0",
+    "deleted": "#f5828a",
+    "inserted": "#94dbab",
+    "tag": "#eab866",
+    "constant": "#dbb8f0",
+    "number": "#f7c46c",
+    "string": "#a8e3b9",
+    "attrName": "#eab866",
+    "builtin": "#94d9de",
+    "operator": "#f5949b",
+    "variable": "#f7f1e6",
+    "attrValue": "#a8e3b9",
+    "keyword": "#f5949b",
+    "function": "#9ecae8",
+    "className": "#fae0a2",
+    "regex": "#f5d38e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/nodame-cantabile/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/nodame-cantabile/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/nodame-cantabile/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

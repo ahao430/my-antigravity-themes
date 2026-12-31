@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowBrass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eab866" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#eab866" stop-opacity="0.24"/>
+      <stop offset="56%" stop-color="#f7f1e6" stop-opacity="0.16"/>
+      <stop offset="84%" stop-color="#f5828a" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#eab866" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowIvory" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7f1e6" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#f5828a" stop-opacity="0.15"/>
+      <stop offset="58%" stop-color="#eab866" stop-opacity="0.24"/>
+      <stop offset="86%" stop-color="#f7f1e6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f7f1e6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftMist" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eab866" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#eab866" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightMist" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#f7f1e6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#f7f1e6" stop-opacity="0"/>
+    </linearGradient>
+    <g id="note">
+      <circle cx="-2.4" cy="4.2" r="2.5"/>
+      <rect x="-0.5" y="-6.5" width="1.6" height="10.8" rx="0.8"/>
+      <path d="M1.1 -6.5 C4.6 -5.4 6 -3.3 5.3 -0.9 C4.5 -2.6 3 -3.4 1.1 -3.7 Z"/>
+    </g>
+    <g id="doubleNote">
+      <circle cx="-4.5" cy="4.5" r="2.3"/>
+      <circle cx="3.5" cy="3.2" r="2.3"/>
+      <rect x="-2.7" y="-5.8" width="1.5" height="10.3"/>
+      <rect x="5.3" y="-7.1" width="1.5" height="10.3"/>
+      <path d="M-2.7 -5.8 L6.8 -7.1 L6.8 -4.8 L-2.7 -3.5 Z"/>
+    </g>
+    <g id="sparkle">
+      <path d="M0 -6.2 L1.5 -1.5 L6.2 0 L1.5 1.5 L0 6.2 L-1.5 1.5 L-6.2 0 L-1.5 -1.5 Z"/>
+    </g>
+    <style>
+      .glow-a { animation: glow 7s ease-in-out infinite; }
+      .glow-b { animation: glow 8.8s ease-in-out infinite 2.0s; }
+      .glow-c { animation: glow 6.4s ease-in-out infinite 3.4s; }
+      @keyframes glow {
+        0%, 100% { opacity: 0.24; }
+        50% { opacity: 0.56; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .glow-a, .glow-b, .glow-c { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Subtle outer mist & vertical hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="0" y="0" width="38" height="1000" fill="url(#leftMist)"/>
+  <rect x="922" y="0" width="38" height="1000" fill="url(#rightMist)"/>
+  <rect x="1.5" y="0" width="1.6" height="1000" fill="url(#leftGlowBrass)"/>
+  <rect x="956.9" y="0" width="1.6" height="1000" fill="url(#rightGlowIvory)"/>
+
+  <!-- Subtle piano-key ticks tucked along outer edges (x = 8..22 and 938..952) -->
+  <g fill="#f7f1e6" fill-opacity="0.18">
+    <rect x="8" y="340" width="12" height="5" rx="1"/>
+    <rect x="8" y="350" width="12" height="5" rx="1"/>
+    <rect x="8" y="360" width="12" height="5" rx="1"/>
+    <rect x="8" y="370" width="12" height="5" rx="1"/>
+    <rect x="8" y="380" width="12" height="5" rx="1"/>
+    <rect x="940" y="610" width="12" height="5" rx="1"/>
+    <rect x="940" y="620" width="12" height="5" rx="1"/>
+    <rect x="940" y="630" width="12" height="5" rx="1"/>
+    <rect x="940" y="640" width="12" height="5" rx="1"/>
+    <rect x="940" y="650" width="12" height="5" rx="1"/>
+  </g>
+  <g fill="#eab866" fill-opacity="0.30">
+    <rect x="8" y="347" width="7" height="3.5" rx="0.8"/>
+    <rect x="8" y="367" width="7" height="3.5" rx="0.8"/>
+    <rect x="945" y="617" width="7" height="3.5" rx="0.8"/>
+    <rect x="945" y="637" width="7" height="3.5" rx="0.8"/>
+  </g>
+
+  <!-- Left margin classical musical notes & warm sparkles (x <= 56) -->
+  <use href="#sparkle" class="glow-a" transform="translate(28, 86) scale(0.85)" fill="#fae0a2" fill-opacity="0.50"/>
+  <use href="#note" transform="translate(34, 186) rotate(-10) scale(1.0)" fill="#eab866" fill-opacity="0.36"/>
+  <circle class="glow-b" cx="18" cy="492" r="1.8" fill="#f7f1e6" fill-opacity="0.42"/>
+  <use href="#doubleNote" transform="translate(30, 622) rotate(8) scale(0.95)" fill="#f5828a" fill-opacity="0.30"/>
+  <use href="#sparkle" class="glow-c" transform="translate(22, 768) scale(0.75)" fill="#f7f1e6" fill-opacity="0.42"/>
+  <use href="#note" transform="translate(38, 892) rotate(12) scale(0.95)" fill="#eab866" fill-opacity="0.34"/>
+
+  <!-- Right margin classical musical notes & warm sparkles (x >= 904) -->
+  <use href="#doubleNote" transform="translate(928, 138) rotate(-8) scale(0.95)" fill="#eab866" fill-opacity="0.34"/>
+  <use href="#sparkle" class="glow-b" transform="translate(938, 286) scale(0.85)" fill="#fae0a2" fill-opacity="0.48"/>
+  <use href="#note" transform="translate(926, 442) rotate(10) scale(1.0)" fill="#f5828a" fill-opacity="0.32"/>
+  <circle class="glow-a" cx="944" cy="542" r="1.9" fill="#fae0a2" fill-opacity="0.42"/>
+  <use href="#note" transform="translate(934, 774) rotate(-12) scale(0.95)" fill="#f7f1e6" fill-opacity="0.32"/>
+  <use href="#sparkle" class="glow-c" transform="translate(924, 916) scale(0.8)" fill="#eab866" fill-opacity="0.48"/>
+</svg>

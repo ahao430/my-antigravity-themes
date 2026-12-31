@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0cd80" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#f0cd80" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#f28593" stop-opacity="0.16"/>
+      <stop offset="82%" stop-color="#f0cd80" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f0cd80" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowRose" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9ec8f5" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#f28593" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#f0cd80" stop-opacity="0.24"/>
+      <stop offset="86%" stop-color="#9ec8f5" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#9ec8f5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftMist" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0cd80" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#f0cd80" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightMist" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#f28593" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#f28593" stop-opacity="0"/>
+    </linearGradient>
+    <g id="sparkle">
+      <path d="M0 -6.5 L1.5 -1.5 L6.5 0 L1.5 1.5 L0 6.5 L-1.5 1.5 L-6.5 0 L-1.5 -1.5 Z"/>
+    </g>
+    <style>
+      .glimmer-a { animation: glimmer 7s ease-in-out infinite; }
+      .glimmer-b { animation: glimmer 9s ease-in-out infinite 2.1s; }
+      .glimmer-c { animation: glimmer 6.2s ease-in-out infinite 3.6s; }
+      @keyframes glimmer {
+        0%, 100% { opacity: 0.24; }
+        50% { opacity: 0.56; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .glimmer-a, .glimmer-b, .glimmer-c { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Subtle outer mist & vertical hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="0" y="0" width="38" height="1000" fill="url(#leftMist)"/>
+  <rect x="922" y="0" width="38" height="1000" fill="url(#rightMist)"/>
+  <rect x="1.5" y="0" width="1.6" height="1000" fill="url(#leftGlowGold)"/>
+  <rect x="956.9" y="0" width="1.6" height="1000" fill="url(#rightGlowRose)"/>
+
+  <!-- Left margin painterly brushstroke curves (x <= 56) -->
+  <path d="M8 175 C28 215 10 265 26 305" fill="none" stroke="#f0cd80" stroke-width="2" stroke-linecap="round" stroke-opacity="0.26"/>
+  <path d="M12 630 C32 668 12 720 30 762" fill="none" stroke="#f28593" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.24"/>
+
+  <!-- Right margin painterly brushstroke curves (x >= 904) -->
+  <path d="M950 260 C928 302 948 348 930 392" fill="none" stroke="#9ec8f5" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.24"/>
+  <path d="M948 720 C928 762 946 812 928 852" fill="none" stroke="#f0cd80" stroke-width="2" stroke-linecap="round" stroke-opacity="0.26"/>
+
+  <!-- Left margin palette paint-dots & twinkling golden dust (x <= 56) -->
+  <use href="#sparkle" class="glimmer-a" transform="translate(28, 92) scale(0.9)" fill="#fae1a8" fill-opacity="0.50"/>
+  <circle cx="34" cy="148" r="2.6" fill="#f0cd80" fill-opacity="0.34"/>
+  <circle cx="18" cy="368" r="2.3" fill="#f28593" fill-opacity="0.32"/>
+  <circle class="glimmer-b" cx="40" cy="458" r="1.8" fill="#fae1a8" fill-opacity="0.44"/>
+  <use href="#sparkle" class="glimmer-c" transform="translate(22, 548) scale(0.75)" fill="#f0cd80" fill-opacity="0.44"/>
+  <circle cx="38" cy="818" r="2.4" fill="#9ec8f5" fill-opacity="0.30"/>
+  <use href="#sparkle" class="glimmer-a" transform="translate(24, 912) scale(0.8)" fill="#f5f0e8" fill-opacity="0.42"/>
+
+  <!-- Right margin palette paint-dots & twinkling golden dust (x >= 904) -->
+  <circle class="glimmer-c" cx="938" cy="112" r="2.0" fill="#fae1a8" fill-opacity="0.44"/>
+  <circle cx="924" cy="198" r="2.5" fill="#9ec8f5" fill-opacity="0.32"/>
+  <use href="#sparkle" class="glimmer-b" transform="translate(932, 468) scale(0.85)" fill="#f0cd80" fill-opacity="0.48"/>
+  <circle cx="942" cy="562" r="2.3" fill="#f28593" fill-opacity="0.32"/>
+  <circle cx="922" cy="642" r="2.4" fill="#f0cd80" fill-opacity="0.30"/>
+  <use href="#sparkle" class="glimmer-a" transform="translate(936, 902) scale(0.8)" fill="#fae1a8" fill-opacity="0.46"/>
+</svg>

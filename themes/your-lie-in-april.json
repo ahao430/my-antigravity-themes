@@ -1,0 +1,62 @@
+{
+  "id": "your-lie-in-april",
+  "label": "四月是你的谎言 (Your Lie in April)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101829",
+    "foreground": "#eef4fc",
+    "primary": "#7ec4ff",
+    "primaryForeground": "#0b1629",
+    "codeForeground": "#f7b2cb",
+    "sidebar": "#142038",
+    "card": "#192845",
+    "homeGlow": "#7ec4ff38",
+    "border": "#7ec4ff38",
+    "cardBorder": "#f7a8c45e",
+    "link": "#8fd0ff",
+    "success": "#80e5be",
+    "warning": "#fad97f",
+    "error": "#ff85a1",
+    "sidebarStrong": "#0d1629",
+    "cardStrong": "#203357",
+    "borderStrong": "#7ec4ff54",
+    "cardBorderStrong": "#f7a8c482"
+  },
+  "syntax": {
+    "comment": "#889ec4",
+    "punctuation": "#a7bae0",
+    "property": "#8fd0ff",
+    "deleted": "#ff85a1",
+    "inserted": "#80e5be",
+    "tag": "#f7a8c4",
+    "constant": "#cbb8ff",
+    "number": "#fad97f",
+    "string": "#9be8ca",
+    "attrName": "#fad97f",
+    "builtin": "#7ee0f0",
+    "operator": "#f7a8c4",
+    "variable": "#eef4fc",
+    "attrValue": "#9be8ca",
+    "keyword": "#f7a8c4",
+    "function": "#7ec4ff",
+    "className": "#fce4a1",
+    "regex": "#f7b2cb"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/your-lie-in-april/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/your-lie-in-april/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/your-lie-in-april/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

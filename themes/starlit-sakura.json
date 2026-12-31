@@ -1,0 +1,62 @@
+{
+  "id": "starlit-sakura",
+  "label": "星夜樱粉 (Starlit Sakura)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#171429",
+    "foreground": "#f0ecf8",
+    "primary": "#f497ba",
+    "primaryForeground": "#1a1124",
+    "codeForeground": "#f8bdd3",
+    "sidebar": "#1d1733",
+    "card": "#241d3d",
+    "homeGlow": "#f497ba38",
+    "border": "#e0a8d838",
+    "cardBorder": "#f497ba59",
+    "link": "#94ccff",
+    "success": "#80e5b8",
+    "warning": "#f8cd7e",
+    "error": "#ff8299",
+    "sidebarStrong": "#161129",
+    "cardStrong": "#2b224a",
+    "borderStrong": "#e8b4e052",
+    "cardBorderStrong": "#f497ba78"
+  },
+  "syntax": {
+    "comment": "#9993bd",
+    "punctuation": "#b4aed1",
+    "property": "#9ed4ff",
+    "deleted": "#ff8299",
+    "inserted": "#80e5b8",
+    "tag": "#f497ba",
+    "constant": "#d8b6ff",
+    "number": "#f8cd7e",
+    "string": "#a2e6c6",
+    "attrName": "#f8cd7e",
+    "builtin": "#86d8ec",
+    "operator": "#f497ba",
+    "variable": "#f0ecf8",
+    "attrValue": "#a2e6c6",
+    "keyword": "#d4abff",
+    "function": "#94ccff",
+    "className": "#ffd6a3",
+    "regex": "#f9aec0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/starlit-sakura/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/starlit-sakura/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/starlit-sakura/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

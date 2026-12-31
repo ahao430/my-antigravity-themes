@@ -1,0 +1,62 @@
+{
+  "id": "miku-39",
+  "label": "初音未来 (Miku 39)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e1a21",
+    "foreground": "#eaf6f7",
+    "primary": "#39c5bb",
+    "primaryForeground": "#071519",
+    "codeForeground": "#74ede3",
+    "sidebar": "#11222c",
+    "card": "#152b36",
+    "homeGlow": "#39c5bb3d",
+    "border": "#39c5bb38",
+    "cardBorder": "#39c5bb61",
+    "link": "#6edcf5",
+    "success": "#6ee7b7",
+    "warning": "#fcd377",
+    "error": "#ff78ad",
+    "sidebarStrong": "#0b1820",
+    "cardStrong": "#1b3542",
+    "borderStrong": "#4de0d654",
+    "cardBorderStrong": "#39c5bb85"
+  },
+  "syntax": {
+    "comment": "#7fa3b0",
+    "punctuation": "#9ebcc7",
+    "property": "#7ce6ff",
+    "deleted": "#ff78ad",
+    "inserted": "#6ee7b7",
+    "tag": "#39c5bb",
+    "constant": "#c8a6ff",
+    "number": "#fcd377",
+    "string": "#86f0c4",
+    "attrName": "#fcd377",
+    "builtin": "#5ce1d8",
+    "operator": "#ff85b7",
+    "variable": "#eaf6f7",
+    "attrValue": "#86f0c4",
+    "keyword": "#ff85b7",
+    "function": "#6edcf5",
+    "className": "#ffe099",
+    "regex": "#74ede3"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/miku-39/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/miku-39/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/miku-39/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}
