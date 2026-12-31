@@ -1,0 +1,62 @@
+{
+  "id": "kof-mai-shiranui",
+  "label": "不知火舞 (KOF Mai Shiranui)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1a1012",
+    "foreground": "#faf2ec",
+    "primary": "#ff6e66",
+    "primaryForeground": "#210908",
+    "codeForeground": "#ffcb70",
+    "sidebar": "#261518",
+    "card": "#321b1f",
+    "homeGlow": "#ff6e6638",
+    "border": "#ff6e6638",
+    "cardBorder": "#ff6e6661",
+    "link": "#85d1ff",
+    "success": "#82e6b4",
+    "warning": "#ffcb70",
+    "error": "#ff6e66",
+    "sidebarStrong": "#1d1013",
+    "cardStrong": "#3d2126",
+    "borderStrong": "#ff6e6654",
+    "cardBorderStrong": "#ff6e6685"
+  },
+  "syntax": {
+    "comment": "#b8969b",
+    "punctuation": "#d1b2b7",
+    "property": "#8fd6ff",
+    "deleted": "#ff6e66",
+    "inserted": "#82e6b4",
+    "tag": "#ff7e75",
+    "constant": "#ddb8ff",
+    "number": "#ffcb70",
+    "string": "#9be8c2",
+    "attrName": "#ffcb70",
+    "builtin": "#82e0eb",
+    "operator": "#ff8780",
+    "variable": "#faf2ec",
+    "attrValue": "#9be8c2",
+    "keyword": "#ff7e75",
+    "function": "#85d1ff",
+    "className": "#ffe099",
+    "regex": "#ffb07a"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

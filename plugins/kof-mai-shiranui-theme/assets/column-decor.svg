@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowFlame" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff6e66" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#ff6e66" stop-opacity="0.26"/>
+      <stop offset="56%" stop-color="#ffcb70" stop-opacity="0.20"/>
+      <stop offset="86%" stop-color="#ff6e66" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#ff6e66" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowAmber" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffcb70" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#ffcb70" stop-opacity="0.20"/>
+      <stop offset="58%" stop-color="#ff6e66" stop-opacity="0.26"/>
+      <stop offset="86%" stop-color="#ffcb70" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffcb70" stop-opacity="0"/>
+    </linearGradient>
+    <g id="butterfly">
+      <path d="M0 0 C-6 -8 -12 -3 -7 2 C-10 7 -4 10 0 4 C4 10 10 7 7 2 C12 -3 6 -8 0 0 Z"/>
+    </g>
+    <style>
+      .flm-a { animation: flm 5.6s ease-in-out infinite; }
+      .flm-b { animation: flm 7.8s ease-in-out infinite 2s; }
+      @keyframes flm {
+        0%, 100% { opacity: 0.24; }
+        50% { opacity: 0.58; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flm-a, .flm-b { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Vertical edge hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="1.5" y="0" width="1.8" height="1000" fill="url(#leftGlowFlame)"/>
+  <rect x="956.7" y="0" width="1.8" height="1000" fill="url(#rightGlowAmber)"/>
+
+  <!-- Left margin flame butterflies & embers (x <= 54) -->
+  <use href="#butterfly" class="flm-a" transform="translate(28, 168) rotate(-20) scale(1.0)" fill="#ff6e66" fill-opacity="0.44"/>
+  <circle cx="18" cy="340" r="2.2" fill="#ffcb70" fill-opacity="0.42"/>
+  <use href="#butterfly" class="flm-b" transform="translate(32, 560) rotate(18) scale(0.85)" fill="#ffcb70" fill-opacity="0.38"/>
+  <circle cx="24" cy="742" r="2.4" fill="#ff6e66" fill-opacity="0.40"/>
+  <circle class="flm-a" cx="36" cy="896" r="2.0" fill="#ffcb70" fill-opacity="0.46"/>
+
+  <!-- Right margin flame butterflies & embers (x >= 906) -->
+  <circle class="flm-b" cx="932" cy="128" r="2.2" fill="#ffcb70" fill-opacity="0.46"/>
+  <use href="#butterfly" class="flm-a" transform="translate(930, 326) rotate(22) scale(0.95)" fill="#ff6e66" fill-opacity="0.42"/>
+  <circle cx="942" cy="522" r="2.0" fill="#ff6e66" fill-opacity="0.40"/>
+  <use href="#butterfly" class="flm-b" transform="translate(926, 738) rotate(-18) scale(0.85)" fill="#ffcb70" fill-opacity="0.38"/>
+  <circle class="flm-a" cx="936" cy="908" r="2.1" fill="#ff6e66" fill-opacity="0.44"/>
+</svg>

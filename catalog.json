@@ -152,6 +152,45 @@
       "tags": ["经典", "格斗", "雷电"],
       "themeFile": "themes/kof-shermie.json",
       "logo": "assets/logo.svg"
+    },
+    {
+      "id": "kof-mai-shiranui",
+      "pluginName": "kof-mai-shiranui-theme",
+      "pluginDir": "plugins/kof-mai-shiranui-theme",
+      "title": "不知火舞",
+      "englishTitle": "KOF Mai Shiranui",
+      "series": "拳皇",
+      "tagline": "暗夜绯红 × 朱红花蝶扇 × 火焰琥珀",
+      "description": "暗夜绯红菜单搭配朱红主色与火焰琥珀代码高亮，融入花蝶扇、火蝶与月夜鸟居道场意象。",
+      "tags": ["经典", "格斗", "火焰"],
+      "themeFile": "themes/kof-mai-shiranui.json",
+      "logo": "assets/logo.svg"
+    },
+    {
+      "id": "kof-athena-asamiya",
+      "pluginName": "kof-athena-asamiya-theme",
+      "pluginDir": "plugins/kof-athena-asamiya-theme",
+      "title": "麻宫雅典娜",
+      "englishTitle": "KOF Athena Asamiya",
+      "series": "拳皇",
+      "tagline": "星夜深紫 × 超能幻紫 × 星光青蓝",
+      "description": "星夜深紫菜单搭配超能幻紫主色与星光青蓝高亮，再现超能力光球、星环发箍与夜间偶像舞台。",
+      "tags": ["经典", "格斗", "星光"],
+      "themeFile": "themes/kof-athena-asamiya.json",
+      "logo": "assets/logo.svg"
+    },
+    {
+      "id": "doax-misaki",
+      "pluginName": "doax-misaki-theme",
+      "pluginDir": "plugins/doax-misaki-theme",
+      "title": "海咲",
+      "englishTitle": "DOAX Misaki",
+      "series": "死或生沙滩排球",
+      "tagline": "深海夜蓝 × 暖珊瑚橘 × 海浪青绿",
+      "description": "维纳斯群岛深海蓝夜色菜单搭配暖珊瑚橘主色与海浪青绿高亮，呈现扶桑花海风与月夜沙滩氛围。",
+      "tags": ["游戏", "海边", "治愈"],
+      "themeFile": "themes/doax-misaki.json",
+      "logo": "assets/logo.svg"
     }
   ]
 }

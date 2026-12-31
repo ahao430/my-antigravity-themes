@@ -1,0 +1,62 @@
+{
+  "id": "doax-misaki",
+  "label": "海咲 (DOAX Misaki)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e1924",
+    "foreground": "#eef6fa",
+    "primary": "#ff9c7a",
+    "primaryForeground": "#210e08",
+    "codeForeground": "#74ebe5",
+    "sidebar": "#132333",
+    "card": "#192e42",
+    "homeGlow": "#ff9c7a36",
+    "border": "#74ebe536",
+    "cardBorder": "#ff9c7a5e",
+    "link": "#74ebe5",
+    "success": "#7ee6bc",
+    "warning": "#ffd97a",
+    "error": "#ff7e90",
+    "sidebarStrong": "#0d1926",
+    "cardStrong": "#203a52",
+    "borderStrong": "#74ebe554",
+    "cardBorderStrong": "#ff9c7a85"
+  },
+  "syntax": {
+    "comment": "#8ea8bf",
+    "punctuation": "#abc2d6",
+    "property": "#82e3ff",
+    "deleted": "#ff7e90",
+    "inserted": "#7ee6bc",
+    "tag": "#ff9c7a",
+    "constant": "#d6b8ff",
+    "number": "#ffd97a",
+    "string": "#96f0cb",
+    "attrName": "#ffd97a",
+    "builtin": "#74ebe5",
+    "operator": "#ff9c7a",
+    "variable": "#eef6fa",
+    "attrValue": "#96f0cb",
+    "keyword": "#ffa88a",
+    "function": "#74ebe5",
+    "className": "#ffe49c",
+    "regex": "#ffb499"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

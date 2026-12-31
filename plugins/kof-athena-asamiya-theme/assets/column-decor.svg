@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlowPsycho" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d98cff" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#d98cff" stop-opacity="0.26"/>
+      <stop offset="56%" stop-color="#8be6ff" stop-opacity="0.20"/>
+      <stop offset="86%" stop-color="#d98cff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#d98cff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlowStar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8be6ff" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#8be6ff" stop-opacity="0.20"/>
+      <stop offset="56%" stop-color="#d98cff" stop-opacity="0.24"/>
+      <stop offset="86%" stop-color="#ffe082" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8be6ff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="psyRing">
+      <circle cx="0" cy="0" r="12" fill="none" stroke-width="1.4"/>
+      <circle cx="0" cy="0" r="6" fill="none" stroke-width="1.1"/>
+    </g>
+    <g id="star4">
+      <path d="M0 -7.5 L1.8 -1.8 L7.5 0 L1.8 1.8 L0 7.5 L-1.8 1.8 L-7.5 0 L-1.8 -1.8 Z"/>
+    </g>
+    <style>
+      .psy-a { animation: psy 6.2s ease-in-out infinite; }
+      .psy-b { animation: psy 8s ease-in-out infinite 2s; }
+      @keyframes psy {
+        0%, 100% { opacity: 0.24; }
+        50% { opacity: 0.56; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .psy-a, .psy-b { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Vertical edge hairlines (center x=70..890 kept 100% clear) -->
+  <rect x="1.5" y="0" width="1.8" height="1000" fill="url(#leftGlowPsycho)"/>
+  <rect x="956.7" y="0" width="1.8" height="1000" fill="url(#rightGlowStar)"/>
+
+  <!-- Left margin Psycho rings & star sparkles (x <= 54) -->
+  <use href="#star4" class="psy-a" transform="translate(28, 112) scale(0.9)" fill="#ffe082" fill-opacity="0.48"/>
+  <use href="#psyRing" class="psy-b" transform="translate(28, 306)" stroke="#d98cff" stroke-opacity="0.40"/>
+  <use href="#star4" class="psy-a" transform="translate(22, 542) scale(0.75)" fill="#8be6ff" fill-opacity="0.46"/>
+  <use href="#psyRing" class="psy-a" transform="translate(30, 742) scale(0.85)" stroke="#8be6ff" stroke-opacity="0.38"/>
+  <use href="#star4" class="psy-b" transform="translate(24, 902) scale(0.8)" fill="#d98cff" fill-opacity="0.46"/>
+
+  <!-- Right margin Psycho rings & star sparkles (x >= 906) -->
+  <use href="#psyRing" class="psy-a" transform="translate(930, 146) scale(0.9)" stroke="#8be6ff" stroke-opacity="0.40"/>
+  <use href="#star4" class="psy-b" transform="translate(934, 348) scale(0.85)" fill="#d98cff" fill-opacity="0.48"/>
+  <use href="#star4" class="psy-a" transform="translate(924, 578) scale(0.75)" fill="#ffe082" fill-opacity="0.46"/>
+  <use href="#psyRing" class="psy-b" transform="translate(932, 772)" stroke="#d98cff" stroke-opacity="0.38"/>
+  <circle class="psy-a" cx="928" cy="912" r="2.2" fill="#8be6ff" fill-opacity="0.46"/>
+</svg>
