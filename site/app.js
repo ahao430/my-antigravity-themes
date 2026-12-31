@@ -3,6 +3,7 @@ const state = {
   themes: [],
   activeId: null,
   activeTag: "全部",
+  searchQuery: "",
   protocol: "https",
   viewMode: "home",
   strongContrast: false,
@@ -26,6 +27,26 @@ function resolvePluginPath(entry, relPath) {
   return `./${cleanRel}`;
 }
 
+function getVisibleThemes() {
+  const q = state.searchQuery.trim().toLowerCase();
+  return state.themes.filter((t) => {
+    const tagMatch = state.activeTag === "全部" || (t.tags || []).includes(state.activeTag);
+    if (!tagMatch) return false;
+    if (!q) return true;
+    const haystack = [
+      t.title,
+      t.englishTitle,
+      t.series,
+      t.tagline,
+      t.description,
+      t.pluginName,
+      t.id,
+      ...(t.tags || []),
+    ].filter(Boolean).join(" ").toLowerCase();
+    return haystack.includes(q);
+  });
+}
+
 function relativeLuminance(hex) {
   const clean = (hex || "#000000").replace("#", "").slice(0, 6);
   const full = clean.length === 3
@@ -41,9 +62,7 @@ function relativeLuminance(hex) {
 function contrastRatio(fgHex, bgHex) {
   const l1 = relativeLuminance(fgHex);
   const l2 = relativeLuminance(bgHex);
-  const hi = Math.max(l1, l2);
-  const lo = Math.min(l1, l2);
-  return (hi + 0.05) / (lo + 0.05);
+  return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
 }
 
 function showToast(msg) {
@@ -100,6 +119,33 @@ function setCssVar(name, value) {
   if (value !== undefined && value !== null) {
     document.documentElement.style.setProperty(name, String(value));
   }
+}
+
+function updatePagerLabel() {
+  const label = document.getElementById("theme-index-label");
+  if (!label) return;
+  const list = getVisibleThemes();
+  const source = list.length > 0 ? list : state.themes;
+  const idx = source.findIndex((t) => t.id === state.activeId);
+  if (idx >= 0) {
+    label.textContent = `${idx + 1} / ${source.length}`;
+  } else {
+    const allIdx = state.themes.findIndex((t) => t.id === state.activeId);
+    label.textContent = allIdx >= 0 ? `${allIdx + 1} / ${state.themes.length}` : `-- / --`;
+  }
+}
+
+function stepTheme(delta) {
+  const list = getVisibleThemes();
+  const source = list.length > 0 ? list : state.themes;
+  if (source.length === 0) return;
+  const idx = source.findIndex((t) => t.id === state.activeId);
+  const nextIdx = idx < 0
+    ? 0
+    : (idx + delta + source.length) % source.length;
+  const target = source[nextIdx];
+  applyTheme(target.id, true);
+  showToast(`已切换预览：${target.title}`);
 }
 
 function renderCodeSnippet(entry) {
@@ -207,6 +253,18 @@ function renderInspector(entry) {
     }
   }
 
+  const desc = document.getElementById("active-theme-desc");
+  if (desc) desc.textContent = entry.description || entry.tagline || "";
+
+  const tagsWrap = document.getElementById("active-theme-tags");
+  if (tagsWrap) {
+    tagsWrap.textContent = "";
+    if (entry.series) tagsWrap.appendChild(el("span", "tag-chip", entry.series));
+    for (const tg of entry.tags || []) {
+      tagsWrap.appendChild(el("span", "tag-chip", tg));
+    }
+  }
+
   const singleCmd = document.getElementById("single-install-cmd");
   if (singleCmd) {
     singleCmd.textContent = buildSingleInstallCommand(entry);
@@ -294,12 +352,18 @@ function applyTheme(id, updateHash = true) {
 
   renderCodeSnippet(entry);
   renderInspector(entry);
+  updatePagerLabel();
 
   for (const card of document.querySelectorAll(".theme-card")) {
     const selected = card.dataset.id === entry.id;
     card.classList.toggle("is-selected", selected);
-    const badge = card.querySelector(".card-active-badge");
+    const badge = card.querySelector(".card-active-dot");
     if (badge) badge.hidden = !selected;
+  }
+
+  for (const chip of document.querySelectorAll(".rail-chip")) {
+    const selected = chip.dataset.id === entry.id;
+    chip.classList.toggle("is-selected", selected);
   }
 
   if (updateHash && window.location.hash !== `#${entry.id}`) {
@@ -326,19 +390,62 @@ function renderFilters() {
       state.activeTag = tag;
       renderFilters();
       renderGallery();
+      updatePagerLabel();
     });
     filterBar.appendChild(btn);
   }
 }
 
+function renderMobileRail() {
+  const rail = document.getElementById("mobile-theme-rail");
+  if (!rail) return;
+  rail.textContent = "";
+  for (const entry of state.themes) {
+    const chip = el("button", `rail-chip${entry.id === state.activeId ? " is-selected" : ""}`);
+    chip.type = "button";
+    chip.dataset.id = entry.id;
+    const img = el("img");
+    img.src = resolvePluginPath(entry, entry.logo);
+    img.alt = "";
+    chip.appendChild(img);
+    chip.appendChild(el("span", "", entry.title));
+    chip.addEventListener("click", () => {
+      applyTheme(entry.id, true);
+      showToast(`已切换预览：${entry.title}`);
+    });
+    rail.appendChild(chip);
+  }
+}
+
 function renderGallery() {
   const grid = document.getElementById("gallery-grid");
+  const matchCount = document.getElementById("match-count");
   if (!grid) return;
   grid.textContent = "";
 
-  const visible = state.activeTag === "全部"
-    ? state.themes
-    : state.themes.filter((t) => (t.tags || []).includes(state.activeTag));
+  const visible = getVisibleThemes();
+  if (matchCount) {
+    matchCount.textContent = `${visible.length} / ${state.themes.length}`;
+  }
+
+  if (visible.length === 0) {
+    const empty = el("div", "empty-state");
+    empty.appendChild(el("div", "", "没有找到匹配的主题。"));
+    const resetBtn = el("button", "mini-copy-btn", "重置筛选");
+    resetBtn.type = "button";
+    resetBtn.addEventListener("click", () => {
+      state.activeTag = "全部";
+      state.searchQuery = "";
+      const input = document.getElementById("theme-search");
+      if (input) input.value = "";
+      renderFilters();
+      renderGallery();
+      updatePagerLabel();
+    });
+    empty.appendChild(resetBtn);
+    grid.appendChild(empty);
+    return;
+  }
 
   for (const entry of visible) {
     const card = el("button", `theme-card${entry.id === state.activeId ? " is-selected" : ""}`);
@@ -348,33 +455,29 @@ function renderGallery() {
     const media = el("div", "card-media");
     const wp = el("img", "card-wp");
     wp.src = resolvePluginPath(entry, entry.data.wallpapers?.home?.src || entry.logo);
-    wp.alt = `${entry.title} 主题壁纸预览`;
+    wp.alt = `${entry.title} 壁纸缩略图`;
     wp.loading = "lazy";
     media.appendChild(wp);
-    media.appendChild(el("div", "card-media-fade"));
 
-    const activeBadge = el("span", "card-active-badge", "当前预览");
-    activeBadge.hidden = entry.id !== state.activeId;
-    media.appendChild(activeBadge);
-
-    if (entry.series) {
-      media.appendChild(el("span", "card-series-badge", entry.series));
-    }
+    const activeDot = el("span", "card-active-dot", "当前");
+    activeDot.hidden = entry.id !== state.activeId;
+    media.appendChild(activeDot);
 
     const body = el("div", "card-body");
     const head = el("div", "card-head");
     const logo = el("img", "card-logo");
     logo.src = resolvePluginPath(entry, entry.logo);
     logo.alt = "";
-    const titleWrap = el("div");
+    const titleWrap = el("div", "card-title-wrap");
     titleWrap.appendChild(el("h3", "card-title", entry.title));
-    titleWrap.appendChild(el("div", "card-en", entry.englishTitle));
+    if (entry.series) {
+      titleWrap.appendChild(el("span", "card-series", entry.series));
+    }
     head.appendChild(logo);
     head.appendChild(titleWrap);
 
     body.appendChild(head);
     body.appendChild(el("p", "card-tagline", entry.tagline));
-    body.appendChild(el("p", "card-desc", entry.description));
 
     const footer = el("div", "card-footer");
     const dots = el("div", "palette-dots");
@@ -385,12 +488,8 @@ function renderGallery() {
       d.title = c;
       dots.appendChild(d);
     }
-    const tagsWrap = el("div", "card-tags");
-    for (const tg of (entry.tags || []).slice(0, 3)) {
-      tagsWrap.appendChild(el("span", "tag-chip", tg));
-    }
     footer.appendChild(dots);
-    footer.appendChild(tagsWrap);
+    footer.appendChild(el("span", "card-en", entry.englishTitle));
     body.appendChild(footer);
 
     card.appendChild(media);
@@ -398,6 +497,10 @@ function renderGallery() {
     card.addEventListener("click", () => {
       applyTheme(entry.id, true);
       showToast(`已切换预览：${entry.title}`);
+      if (window.innerWidth < 1060) {
+        const previewEl = document.getElementById("preview");
+        if (previewEl) previewEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     });
     grid.appendChild(card);
   }
@@ -429,6 +532,25 @@ function bindControls() {
     });
   }
 
+  const shareBtn = document.getElementById("share-link-btn");
+  if (shareBtn) {
+    shareBtn.addEventListener("click", () => copyText(window.location.href, "已复制当前主题直达链接"));
+  }
+
+  const prevBtn = document.getElementById("prev-theme-btn");
+  if (prevBtn) prevBtn.addEventListener("click", () => stepTheme(-1));
+  const nextBtn = document.getElementById("next-theme-btn");
+  if (nextBtn) nextBtn.addEventListener("click", () => stepTheme(1));
+
+  const searchInput = document.getElementById("theme-search");
+  if (searchInput) {
+    searchInput.addEventListener("input", () => {
+      state.searchQuery = searchInput.value;
+      renderGallery();
+      updatePagerLabel();
+    });
+  }
+
   document.querySelectorAll(".seg-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.viewMode = btn.dataset.view;
@@ -448,6 +570,18 @@ function bindControls() {
       applyTheme(state.activeId, false);
     });
   }
+
+  window.addEventListener("keydown", (ev) => {
+    const tag = document.activeElement?.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    if (ev.key === "ArrowLeft") {
+      ev.preventDefault();
+      stepTheme(-1);
+    } else if (ev.key === "ArrowRight") {
+      ev.preventDefault();
+      stepTheme(1);
+    }
+  });
 
   window.addEventListener("hashchange", () => {
     const hashId = window.location.hash.replace(/^#/, "");
@@ -493,6 +627,7 @@ async function init() {
     document.getElementById("theme-count").textContent = `${loaded.length} 套主题`;
     updateInstallCommands();
     renderFilters();
+    renderMobileRail();
     renderGallery();
 
     const hashId = window.location.hash.replace(/^#/, "");

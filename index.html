@@ -16,15 +16,14 @@
   </div>
 
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container-wide header-inner">
       <a class="brand" href="#top">
         <img class="brand-logo" src="./assets/logo.svg" alt="" width="30" height="30">
         <span class="brand-text" id="brand-title">My Antigravity Themes</span>
         <span class="count-pill" id="theme-count">--</span>
       </a>
       <nav class="nav-links" aria-label="页面导航">
-        <a href="#preview">实时预览</a>
-        <a href="#gallery">主题画廊</a>
+        <a href="#studio">主题预览</a>
         <a href="#install">安装与扩展</a>
         <a class="nav-repo" id="nav-repo-link" href="https://github.com/ahao430/my-antigravity-themes" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </nav>
@@ -32,7 +31,7 @@
   </header>
 
   <main id="top">
-    <section class="hero container">
+    <section class="hero container-wide">
       <div class="hero-eyebrow" id="active-theme-pill">
         <span class="pill-dot"></span>
         <span id="active-theme-pill-text">正在加载主题配置…</span>
@@ -50,140 +49,162 @@
         <code class="install-cmd" id="hero-install-cmd">git clone https://github.com/ahao430/my-antigravity-themes.git ~/workspace/my-antigravity-themes && ~/workspace/my-antigravity-themes/scripts/install.sh</code>
         <button type="button" class="btn-primary copy-btn" id="hero-copy-btn">复制命令</button>
       </div>
-
-      <div class="hero-actions">
-        <a class="btn-ghost" href="#gallery">浏览全部主题</a>
-        <a class="btn-ghost" href="#preview">查看实时效果</a>
-      </div>
     </section>
 
-    <div class="container">
+    <div class="container-wide">
       <div class="error-banner" id="error-banner" hidden></div>
     </div>
 
-    <section class="section container" id="preview">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">交互式实时预览</h2>
-          <p class="section-sub">点击下方画廊任意卡片，即可实时切换整个页面与模拟客户端的配色、壁纸、边缘装饰和语法高亮。</p>
-        </div>
-        <div class="preview-controls">
-          <div class="segmented" role="tablist" aria-label="预览模式">
-            <button type="button" class="seg-btn is-active" data-view="home" role="tab" aria-selected="true">首页模式</button>
-            <button type="button" class="seg-btn" data-view="chat" role="tab" aria-selected="false">对话与代码</button>
+    <section class="studio-section container-wide" id="studio">
+      <!-- Mobile/Tablet horizontal quick switcher -->
+      <div class="studio-mobile-rail" id="mobile-theme-rail" aria-label="快速切换主题"></div>
+
+      <div class="studio-split">
+        <!-- Left column: searchable, filterable theme picker -->
+        <aside class="studio-list-col" id="gallery" aria-label="主题列表">
+          <div class="list-header">
+            <div class="list-title-row">
+              <h2 class="list-title">主题画廊</h2>
+              <span class="match-count" id="match-count">--</span>
+            </div>
+            <div class="search-wrap">
+              <input
+                type="search"
+                id="theme-search"
+                class="search-input"
+                placeholder="搜索主题、番剧、插件名或标签…"
+                autocomplete="off"
+              >
+            </div>
+            <div class="filter-bar" id="filter-bar" aria-label="主题标签筛选"></div>
           </div>
-          <label class="toggle-chip">
-            <input type="checkbox" id="strong-contrast-toggle">
-            <span>Strong 对比度</span>
-          </label>
-        </div>
-      </div>
 
-      <div class="workbench">
-        <div class="app-mock" id="app-mock">
-          <aside class="mock-sidebar">
-            <div class="mock-win-dots" aria-hidden="true">
-              <span></span><span></span><span></span>
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </aside>
+
+        <!-- Right column: sticky live preview & inspector -->
+        <div class="preview-sticky" id="preview">
+          <div class="preview-toolbar">
+            <div class="pager-controls">
+              <button type="button" class="nav-step-btn" id="prev-theme-btn" title="上一套主题（←）">← 上一套</button>
+              <span class="theme-index-label" id="theme-index-label">-- / --</span>
+              <button type="button" class="nav-step-btn" id="next-theme-btn" title="下一套主题（→）">下一套 →</button>
             </div>
-            <div class="mock-brand-row">
-              <img class="mock-theme-logo" id="mock-theme-logo" alt="" width="24" height="24">
-              <span class="mock-theme-name" id="mock-theme-name">主题预览</span>
-            </div>
-            <button type="button" class="mock-new-btn" tabindex="-1">＋ 新建对话</button>
-            <div class="mock-menu-group">
-              <div class="mock-menu-label">最近对话</div>
-              <div class="mock-menu-item is-active">
-                <span class="mock-dot"></span>
-                <span>深色二次元主题调色</span>
+            <div class="preview-controls">
+              <div class="segmented" role="tablist" aria-label="预览模式">
+                <button type="button" class="seg-btn is-active" data-view="home" role="tab" aria-selected="true">首页模式</button>
+                <button type="button" class="seg-btn" data-view="chat" role="tab" aria-selected="false">对话与代码</button>
               </div>
-              <div class="mock-menu-item">配置 GitHub Pages 画廊</div>
-              <div class="mock-menu-item">WCAG 对比度自动校验</div>
+              <label class="toggle-chip">
+                <input type="checkbox" id="strong-contrast-toggle">
+                <span>Strong 对比度</span>
+              </label>
             </div>
-            <div class="mock-sidebar-footer">
-              <span class="mock-status-dot"></span>
-              <span id="mock-mode-label">Dark · 独立插件</span>
-            </div>
-          </aside>
+          </div>
 
-          <div class="mock-main" id="mock-main">
-            <div class="mock-wallpaper-layer" aria-hidden="true">
-              <img id="mock-home-wp" class="mock-wp mock-wp-home" alt="">
-              <img id="mock-chat-wp" class="mock-wp mock-wp-chat" alt="">
-              <img id="mock-col-wp" class="mock-wp mock-wp-col" alt="">
-              <div class="mock-veil"></div>
-            </div>
+          <div class="app-mock" id="app-mock">
+            <aside class="mock-sidebar">
+              <div class="mock-win-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mock-brand-row">
+                <img class="mock-theme-logo" id="mock-theme-logo" alt="" width="24" height="24">
+                <span class="mock-theme-name" id="mock-theme-name">主题预览</span>
+              </div>
+              <button type="button" class="mock-new-btn" tabindex="-1">＋ 新建对话</button>
+              <div class="mock-menu-group">
+                <div class="mock-menu-label">最近对话</div>
+                <div class="mock-menu-item is-active">
+                  <span class="mock-dot"></span>
+                  <span>深色二次元主题调色</span>
+                </div>
+                <div class="mock-menu-item">配置 GitHub Pages 画廊</div>
+                <div class="mock-menu-item">WCAG 对比度自动校验</div>
+              </div>
+              <div class="mock-sidebar-footer">
+                <span class="mock-status-dot"></span>
+                <span id="mock-mode-label">Dark · 独立插件</span>
+              </div>
+            </aside>
 
-            <div class="mock-topbar">
-              <span id="mock-topbar-title">星夜樱粉 (Starlit Sakura)</span>
-              <span class="mock-topbar-badge" id="mock-contrast-badge">Standard</span>
-            </div>
+            <div class="mock-main" id="mock-main">
+              <div class="mock-wallpaper-layer" aria-hidden="true">
+                <img id="mock-home-wp" class="mock-wp mock-wp-home" alt="">
+                <img id="mock-chat-wp" class="mock-wp mock-wp-chat" alt="">
+                <img id="mock-col-wp" class="mock-wp mock-wp-col" alt="">
+                <div class="mock-veil"></div>
+              </div>
 
-            <div class="mock-stage mock-stage-home" id="mock-stage-home">
-              <div class="mock-home-pill">晚上好，今天想一起做点什么？</div>
-              <div class="mock-composer">
-                <div class="mock-composer-placeholder">输入你的想法，或输入 /theme 自定义界面主题…</div>
-                <div class="mock-composer-actions">
-                  <span class="mock-chip">Dark</span>
+              <div class="mock-topbar">
+                <span id="mock-topbar-title">星夜樱粉 (Starlit Sakura)</span>
+                <span class="mock-topbar-badge" id="mock-contrast-badge">Standard</span>
+              </div>
+
+              <div class="mock-stage mock-stage-home" id="mock-stage-home">
+                <div class="mock-home-pill">晚上好，今天想一起做点什么？</div>
+                <div class="mock-composer">
+                  <div class="mock-composer-placeholder">输入你的想法，或输入 /theme 自定义界面主题…</div>
+                  <div class="mock-composer-actions">
+                    <span class="mock-chip">Dark</span>
+                    <span class="mock-send-btn">发送 ↑</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mock-stage mock-stage-chat" id="mock-stage-chat" hidden>
+                <div class="mock-user-bubble">帮我检查一下当前主题的对比度和代码块配色，确保菜单和正文都清晰护眼。</div>
+                <div class="mock-assistant-prose">
+                  <p>
+                    已校验完成：正文、侧边栏菜单与卡片均通过 <strong>WCAG AA</strong> 对比度标准，
+                    行内代码 <code class="mock-inline-code">plugins/*/themes/*.json</code> 与
+                    <a class="mock-link" href="#preview">在线预览链接</a> 在深色背景上清晰易读。
+                  </p>
+                  <div class="mock-status-row">
+                    <span class="status-pill is-success">✓ 对比度通过</span>
+                    <span class="status-pill is-warning">! Strong 可增强遮罩</span>
+                    <span class="status-pill is-error">✕ 零低对比警告</span>
+                  </div>
+                  <pre class="mock-codeblock"><code id="mock-code-content"></code></pre>
+                </div>
+                <div class="mock-composer mock-composer-compact">
+                  <span class="mock-composer-placeholder">继续微调配色或壁纸透明度…</span>
                   <span class="mock-send-btn">发送 ↑</span>
                 </div>
               </div>
             </div>
+          </div>
 
-            <div class="mock-stage mock-stage-chat" id="mock-stage-chat" hidden>
-              <div class="mock-user-bubble">帮我检查一下当前主题的对比度和代码块配色，确保菜单和正文都清晰护眼。</div>
-              <div class="mock-assistant-prose">
-                <p>
-                  已校验完成：正文、侧边栏菜单与卡片均通过 <strong>WCAG AA</strong> 对比度标准，
-                  行内代码 <code class="mock-inline-code">plugins/*/themes/*.json</code> 与
-                  <a class="mock-link" href="#preview">在线预览链接</a> 在深色背景上清晰易读。
-                </p>
-                <div class="mock-status-row">
-                  <span class="status-pill is-success">✓ 对比度通过</span>
-                  <span class="status-pill is-warning">! Strong 可增强遮罩</span>
-                  <span class="status-pill is-error">✕ 零低对比警告</span>
-                </div>
-                <pre class="mock-codeblock"><code id="mock-code-content"></code></pre>
+          <div class="inspector-row">
+            <div class="inspector-card">
+              <h3 class="inspector-title">核心色板（点击复制色值）</h3>
+              <div class="swatch-grid" id="swatch-grid"></div>
+            </div>
+
+            <div class="inspector-card">
+              <h3 class="inspector-title">WCAG 2.1 对比度实时校验</h3>
+              <div class="contrast-list" id="contrast-list"></div>
+            </div>
+
+            <div class="inspector-card inspector-card-install">
+              <div class="single-install-head">
+                <h3 class="inspector-title">当前主题与单装</h3>
+                <button type="button" class="mini-copy-btn" id="share-link-btn">复制直达链接</button>
               </div>
-              <div class="mock-composer mock-composer-compact">
-                <span class="mock-composer-placeholder">继续微调配色或壁纸透明度…</span>
-                <span class="mock-send-btn">发送 ↑</span>
+              <p class="active-theme-desc" id="active-theme-desc"></p>
+              <div class="active-theme-tags" id="active-theme-tags"></div>
+              <div class="single-install-row">
+                <code class="single-install-cmd" id="single-install-cmd">./scripts/install.sh starlit-sakura-theme</code>
+                <button type="button" class="mini-copy-btn" id="single-copy-btn">复制</button>
               </div>
             </div>
           </div>
-        </div>
 
-        <aside class="inspector-panel">
-          <div class="inspector-card">
-            <h3 class="inspector-title">核心色板（点击复制色值）</h3>
-            <div class="swatch-grid" id="swatch-grid"></div>
-          </div>
-          <div class="inspector-card">
-            <h3 class="inspector-title">WCAG 2.1 对比度实时校验</h3>
-            <div class="contrast-list" id="contrast-list"></div>
-          </div>
-          <div class="inspector-card">
-            <div class="single-install-head">
-              <h3 class="inspector-title">单独安装此主题</h3>
-              <button type="button" class="mini-copy-btn" id="single-copy-btn">复制</button>
-            </div>
-            <code class="single-install-cmd" id="single-install-cmd">./scripts/install.sh starlit-sakura-theme</code>
-          </div>
-        </aside>
+          <p class="keyboard-hint">提示：点击左侧任意主题卡片即可原位实时预览，也可使用键盘 <code>←</code> / <code>→</code> 方向键快速切换。</p>
+        </div>
       </div>
     </section>
 
-    <section class="section container" id="gallery">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">主题画廊</h2>
-          <p class="section-sub">全部主题列表由 <code>catalog.json</code> 动态驱动，自动拉取对应独立插件中的主题 JSON。</p>
-        </div>
-        <div class="filter-bar" id="filter-bar" aria-label="主题标签筛选"></div>
-      </div>
-      <div class="gallery-grid" id="gallery-grid"></div>
-    </section>
-
-    <section class="section container" id="install">
+    <section class="section container-wide" id="install">
       <div class="section-head">
         <div>
           <h2 class="section-title">安装与扩展指南</h2>
@@ -223,7 +244,7 @@ git pull
     </section>
   </main>
 
-  <footer class="site-footer container">
+  <footer class="site-footer container-wide">
     <p>
       <span id="footer-brand">My Antigravity Themes</span> ·
       <a id="footer-repo-link" href="https://github.com/ahao430/my-antigravity-themes" target="_blank" rel="noopener noreferrer">ahao430/my-antigravity-themes</a>
