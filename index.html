@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Antigravity Themes · 深色二次元主题合集</title>
-  <meta name="description" content="面向 Antigravity 的高对比度深色二次元主题合集，支持配置驱动扩展与一键安装。">
+  <title>My Antigravity Themes · 深色二次元主题仓库</title>
+  <meta name="description" content="面向 Antigravity 的高对比度深色二次元主题仓库（多插件 Monorepo），支持全量安装、按需单装与配置驱动扩展。">
   <link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
   <link rel="stylesheet" href="./site/styles.css">
 </head>
@@ -37,9 +37,9 @@
         <span class="pill-dot"></span>
         <span id="active-theme-pill-text">正在加载主题配置…</span>
       </div>
-      <h1 class="hero-title" id="site-subtitle">深色二次元 Antigravity 主题合集</h1>
+      <h1 class="hero-title" id="site-subtitle">深色二次元 Antigravity 主题仓库</h1>
       <p class="hero-desc" id="site-description">
-        全套主题均为深色高对比度护眼配色（WCAG AA/AAA），菜单栏与对话框拥有鲜明角色主题色，首页与聊天区搭载低干扰专属壁纸与边缘动态装饰。
+        采用多插件 Monorepo 架构（方案 B），无单包 32 套上限、支持全量安装或按需单装；全套主题均为深色高对比度护眼配色（WCAG AA/AAA），菜单栏与对话框拥有鲜明角色主题色。
       </p>
 
       <div class="install-bar">
@@ -47,7 +47,7 @@
           <button type="button" class="proto-btn is-active" data-proto="https" role="tab" aria-selected="true">HTTPS</button>
           <button type="button" class="proto-btn" data-proto="ssh" role="tab" aria-selected="false">SSH</button>
         </div>
-        <code class="install-cmd" id="hero-install-cmd">git clone https://github.com/ahao430/my-antigravity-themes.git ~/.gemini/config/plugins/my-antigravity-themes</code>
+        <code class="install-cmd" id="hero-install-cmd">git clone https://github.com/ahao430/my-antigravity-themes.git ~/workspace/my-antigravity-themes && ~/workspace/my-antigravity-themes/scripts/install.sh</code>
         <button type="button" class="btn-primary copy-btn" id="hero-copy-btn">复制命令</button>
       </div>
 
@@ -101,7 +101,7 @@
             </div>
             <div class="mock-sidebar-footer">
               <span class="mock-status-dot"></span>
-              <span id="mock-mode-label">Dark · Plan A 合集</span>
+              <span id="mock-mode-label">Dark · 独立插件</span>
             </div>
           </aside>
 
@@ -134,7 +134,7 @@
               <div class="mock-assistant-prose">
                 <p>
                   已校验完成：正文、侧边栏菜单与卡片均通过 <strong>WCAG AA</strong> 对比度标准，
-                  行内代码 <code class="mock-inline-code">themes/*.json</code> 与
+                  行内代码 <code class="mock-inline-code">plugins/*/themes/*.json</code> 与
                   <a class="mock-link" href="#preview">在线预览链接</a> 在深色背景上清晰易读。
                 </p>
                 <div class="mock-status-row">
@@ -161,6 +161,13 @@
             <h3 class="inspector-title">WCAG 2.1 对比度实时校验</h3>
             <div class="contrast-list" id="contrast-list"></div>
           </div>
+          <div class="inspector-card">
+            <div class="single-install-head">
+              <h3 class="inspector-title">单独安装此主题</h3>
+              <button type="button" class="mini-copy-btn" id="single-copy-btn">复制</button>
+            </div>
+            <code class="single-install-cmd" id="single-install-cmd">./scripts/install.sh starlit-sakura-theme</code>
+          </div>
         </aside>
       </div>
     </section>
@@ -169,7 +176,7 @@
       <div class="section-head">
         <div>
           <h2 class="section-title">主题画廊</h2>
-          <p class="section-sub">全部主题列表由 <code>catalog.json</code> 动态驱动，自动拉取对应主题 JSON 渲染色板与壁纸。</p>
+          <p class="section-sub">全部主题列表由 <code>catalog.json</code> 动态驱动，自动拉取对应独立插件中的主题 JSON。</p>
         </div>
         <div class="filter-bar" id="filter-bar" aria-label="主题标签筛选"></div>
       </div>
@@ -180,36 +187,37 @@
       <div class="section-head">
         <div>
           <h2 class="section-title">安装与扩展指南</h2>
-          <p class="section-sub">单插件合集架构（方案 A），Antigravity 自动发现并支持 <code>git pull</code> 无痛更新，最多可收纳 32 套主题。</p>
+          <p class="section-sub">多插件 Monorepo 架构（方案 B），每个主题独立启停、无单包 32 套上限，支持全量或按需单装。</p>
         </div>
       </div>
       <div class="guide-grid">
         <article class="guide-card">
           <div class="guide-step">01</div>
-          <h3>一键安装到 Antigravity</h3>
-          <p>直接克隆到全局插件目录即可自动加载，不需要手动拷贝单套主题：</p>
-          <pre class="guide-code"><code id="guide-clone-code">git clone https://github.com/ahao430/my-antigravity-themes.git \
-  ~/.gemini/config/plugins/my-antigravity-themes</code></pre>
-          <p class="guide-note">之后在插件页的 <strong>Themes</strong> 卡片点击 <strong>Apply</strong>，或前往 <strong>Settings &gt; Appearance &gt; Preset</strong> 自由切换。</p>
+          <h3>全量或按需单装</h3>
+          <p>克隆仓库后运行脚本，默认软链接到全局插件目录（也支持 <code>--copy</code> 或 Windows <code>install.ps1</code>）：</p>
+          <pre class="guide-code"><code id="guide-clone-code">git clone https://github.com/ahao430/my-antigravity-themes.git ~/workspace/my-antigravity-themes
+~/workspace/my-antigravity-themes/scripts/install.sh</code></pre>
+          <p class="guide-note">只想装某几套时传入插件名：<code>./scripts/install.sh hatsune-miku-theme katou-megumi-theme</code></p>
         </article>
 
         <article class="guide-card">
           <div class="guide-step">02</div>
-          <h3>日常更新与同步</h3>
-          <p>仓库有新主题或配色优化时，进入插件目录执行一次拉取即可热刷新：</p>
-          <pre class="guide-code"><code>cd ~/.gemini/config/plugins/my-antigravity-themes
-git pull</code></pre>
-          <p class="guide-note">你当前选中的主题保存在应用配置中，拉取更新不会覆盖你的个人偏好。</p>
+          <h3>更新与卸载</h3>
+          <p>软链接模式下只需在仓库拉取最新代码，所有已安装主题自动热刷新：</p>
+          <pre class="guide-code"><code>cd ~/workspace/my-antigravity-themes
+git pull
+# 如需卸载指定或全部主题：
+./scripts/install.sh --uninstall</code></pre>
+          <p class="guide-note">你当前选中的主题保存在应用配置中，拉取更新不会覆盖个人偏好。</p>
         </article>
 
         <article class="guide-card">
           <div class="guide-step">03</div>
-          <h3>新增主题只需维护配置</h3>
-          <p>展示页完全读取 <code>catalog.json</code> 和各主题 JSON，无需改动任何 HTML / CSS / JS：</p>
-          <pre class="guide-code"><code>1. 新增 assets/&lt;id&gt;/（壁纸、logo.svg、column-decor.svg）
-2. 新增 themes/&lt;id&gt;.json（配色、语法高亮与壁纸路径）
-3. 在 catalog.json 的 themes 数组追加 1 条记录
-4. 顺手更新 README.md 表格并 git push</code></pre>
+          <h3>扩展新主题（零网页代码改动）</h3>
+          <p>展示页完全由 <code>catalog.json</code> 和各插件主题 JSON 驱动，扩展无数量上限：</p>
+          <pre class="guide-code"><code>1. 新建 plugins/&lt;plugin-name&gt;/（含 plugin.json、themes/&lt;id&gt;.json、assets/）
+2. 在 catalog.json 的 themes 数组追加 1 条记录
+3. 更新 README.md 表格并 git push</code></pre>
         </article>
       </div>
     </section>
@@ -219,7 +227,7 @@ git pull</code></pre>
     <p>
       <span id="footer-brand">My Antigravity Themes</span> ·
       <a id="footer-repo-link" href="https://github.com/ahao430/my-antigravity-themes" target="_blank" rel="noopener noreferrer">ahao430/my-antigravity-themes</a>
-      · Config-driven GitHub Pages showcase
+      · Multi-plugin Monorepo · Config-driven GitHub Pages
     </p>
   </footer>
 

@@ -44,17 +44,17 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/your-lie-in-april/home-wallpaper.jpg",
+      "src": "assets/home-wallpaper.jpg",
       "rendering": "auto",
       "opacity": 0.78
     },
     "chat": {
-      "src": "assets/your-lie-in-april/home-wallpaper.jpg",
+      "src": "assets/home-wallpaper.jpg",
       "rendering": "auto",
       "opacity": 0.22
     },
     "chatColumn": {
-      "src": "assets/your-lie-in-april/column-decor.svg",
+      "src": "assets/column-decor.svg",
       "rendering": "auto",
       "opacity": 0.9
     }

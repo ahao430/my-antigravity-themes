@@ -44,17 +44,17 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/shiina-mashiro/home-wallpaper.jpg",
+      "src": "assets/home-wallpaper.jpg",
       "rendering": "auto",
       "opacity": 0.78
     },
     "chat": {
-      "src": "assets/shiina-mashiro/home-wallpaper.jpg",
+      "src": "assets/home-wallpaper.jpg",
       "rendering": "auto",
       "opacity": 0.22
     },
     "chatColumn": {
-      "src": "assets/shiina-mashiro/column-decor.svg",
+      "src": "assets/column-decor.svg",
       "rendering": "auto",
       "opacity": 0.9
     }

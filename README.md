@@ -1,66 +1,82 @@
-# My Antigravity Themes · 深色二次元主题合集
+# My Antigravity Themes · 深色二次元主题仓库
 
 [![GitHub Pages](https://img.shields.io/badge/Live_Preview-GitHub_Pages-39c5bb?style=flat-square)](https://ahao430.github.io/my-antigravity-themes/)
+[![Architecture](https://img.shields.io/badge/Architecture-Multi--Plugin_Monorepo-7ec4ff?style=flat-square)](#目录结构)
 [![Themes](https://img.shields.io/badge/Themes-6_Dark_Anime-f497ba?style=flat-square)](#主题一览)
 
-面向 **Antigravity** 的深色二次元主题合集（方案 A：单插件多主题架构）。
+面向 **Antigravity** 的深色二次元主题仓库（**方案 B：多插件 Monorepo**）。
 
 - **在线互动预览**：<https://ahao430.github.io/my-antigravity-themes/>
-- **设计原则**：全套主题均为深色护眼基底，**菜单栏与对话框拥有鲜明角色主题色**，全部文字与代码高亮均通过 WCAG 2.1 AA/AAA 对比度校验；首页与聊天区采用低干扰壁纸与**仅分布在左右外缘**的动态装饰 SVG，正文与代码块始终清晰易读。
+- **架构优势**：每套主题都是独立自包含插件，**无单包 32 套上限**，可单独启停/卸载，支持一键全量安装或按需挑选安装。
+- **设计原则**：全套主题均为深色护眼基底，**菜单栏与对话框拥有鲜明角色主题色**，文字与代码高亮全部通过 WCAG 2.1 AA/AAA 对比度校验；首页与聊天区采用低干扰壁纸与**仅分布在左右外缘**的动态装饰 SVG，正文与代码块始终清晰易读。
 
 ---
 
 ## 主题一览
 
-| 预览 | 主题 | 来源 / 系列 | 主色与基底 | 特点 |
+| 预览 | 主题 | 插件名（单装参数） | 来源 / 系列 | 主色与基底 |
 | :--- | :--- | :--- | :--- | :--- |
-| <img src="assets/starlit-sakura/home-wallpaper.jpg" width="200" alt="星夜樱粉"> | **星夜樱粉**<br>`starlit-sakura` | 原创星夜系列 | 暮紫 `#1d1733` · 樱粉 `#f497ba` · 月光蓝 `#94ccff` | 弯月樱枝收束四角，边缘樱瓣微光闪烁 |
-| <img src="assets/miku-39/home-wallpaper.jpg" width="200" alt="初音未来"> | **初音未来**<br>`miku-39` | VOCALOID | 深青 `#11222c` · 葱绿 `#39c5bb` · 洋红 `#ff78ad` | 全息五线谱与应援棒海，边缘均衡器刻度 |
-| <img src="assets/shiina-mashiro/home-wallpaper.jpg" width="200" alt="椎名真白"> | **椎名真白**<br>`shiina-mashiro` | 樱花庄的宠物女孩 | 暖灰紫 `#221d28` · 香槟金 `#f0cd80` · 天青 `#9ec8f5` | 暮色画室油画笔触与金色星尘 |
-| <img src="assets/katou-megumi/home-wallpaper.jpg" width="200" alt="加藤惠"> | **加藤惠**<br>`katou-megumi` | 路人女主的养成方法 | 暮玫可可 `#251b21` · 珊瑚粉 `#f2a7b5` · 象牙白 `#f7eff1` | 东京春暮樱坡与白贝雷帽回眸意象 |
-| <img src="assets/your-lie-in-april/home-wallpaper.jpg" width="200" alt="四月是你的谎言"> | **四月是你的谎言**<br>`your-lie-in-april` | 古典音乐番剧 | 宝石蓝 `#142038` · 四月天蓝 `#7ec4ff` · 春樱 `#f7a8c4` | 星夜小提琴、三角钢琴剪影与琴键节拍条 |
-| <img src="assets/nodame-cantabile/home-wallpaper.jpg" width="200" alt="交响情人梦"> | **交响情人梦**<br>`nodame-cantabile` | 古典音乐番剧 | 桃花心木 `#251a17` · 琥珀金 `#eab866` · 象牙白 `#f7f1e6` | 欧式音乐厅吊灯微光、指挥棒金芒与双音符 |
+| <img src="plugins/starlit-sakura-theme/assets/home-wallpaper.jpg" width="190" alt="星夜樱粉"> | **星夜樱粉** | `starlit-sakura-theme` | 原创星夜系列 | 暮紫 `#1d1733` · 樱粉 `#f497ba` · 月光蓝 `#94ccff` |
+| <img src="plugins/hatsune-miku-theme/assets/home-wallpaper.jpg" width="190" alt="初音未来"> | **初音未来** | `hatsune-miku-theme` | VOCALOID | 深青 `#11222c` · 葱绿 `#39c5bb` · 洋红 `#ff78ad` |
+| <img src="plugins/shiina-mashiro-theme/assets/home-wallpaper.jpg" width="190" alt="椎名真白"> | **椎名真白** | `shiina-mashiro-theme` | 樱花庄的宠物女孩 | 暖灰紫 `#221d28` · 香槟金 `#f0cd80` · 天青 `#9ec8f5` |
+| <img src="plugins/katou-megumi-theme/assets/home-wallpaper.jpg" width="190" alt="加藤惠"> | **加藤惠** | `katou-megumi-theme` | 路人女主的养成方法 | 暮玫可可 `#251b21` · 珊瑚粉 `#f2a7b5` · 象牙白 `#f7eff1` |
+| <img src="plugins/your-lie-in-april-theme/assets/home-wallpaper.jpg" width="190" alt="四月是你的谎言"> | **四月是你的谎言** | `your-lie-in-april-theme` | 古典音乐番剧 | 宝石蓝 `#142038` · 四月天蓝 `#7ec4ff` · 春樱 `#f7a8c4` |
+| <img src="plugins/nodame-cantabile-theme/assets/home-wallpaper.jpg" width="190" alt="交响情人梦"> | **交响情人梦** | `nodame-cantabile-theme` | 古典音乐番剧 | 桃花心木 `#251a17` · 琥珀金 `#eab866` · 象牙白 `#f7f1e6` |
 
 ---
 
-## 快速安装
+## 安装与管理
 
-### 方式一：直接克隆到 Antigravity 插件目录（推荐）
+### macOS / Linux（默认软链接，`git pull` 自动更新）
 
-HTTPS：
-
-```bash
-git clone https://github.com/ahao430/my-antigravity-themes.git \
-  ~/.gemini/config/plugins/my-antigravity-themes
-```
-
-SSH：
-
-```bash
-git clone git@github.com:ahao430/my-antigravity-themes.git \
-  ~/.gemini/config/plugins/my-antigravity-themes
-```
-
-### 方式二：开发维护推荐（软链接）
-
-如果你习惯把仓库放在 `~/workspace/` 下统一管理：
+先克隆仓库：
 
 ```bash
 git clone git@github.com:ahao430/my-antigravity-themes.git ~/workspace/my-antigravity-themes
-ln -s ~/workspace/my-antigravity-themes ~/.gemini/config/plugins/my-antigravity-themes
+cd ~/workspace/my-antigravity-themes
 ```
 
-> **注意**：请软链接**整个插件目录**，不要单独软链接某一张壁纸到插件目录外部（安全校验会忽略越界壁纸）。
+常用命令：
+
+```bash
+# 1. 安装全部主题（软链接到 ~/.gemini/config/plugins/）
+./scripts/install.sh
+
+# 2. 只安装指定主题
+./scripts/install.sh hatsune-miku-theme katou-megumi-theme
+
+# 3. 查看仓库内所有可用主题插件
+./scripts/install.sh --list
+
+# 4. 改用拷贝模式安装（不软链接）
+./scripts/install.sh --copy
+
+# 5. 卸载指定或全部本仓库主题
+./scripts/install.sh --uninstall hatsune-miku-theme
+./scripts/install.sh --uninstall
+```
+
+### Windows PowerShell
+
+```powershell
+git clone https://github.com/ahao430/my-antigravity-themes.git
+cd my-antigravity-themes
+.\scripts\install.ps1                                 # 安装全部
+.\scripts\install.ps1 hatsune-miku-theme              # 按需单装
+.\scripts\install.ps1 -Uninstall                      # 卸载全部
+```
 
 ### 启用与更新
 
-1. 打开 Antigravity 插件页 **My Antigravity Themes · 二次元深色主题合集**，在 **Themes** 列表中点击喜欢的卡片上的 **Apply**（或前往 **Settings > Appearance > Preset** 随时切换）。
-2. 后续更新只需拉取最新代码，主题自动热刷新，不会覆盖你当前选中的偏好：
+1. 打开 Antigravity 插件页，点击任意已安装主题卡片进入详情，在 **Themes** 中点击 **Apply**（或前往 **Settings > Appearance > Preset** 随时切换）。
+2. 软链接模式下，后续更新只需在仓库执行 `git pull`，全部已装主题自动热刷新且不会覆盖个人偏好：
 
 ```bash
-cd ~/.gemini/config/plugins/my-antigravity-themes
+cd ~/workspace/my-antigravity-themes
 git pull
 ```
+
+> **注意**：请软链接**整个子插件目录**（脚本默认行为），不要单独软链接某张壁纸到插件目录外部（安全校验会忽略越界壁纸）。
 
 ---
 
@@ -68,35 +84,44 @@ git pull
 
 ```text
 my-antigravity-themes/
-├── plugin.json                # Antigravity 插件清单
-├── catalog.json               # GitHub Pages 展示页配置文件（单一数据源）
-├── index.html                 # 展示页入口（纯静态，相对路径）
+├── plugins/                       # 每个子目录都是一个独立的 Antigravity 插件
+│   ├── starlit-sakura-theme/
+│   │   ├── plugin.json
+│   │   ├── themes/starlit-sakura.json
+│   │   └── assets/
+│   │       ├── logo.svg
+│   │       ├── home-wallpaper.jpg
+│   │       └── column-decor.svg
+│   ├── hatsune-miku-theme/
+│   ├── shiina-mashiro-theme/
+│   ├── katou-megumi-theme/
+│   ├── your-lie-in-april-theme/
+│   └── nodame-cantabile-theme/
+├── scripts/
+│   ├── install.sh                 # macOS / Linux 安装、更新、卸载脚本
+│   └── install.ps1                # Windows PowerShell 安装、卸载脚本
+├── catalog.json                   # GitHub Pages 展示页配置文件（单一数据源）
+├── index.html                     # 展示页入口（纯静态，相对路径）
 ├── site/
-│   ├── styles.css             # 由 CSS 变量驱动的响应式样式
-│   └── app.js                 # 动态加载 catalog.json + 各主题 JSON 并计算 WCAG 对比度
-├── themes/                    # 主题定义文件（单插件最多支持 32 套）
-│   └── <id>.json
+│   ├── styles.css                 # 由 CSS 变量驱动的响应式样式
+│   └── app.js                     # 动态加载 catalog.json + 各插件主题 JSON 并计算 WCAG 对比度
 ├── assets/
-│   ├── logo.svg               # 合集插件图标
-│   └── <id>/
-│       ├── logo.svg           # 主题专属图标
-│       ├── home-wallpaper.jpg # 首页 / 聊天区壁纸（<= 4 MiB）
-│       └── column-decor.svg   # 聊天区边缘装饰 SVG（<= 512 KiB）
-├── .nojekyll                  # 禁用 Jekyll，直出静态文件
+│   └── logo.svg                   # 仓库展示页图标
+├── .nojekyll                      # 禁用 Jekyll，直出静态文件
 └── README.md
 ```
 
 ---
 
-## 扩展新主题（无需改动网页代码）
+## 扩展新主题（无数量上限，零网页代码改动）
 
-展示页完全由 `catalog.json` 和 `themes/*.json` 动态驱动，后续新增一套主题只需 3 步：
+展示页完全由 `catalog.json` 和各插件的 `themes/<id>.json` 动态驱动，后续新增一套主题只需 3 步：
 
-1. **添加资源文件**：在 `assets/<new-id>/` 下放入 `logo.svg`、`home-wallpaper.jpg`（可选）与 `column-decor.svg`（可选）。
-2. **添加主题配置**：在 `themes/<new-id>.json` 中编写 `id`、`label`、`mode`、`seeds`、`syntax` 与 `wallpapers`（路径使用 `assets/<new-id>/...`）。
-3. **登记到展示列表与文档**：
-   - 在 `catalog.json` 的 `themes` 数组追加一条记录（`id`、`title`、`englishTitle`、`series`、`tagline`、`description`、`tags`、`themeFile`、`logo`）。
-   - 更新本 `README.md` 的主题表格，提交并 `git push`。
+1. **新建独立插件目录**：在 `plugins/<plugin-name>/` 下放入 `plugin.json`、`themes/<id>.json` 以及 `assets/`（`logo.svg`、`home-wallpaper.jpg`、`column-decor.svg`）。
+2. **登记到展示列表与文档**：
+   - 在 `catalog.json` 的 `themes` 数组追加一条记录（`id`、`pluginName`、`pluginDir`、`title`、`englishTitle`、`series`、`tagline`、`description`、`tags`、`themeFile`、`logo`）。
+   - 更新本 `README.md` 的主题表格。
+3. **提交并启用**：`git push` 后网页自动收录新主题；本地执行 `./scripts/install.sh <plugin-name>` 即可安装。
 
 ---
 

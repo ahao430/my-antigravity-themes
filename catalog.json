@@ -1,17 +1,19 @@
 {
   "site": {
     "title": "My Antigravity Themes",
-    "subtitle": "深色二次元 Antigravity 主题合集",
-    "description": "全套主题均为深色高对比度护眼配色（WCAG AA/AAA），菜单栏与对话框拥有鲜明角色主题色，首页与聊天区搭载低干扰专属壁纸与边缘动态装饰。",
+    "subtitle": "深色二次元 Antigravity 主题仓库",
+    "description": "采用多插件 Monorepo 架构（方案 B），无单包 32 套上限、支持全量安装或按需单装；全套主题均为深色高对比度护眼配色（WCAG AA/AAA），菜单栏与对话框拥有鲜明角色主题色。",
     "repo": "https://github.com/ahao430/my-antigravity-themes",
     "sshClone": "git@github.com:ahao430/my-antigravity-themes.git",
     "httpsClone": "https://github.com/ahao430/my-antigravity-themes.git",
-    "pluginDirName": "my-antigravity-themes",
+    "repoDirName": "my-antigravity-themes",
     "defaultThemeId": "starlit-sakura"
   },
   "themes": [
     {
       "id": "starlit-sakura",
+      "pluginName": "starlit-sakura-theme",
+      "pluginDir": "plugins/starlit-sakura-theme",
       "title": "星夜樱粉",
       "englishTitle": "Starlit Sakura",
       "series": "原创星夜系列",
@@ -19,10 +21,12 @@
       "description": "深靛暮紫底色搭配柔樱粉描边与月光蓝链接，弯月樱枝收束四角，正文与代码块始终保持高对比清晰度。",
       "tags": ["原创", "樱花", "治愈"],
       "themeFile": "themes/starlit-sakura.json",
-      "logo": "assets/starlit-sakura/logo.svg"
+      "logo": "assets/logo.svg"
     },
     {
       "id": "miku-39",
+      "pluginName": "hatsune-miku-theme",
+      "pluginDir": "plugins/hatsune-miku-theme",
       "title": "初音未来",
       "englishTitle": "Miku 39",
       "series": "VOCALOID",
@@ -30,10 +34,12 @@
       "description": "以经典葱绿与洋红发饰点缀深青夜空菜单和对话框，搭配全息五线谱、应援棒海与边缘均衡器微光。",
       "tags": ["虚拟歌姬", "音乐", "科技感"],
       "themeFile": "themes/miku-39.json",
-      "logo": "assets/miku-39/logo.svg"
+      "logo": "assets/logo.svg"
     },
     {
       "id": "shiina-mashiro",
+      "pluginName": "shiina-mashiro-theme",
+      "pluginDir": "plugins/shiina-mashiro-theme",
       "title": "椎名真白",
       "englishTitle": "Shiina Mashiro",
       "series": "樱花庄的宠物女孩",
@@ -41,10 +47,12 @@
       "description": "温暖优雅的深暖灰紫与香槟金边对话框，融入油画笔触曲线与金色星尘，兼具艺术感与长时间阅读舒适度。",
       "tags": ["角色", "艺术", "温暖"],
       "themeFile": "themes/shiina-mashiro.json",
-      "logo": "assets/shiina-mashiro/logo.svg"
+      "logo": "assets/logo.svg"
     },
     {
       "id": "katou-megumi",
+      "pluginName": "katou-megumi-theme",
+      "pluginDir": "plugins/katou-megumi-theme",
       "title": "加藤惠",
       "englishTitle": "Katou Megumi",
       "series": "路人女主的养成方法",
@@ -52,10 +60,12 @@
       "description": "温柔沉静的暮玫可可底色与柔和珊瑚粉边框，再现春暮东京樱坡与白贝雷帽回眸的清风质感。",
       "tags": ["角色", "樱花", "治愈"],
       "themeFile": "themes/katou-megumi.json",
-      "logo": "assets/katou-megumi/logo.svg"
+      "logo": "assets/logo.svg"
     },
     {
       "id": "your-lie-in-april",
+      "pluginName": "your-lie-in-april-theme",
+      "pluginDir": "plugins/your-lie-in-april-theme",
       "title": "四月是你的谎言",
       "englishTitle": "Your Lie in April",
       "series": "古典音乐番剧",
@@ -63,10 +73,12 @@
       "description": "深邃宝石蓝菜单与樱粉微光描边卡片，结合小提琴金光、琴键剪影与飘落樱瓣，演绎春日星夜乐章。",
       "tags": ["番剧", "音乐", "樱花"],
       "themeFile": "themes/your-lie-in-april.json",
-      "logo": "assets/your-lie-in-april/logo.svg"
+      "logo": "assets/logo.svg"
     },
     {
       "id": "nodame-cantabile",
+      "pluginName": "nodame-cantabile-theme",
+      "pluginDir": "plugins/nodame-cantabile-theme",
       "title": "交响情人梦",
       "englishTitle": "Nodame Cantabile",
       "series": "古典音乐番剧",
@@ -74,7 +86,7 @@
       "description": "欧洲音乐厅桃花心木深底搭配琥珀金边框与象牙白文字，点缀指挥棒金芒与双音符，沉稳大气且耐看。",
       "tags": ["番剧", "音乐", "温暖"],
       "themeFile": "themes/nodame-cantabile.json",
-      "logo": "assets/nodame-cantabile/logo.svg"
+      "logo": "assets/logo.svg"
     }
   ]
 }

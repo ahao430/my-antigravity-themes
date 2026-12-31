@@ -911,6 +911,47 @@ button, input {
   color: var(--warning);
 }
 
+.single-install-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.single-install-head .inspector-title {
+  margin: 0;
+}
+
+.mini-copy-btn {
+  border: 1px solid color-mix(in srgb, var(--primary) 45%, transparent);
+  background: color-mix(in srgb, var(--primary) 16%, transparent);
+  color: var(--primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.mini-copy-btn:hover {
+  background: var(--primary);
+  color: var(--primary-fg);
+}
+
+.single-install-cmd {
+  display: block;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 0.73rem;
+  color: var(--code-fg);
+  background: color-mix(in srgb, var(--active-sidebar) 82%, transparent);
+  border: 1px solid var(--active-border);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
 /* Filter Bar */
 .filter-bar {
   display: flex;

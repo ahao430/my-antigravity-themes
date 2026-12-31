@@ -16,6 +16,16 @@ function el(tag, className, text) {
   return node;
 }
 
+function resolvePluginPath(entry, relPath) {
+  if (!relPath) return "";
+  const cleanRel = relPath.replace(/^\.?\//, "");
+  if (entry.pluginDir) {
+    const cleanDir = entry.pluginDir.replace(/^\.?\//, "").replace(/\/$/, "");
+    return `./${cleanDir}/${cleanRel}`;
+  }
+  return `./${cleanRel}`;
+}
+
 function relativeLuminance(hex) {
   const clean = (hex || "#000000").replace("#", "").slice(0, 6);
   const full = clean.length === 3
@@ -65,20 +75,24 @@ async function copyText(text, label) {
 function buildInstallCommand() {
   const site = state.catalog?.site || {};
   const url = state.protocol === "ssh" ? site.sshClone : site.httpsClone;
-  const dirName = site.pluginDirName || "my-antigravity-themes";
-  return `git clone ${url} ~/.gemini/config/plugins/${dirName}`;
+  const repoDir = site.repoDirName || "my-antigravity-themes";
+  return `git clone ${url} ~/workspace/${repoDir} && ~/workspace/${repoDir}/scripts/install.sh`;
+}
+
+function buildSingleInstallCommand(entry) {
+  const target = entry?.pluginName || entry?.id || "";
+  return `./scripts/install.sh ${target}`;
 }
 
 function updateInstallCommands() {
-  const cmd = buildInstallCommand();
   const heroCmd = document.getElementById("hero-install-cmd");
-  if (heroCmd) heroCmd.textContent = cmd;
+  if (heroCmd) heroCmd.textContent = buildInstallCommand();
   const guideCmd = document.getElementById("guide-clone-code");
   if (guideCmd) {
     const site = state.catalog?.site || {};
     const url = state.protocol === "ssh" ? site.sshClone : site.httpsClone;
-    const dirName = site.pluginDirName || "my-antigravity-themes";
-    guideCmd.textContent = `git clone ${url} \\\n  ~/.gemini/config/plugins/${dirName}`;
+    const repoDir = site.repoDirName || "my-antigravity-themes";
+    guideCmd.textContent = `git clone ${url} ~/workspace/${repoDir}\n~/workspace/${repoDir}/scripts/install.sh`;
   }
 }
 
@@ -93,15 +107,19 @@ function renderCodeSnippet(entry) {
   if (!codeEl) return;
   codeEl.textContent = "";
 
+  const displayPath = entry.pluginDir
+    ? `${entry.pluginDir}/${entry.themeFile}`
+    : entry.themeFile;
+
   const tokens = [
-    ["tok-comment", `// themes/${entry.id}.json — 实时加载自仓库配置\n`],
+    ["tok-comment", `// ${displayPath} — 独立插件实时加载\n`],
     ["tok-keyword", "export const "],
     ["tok-variable", "theme"],
     ["tok-operator", " = "],
     ["tok-punctuation", "{\n  "],
-    ["tok-property", "id"],
+    ["tok-property", "plugin"],
     ["tok-punctuation", ": "],
-    ["tok-string", `"${entry.id}"`],
+    ["tok-string", `"${entry.pluginName || entry.id}"`],
     ["tok-punctuation", ",\n  "],
     ["tok-property", "mode"],
     ["tok-punctuation", ": "],
@@ -179,10 +197,19 @@ function renderInspector(entry) {
       const ratio = contrastRatio(fg, bg);
       const row = el("div", "contrast-row");
       row.appendChild(el("span", "", label));
-      const badge = el("span", `contrast-ratio${ratio < minReq ? " is-warn" : ""}`, `${ratio.toFixed(2)}:1 ${ratio >= 7 ? "AAA" : ratio >= minReq ? "AA" : "LOW"}`);
+      const badge = el(
+        "span",
+        `contrast-ratio${ratio < minReq ? " is-warn" : ""}`,
+        `${ratio.toFixed(2)}:1 ${ratio >= 7 ? "AAA" : ratio >= minReq ? "AA" : "LOW"}`
+      );
       row.appendChild(badge);
       contrastList.appendChild(row);
     }
+  }
+
+  const singleCmd = document.getElementById("single-install-cmd");
+  if (singleCmd) {
+    singleCmd.textContent = buildSingleInstallCommand(entry);
   }
 }
 
@@ -225,9 +252,9 @@ function applyTheme(id, updateHash = true) {
   setCssVar("--chat-wp-opacity", wallpapers.chat?.opacity ?? 0.22);
   setCssVar("--col-wp-opacity", wallpapers.chatColumn?.opacity ?? 0.9);
 
-  const homeSrc = wallpapers.home?.src ? `./${wallpapers.home.src}` : "";
-  const chatSrc = wallpapers.chat?.src ? `./${wallpapers.chat.src}` : homeSrc;
-  const colSrc = wallpapers.chatColumn?.src ? `./${wallpapers.chatColumn.src}` : "";
+  const homeSrc = resolvePluginPath(entry, wallpapers.home?.src);
+  const chatSrc = resolvePluginPath(entry, wallpapers.chat?.src) || homeSrc;
+  const colSrc = resolvePluginPath(entry, wallpapers.chatColumn?.src);
 
   const heroImg = document.getElementById("hero-backdrop-img");
   if (heroImg && homeSrc) heroImg.src = homeSrc;
@@ -246,9 +273,11 @@ function applyTheme(id, updateHash = true) {
   if (pillText) pillText.textContent = `当前预览：${entry.title} (${entry.englishTitle}) · ${entry.tagline}`;
 
   const mockLogo = document.getElementById("mock-theme-logo");
-  if (mockLogo) mockLogo.src = `./${entry.logo}`;
+  if (mockLogo) mockLogo.src = resolvePluginPath(entry, entry.logo);
   const mockName = document.getElementById("mock-theme-name");
   if (mockName) mockName.textContent = entry.title;
+  const mockModeLabel = document.getElementById("mock-mode-label");
+  if (mockModeLabel) mockModeLabel.textContent = entry.pluginName || "Dark · 独立插件";
   const mockTopTitle = document.getElementById("mock-topbar-title");
   if (mockTopTitle) mockTopTitle.textContent = entry.data.label || entry.title;
   const mockBadge = document.getElementById("mock-contrast-badge");
@@ -318,7 +347,7 @@ function renderGallery() {
 
     const media = el("div", "card-media");
     const wp = el("img", "card-wp");
-    wp.src = `./${entry.data.wallpapers?.home?.src || entry.logo}`;
+    wp.src = resolvePluginPath(entry, entry.data.wallpapers?.home?.src || entry.logo);
     wp.alt = `${entry.title} 主题壁纸预览`;
     wp.loading = "lazy";
     media.appendChild(wp);
@@ -335,7 +364,7 @@ function renderGallery() {
     const body = el("div", "card-body");
     const head = el("div", "card-head");
     const logo = el("img", "card-logo");
-    logo.src = `./${entry.logo}`;
+    logo.src = resolvePluginPath(entry, entry.logo);
     logo.alt = "";
     const titleWrap = el("div");
     titleWrap.appendChild(el("h3", "card-title", entry.title));
@@ -389,7 +418,15 @@ function bindControls() {
 
   const heroCopyBtn = document.getElementById("hero-copy-btn");
   if (heroCopyBtn) {
-    heroCopyBtn.addEventListener("click", () => copyText(buildInstallCommand(), "已复制安装命令"));
+    heroCopyBtn.addEventListener("click", () => copyText(buildInstallCommand(), "已复制全量安装命令"));
+  }
+
+  const singleCopyBtn = document.getElementById("single-copy-btn");
+  if (singleCopyBtn) {
+    singleCopyBtn.addEventListener("click", () => {
+      const entry = state.themes.find((t) => t.id === state.activeId);
+      if (entry) copyText(buildSingleInstallCommand(entry), `已复制单装命令：${entry.pluginName || entry.id}`);
+    });
   }
 
   document.querySelectorAll(".seg-btn").forEach((btn) => {
@@ -445,8 +482,9 @@ async function init() {
 
     const loaded = await Promise.all(
       (catalog.themes || []).map(async (meta) => {
-        const res = await fetch(`./${meta.themeFile}`, { cache: "no-store" });
-        if (!res.ok) throw new Error(`加载 ${meta.themeFile} 失败 (HTTP ${res.status})`);
+        const themeUrl = resolvePluginPath(meta, meta.themeFile);
+        const res = await fetch(themeUrl, { cache: "no-store" });
+        if (!res.ok) throw new Error(`加载 ${themeUrl} 失败 (HTTP ${res.status})`);
         const data = await res.json();
         return { ...meta, data };
       })
