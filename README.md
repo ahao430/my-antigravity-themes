@@ -2,7 +2,7 @@
 
 [![GitHub Pages](https://img.shields.io/badge/Live_Preview-GitHub_Pages-39c5bb?style=flat-square)](https://ahao430.github.io/my-antigravity-themes/)
 [![Architecture](https://img.shields.io/badge/Architecture-Multi--Plugin_Monorepo-7ec4ff?style=flat-square)](#目录结构)
-[![Themes](https://img.shields.io/badge/Themes-30_Dark_Anime-f497ba?style=flat-square)](#主题一览)
+[![Themes](https://img.shields.io/badge/Themes-33_Dark_Anime-f497ba?style=flat-square)](#主题一览)
 
 面向 **Antigravity** 的深色二次元主题仓库（**方案 B：多插件 Monorepo**）。
 
@@ -46,6 +46,9 @@
 | <img src="plugins/doax-nyotengu-theme/assets/home-wallpaper.jpg" width="190" alt="女天狗"> | **女天狗** | `doax-nyotengu-theme` | 死或生沙滩排球 | 鸦羽靛紫 `#1d162e` · 绯红折扇 `#f06c8e` · 暮紫星辉 `#cfa8ff` |
 | <img src="plugins/doax-momiji-theme/assets/home-wallpaper.jpg" width="190" alt="红叶"> | **红叶** | `doax-momiji-theme` | 死或生沙滩排球 | 暗红枫夜 `#25191d` · 珊瑚枫红 `#ff7e6b` · 灯火鎏金 `#ffd27d` |
 | <img src="plugins/doax-leifang-theme/assets/home-wallpaper.jpg" width="190" alt="雷芳"> | **雷芳** | `doax-leifang-theme` | 死或生沙滩排球 | 星海宝蓝 `#162233` · 织锦鎏金 `#ffcb6b` · 碧澜青绿 `#7ce6dc` |
+| <img src="plugins/ff7-tifa-swimsuit-theme/assets/home-wallpaper.jpg" width="190" alt="蒂法 · 太阳海岸"> | **蒂法 · 太阳海岸** | `ff7-tifa-swimsuit-theme` | 最终幻想 VII | 深海夜蓝 `#152233` · 珊瑚绯红 `#ff7a8a` · 魔晄碧澜 `#6ee8dc` |
+| <img src="plugins/kof-shermie-swimsuit-theme/assets/home-wallpaper.jpg" width="190" alt="夏尔米 · 雷夜海滨"> | **夏尔米 · 雷夜海滨** | `kof-shermie-swimsuit-theme` | 拳皇 | 午夜紫晶 `#201630` · 玫红花边 `#ff7eb3` · 幻紫星光 `#c6b3ff` |
+| <img src="plugins/kof-mai-swimsuit-theme/assets/home-wallpaper.jpg" width="190" alt="不知火舞 · 红炎海滩"> | **不知火舞 · 红炎海滩** | `kof-mai-swimsuit-theme` | 拳皇 | 绯暗夜幕 `#26161c` · 朱红花蝶扇 `#ff6b6b` · 暖灯流金 `#ffd175` |
 
 ---
 
@@ -144,7 +147,10 @@ my-antigravity-themes/
 │   ├── re-ada-wong-theme/
 │   ├── doax-nyotengu-theme/
 │   ├── doax-momiji-theme/
-│   └── doax-leifang-theme/
+│   ├── doax-leifang-theme/
+│   ├── ff7-tifa-swimsuit-theme/
+│   ├── kof-shermie-swimsuit-theme/
+│   └── kof-mai-swimsuit-theme/
 ├── scripts/
 │   ├── install.sh                 # macOS / Linux 安装、更新、卸载脚本
 │   └── install.ps1                # Windows PowerShell 安装、卸载脚本

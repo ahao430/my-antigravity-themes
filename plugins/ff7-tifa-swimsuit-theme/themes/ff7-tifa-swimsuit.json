@@ -1,0 +1,62 @@
+{
+  "id": "ff7-tifa-swimsuit",
+  "label": "蒂法 · 泳装 (FF7 Tifa Swimsuit)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0f1824",
+    "foreground": "#eef6fa",
+    "primary": "#ff7a8a",
+    "primaryForeground": "#22090d",
+    "codeForeground": "#6ee8dc",
+    "sidebar": "#152233",
+    "card": "#1c2d42",
+    "homeGlow": "#ff7a8a36",
+    "border": "#6ee8dc36",
+    "cardBorder": "#ff7a8a5e",
+    "link": "#85caff",
+    "success": "#7ee8bc",
+    "warning": "#ffd47a",
+    "error": "#ff7688",
+    "sidebarStrong": "#0c141f",
+    "cardStrong": "#243952",
+    "borderStrong": "#6ee8dc54",
+    "cardBorderStrong": "#ff7a8a85"
+  },
+  "syntax": {
+    "comment": "#8ea7bf",
+    "punctuation": "#abc2d6",
+    "property": "#85caff",
+    "deleted": "#ff7688",
+    "inserted": "#7ee8bc",
+    "tag": "#ff7a8a",
+    "constant": "#d6b8ff",
+    "number": "#ffd47a",
+    "string": "#94f0cc",
+    "attrName": "#ffd47a",
+    "builtin": "#6ee8dc",
+    "operator": "#ff7a8a",
+    "variable": "#eef6fa",
+    "attrValue": "#94f0cc",
+    "keyword": "#ff96a3",
+    "function": "#6ee8dc",
+    "className": "#ffe39e",
+    "regex": "#85caff"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "kof-shermie-swimsuit",
+  "label": "夏尔米 · 泳装 (KOF Shermie Swimsuit)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#160f21",
+    "foreground": "#f7effa",
+    "primary": "#ff7eb3",
+    "primaryForeground": "#210713",
+    "codeForeground": "#c6b3ff",
+    "sidebar": "#201630",
+    "card": "#2a1d40",
+    "homeGlow": "#ff7eb338",
+    "border": "#c6b3ff36",
+    "cardBorder": "#ff7eb361",
+    "link": "#7ee6ff",
+    "success": "#82e8c0",
+    "warning": "#ffd47a",
+    "error": "#ff758a",
+    "sidebarStrong": "#130c1d",
+    "cardStrong": "#34244f",
+    "borderStrong": "#c6b3ff54",
+    "cardBorderStrong": "#ff7eb385"
+  },
+  "syntax": {
+    "comment": "#a292bd",
+    "punctuation": "#c1b2d9",
+    "property": "#7ee6ff",
+    "deleted": "#ff758a",
+    "inserted": "#82e8c0",
+    "tag": "#ff7eb3",
+    "constant": "#c6b3ff",
+    "number": "#ffd47a",
+    "string": "#94f0cc",
+    "attrName": "#ffd47a",
+    "builtin": "#7ee6ff",
+    "operator": "#ff7eb3",
+    "variable": "#f7effa",
+    "attrValue": "#94f0cc",
+    "keyword": "#ff99c4",
+    "function": "#7ee6ff",
+    "className": "#ffe29e",
+    "regex": "#c6b3ff"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

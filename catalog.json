@@ -399,6 +399,45 @@
       "tags": ["游戏", "海边", "星光"],
       "themeFile": "themes/doax-leifang.json",
       "logo": "assets/logo.svg"
+    },
+    {
+      "id": "ff7-tifa-swimsuit",
+      "pluginName": "ff7-tifa-swimsuit-theme",
+      "pluginDir": "plugins/ff7-tifa-swimsuit-theme",
+      "title": "蒂法 · 太阳海岸",
+      "englishTitle": "FF7 Tifa Swimsuit",
+      "series": "最终幻想 VII",
+      "tagline": "深海夜蓝 × 珊瑚绯红 × 魔晄碧澜",
+      "description": "太阳海岸深海夜蓝菜单搭配珊瑚绯红主色与魔晄碧澜代码高亮，呈现月夜栈桥与灯串海风度假氛围。",
+      "tags": ["游戏", "海边", "泳装"],
+      "themeFile": "themes/ff7-tifa-swimsuit.json",
+      "logo": "assets/logo.svg"
+    },
+    {
+      "id": "kof-shermie-swimsuit",
+      "pluginName": "kof-shermie-swimsuit-theme",
+      "pluginDir": "plugins/kof-shermie-swimsuit-theme",
+      "title": "夏尔米 · 雷夜海滨",
+      "englishTitle": "KOF Shermie Swimsuit",
+      "series": "拳皇",
+      "tagline": "午夜紫晶 × 玫红花边 × 幻紫星光",
+      "description": "午夜紫晶菜单搭配玫红花边主色与幻紫星光代码高亮，呈现月夜海滨木屋与酒红长发魅惑度假氛围。",
+      "tags": ["格斗", "海边", "泳装"],
+      "themeFile": "themes/kof-shermie-swimsuit.json",
+      "logo": "assets/logo.svg"
+    },
+    {
+      "id": "kof-mai-swimsuit",
+      "pluginName": "kof-mai-swimsuit-theme",
+      "pluginDir": "plugins/kof-mai-swimsuit-theme",
+      "title": "不知火舞 · 红炎海滩",
+      "englishTitle": "KOF Mai Swimsuit",
+      "series": "拳皇",
+      "tagline": "绯暗夜幕 × 朱红花蝶扇 × 暖灯流金",
+      "description": "绯暗夜幕菜单搭配朱红花蝶扇主色与暖灯流金代码高亮，呈现月夜祭典暖灯与红纱海滩度假氛围。",
+      "tags": ["格斗", "海边", "泳装"],
+      "themeFile": "themes/kof-mai-swimsuit.json",
+      "logo": "assets/logo.svg"
     }
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "id": "kof-mai-swimsuit",
+  "label": "不知火舞 · 泳装 (KOF Mai Swimsuit)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1a1014",
+    "foreground": "#faf1ef",
+    "primary": "#ff6b6b",
+    "primaryForeground": "#220708",
+    "codeForeground": "#ffd175",
+    "sidebar": "#26161c",
+    "card": "#321d25",
+    "homeGlow": "#ff6b6b38",
+    "border": "#ffd17536",
+    "cardBorder": "#ff6b6b61",
+    "link": "#84d4ff",
+    "success": "#84e8ba",
+    "warning": "#ffd175",
+    "error": "#ff7385",
+    "sidebarStrong": "#160d10",
+    "cardStrong": "#3d232d",
+    "borderStrong": "#ffd17554",
+    "cardBorderStrong": "#ff6b6b85"
+  },
+  "syntax": {
+    "comment": "#b0949a",
+    "punctuation": "#ccb0b6",
+    "property": "#84d4ff",
+    "deleted": "#ff7385",
+    "inserted": "#84e8ba",
+    "tag": "#ff6b6b",
+    "constant": "#d6b8ff",
+    "number": "#ffd175",
+    "string": "#94f0c4",
+    "attrName": "#ffd175",
+    "builtin": "#7ee3e8",
+    "operator": "#ff6b6b",
+    "variable": "#faf1ef",
+    "attrValue": "#94f0c4",
+    "keyword": "#ff8c8c",
+    "function": "#84d4ff",
+    "className": "#ffe09e",
+    "regex": "#ffb499"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}
