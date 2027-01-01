@@ -360,6 +360,45 @@
       "tags": ["经典", "游戏", "暗黑"],
       "themeFile": "themes/re-ada-wong.json",
       "logo": "assets/logo.svg"
+    },
+    {
+      "id": "doax-nyotengu",
+      "pluginName": "doax-nyotengu-theme",
+      "pluginDir": "plugins/doax-nyotengu-theme",
+      "title": "女天狗",
+      "englishTitle": "DOAX Nyotengu",
+      "series": "死或生沙滩排球",
+      "tagline": "月夜鸦羽靛紫 × 绯红折扇 × 暮紫星辉",
+      "description": "月夜鸦羽深靛紫菜单搭配绯红折扇主色与暮紫星辉代码高亮，呈现维纳斯群岛月夜海滩与天狗羽翼氛围。",
+      "tags": ["游戏", "海边", "月夜"],
+      "themeFile": "themes/doax-nyotengu.json",
+      "logo": "assets/logo.svg"
+    },
+    {
+      "id": "doax-momiji",
+      "pluginName": "doax-momiji-theme",
+      "pluginDir": "plugins/doax-momiji-theme",
+      "title": "红叶",
+      "englishTitle": "DOAX Momiji",
+      "series": "死或生沙滩排球",
+      "tagline": "暗红枫夜 × 珊瑚枫红 × 灯火鎏金",
+      "description": "暗红枫夜菜单搭配珊瑚枫红主色与灯火鎏金代码高亮，呈现维纳斯群岛暮枫海湾与温柔月夜氛围。",
+      "tags": ["游戏", "海边", "治愈"],
+      "themeFile": "themes/doax-momiji.json",
+      "logo": "assets/logo.svg"
+    },
+    {
+      "id": "doax-leifang",
+      "pluginName": "doax-leifang-theme",
+      "pluginDir": "plugins/doax-leifang-theme",
+      "title": "雷芳",
+      "englishTitle": "DOAX Leifang",
+      "series": "死或生沙滩排球",
+      "tagline": "星海宝蓝 × 织锦鎏金 × 碧澜青绿",
+      "description": "星海宝蓝菜单搭配织锦鎏金主色与碧澜青绿代码高亮，呈现维纳斯群岛月夜碧海与暖灯度假氛围。",
+      "tags": ["游戏", "海边", "星光"],
+      "themeFile": "themes/doax-leifang.json",
+      "logo": "assets/logo.svg"
     }
   ]
 }

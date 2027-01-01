@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f06c8e" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#f06c8e" stop-opacity="0.24"/>
+      <stop offset="56%" stop-color="#cfa8ff" stop-opacity="0.20"/>
+      <stop offset="86%" stop-color="#ffd47a" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f06c8e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cfa8ff" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#cfa8ff" stop-opacity="0.22"/>
+      <stop offset="58%" stop-color="#f06c8e" stop-opacity="0.22"/>
+      <stop offset="86%" stop-color="#cfa8ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#cfa8ff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="feather">
+      <path d="M0 -11 C-4 -6 -5 3 0 11 C5 3 4 -6 0 -11 Z"/>
+    </g>
+    <style>
+      .twinkle-a { animation: glow 6.6s ease-in-out infinite; }
+      .twinkle-b { animation: glow 8.4s ease-in-out infinite 2s; }
+      @keyframes glow { 0%, 100% { opacity: 0.24; } 50% { opacity: 0.56; } }
+      @media (prefers-reduced-motion: reduce) { .twinkle-a, .twinkle-b { animation: none !important; } }
+    </style>
+  </defs>
+  <rect x="1.5" y="0" width="1.8" height="1000" fill="url(#leftGlow)"/>
+  <rect x="956.7" y="0" width="1.8" height="1000" fill="url(#rightGlow)"/>
+  <use href="#feather" transform="translate(28, 134) rotate(22) scale(0.95)" fill="#f06c8e" fill-opacity="0.40"/>
+  <path d="M8 240 C26 282 12 326 26 368" fill="none" stroke="#cfa8ff" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.30"/>
+  <circle class="twinkle-a" cx="22" cy="510" r="2.2" fill="#ffd47a" fill-opacity="0.48"/>
+  <use href="#feather" transform="translate(30, 700) rotate(-24) scale(0.9)" fill="#cfa8ff" fill-opacity="0.36"/>
+  <circle class="twinkle-b" cx="24" cy="884" r="2.0" fill="#f06c8e" fill-opacity="0.46"/>
+  <circle class="twinkle-b" cx="932" cy="122" r="2.1" fill="#ffd47a" fill-opacity="0.48"/>
+  <path d="M952 290 C932 334 948 380 930 426" fill="none" stroke="#f06c8e" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.30"/>
+  <use href="#feather" transform="translate(928, 566) rotate(20) scale(0.95)" fill="#f06c8e" fill-opacity="0.38"/>
+  <circle class="twinkle-a" cx="936" cy="760" r="2.2" fill="#cfa8ff" fill-opacity="0.46"/>
+  <use href="#feather" transform="translate(926, 900) rotate(-20) scale(0.88)" fill="#ffd47a" fill-opacity="0.34"/>
+</svg>

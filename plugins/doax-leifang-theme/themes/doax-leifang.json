@@ -1,0 +1,62 @@
+{
+  "id": "doax-leifang",
+  "label": "雷芳 (DOAX Leifang)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0f1722",
+    "foreground": "#eef5fa",
+    "primary": "#ffcb6b",
+    "primaryForeground": "#1f1404",
+    "codeForeground": "#7ce6dc",
+    "sidebar": "#162233",
+    "card": "#1e2d44",
+    "homeGlow": "#ffcb6b36",
+    "border": "#7ce6dc36",
+    "cardBorder": "#ffcb6b5e",
+    "link": "#85c9ff",
+    "success": "#82e8b8",
+    "warning": "#ffcb6b",
+    "error": "#ff7c8c",
+    "sidebarStrong": "#0c131d",
+    "cardStrong": "#253854",
+    "borderStrong": "#7ce6dc54",
+    "cardBorderStrong": "#ffcb6b85"
+  },
+  "syntax": {
+    "comment": "#8fa6bf",
+    "punctuation": "#acc0d6",
+    "property": "#85c9ff",
+    "deleted": "#ff7c8c",
+    "inserted": "#82e8b8",
+    "tag": "#ffcb6b",
+    "constant": "#d4b8ff",
+    "number": "#ffcb6b",
+    "string": "#94f0cc",
+    "attrName": "#ffcb6b",
+    "builtin": "#7ce6dc",
+    "operator": "#ff9ea8",
+    "variable": "#eef5fa",
+    "attrValue": "#94f0cc",
+    "keyword": "#ffcb6b",
+    "function": "#7ce6dc",
+    "className": "#ffe39e",
+    "regex": "#85c9ff"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

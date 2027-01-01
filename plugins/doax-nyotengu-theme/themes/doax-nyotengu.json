@@ -1,0 +1,62 @@
+{
+  "id": "doax-nyotengu",
+  "label": "女天狗 (DOAX Nyotengu)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#14101f",
+    "foreground": "#f5effa",
+    "primary": "#f06c8e",
+    "primaryForeground": "#1f070f",
+    "codeForeground": "#cfa8ff",
+    "sidebar": "#1d162e",
+    "card": "#261d3b",
+    "homeGlow": "#f06c8e38",
+    "border": "#cfa8ff36",
+    "cardBorder": "#f06c8e61",
+    "link": "#8ac8ff",
+    "success": "#82e8c0",
+    "warning": "#ffd47a",
+    "error": "#ff7a8a",
+    "sidebarStrong": "#120d1c",
+    "cardStrong": "#30244a",
+    "borderStrong": "#cfa8ff54",
+    "cardBorderStrong": "#f06c8e85"
+  },
+  "syntax": {
+    "comment": "#9e92b8",
+    "punctuation": "#bcb1d4",
+    "property": "#8ac8ff",
+    "deleted": "#ff7a8a",
+    "inserted": "#82e8c0",
+    "tag": "#f06c8e",
+    "constant": "#cfa8ff",
+    "number": "#ffd47a",
+    "string": "#94f0cc",
+    "attrName": "#ffd47a",
+    "builtin": "#8be6f0",
+    "operator": "#f06c8e",
+    "variable": "#f5effa",
+    "attrValue": "#94f0cc",
+    "keyword": "#ff8cad",
+    "function": "#8ac8ff",
+    "className": "#ffe29e",
+    "regex": "#cfa8ff"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

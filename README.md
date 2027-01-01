@@ -2,7 +2,7 @@
 
 [![GitHub Pages](https://img.shields.io/badge/Live_Preview-GitHub_Pages-39c5bb?style=flat-square)](https://ahao430.github.io/my-antigravity-themes/)
 [![Architecture](https://img.shields.io/badge/Architecture-Multi--Plugin_Monorepo-7ec4ff?style=flat-square)](#目录结构)
-[![Themes](https://img.shields.io/badge/Themes-27_Dark_Anime-f497ba?style=flat-square)](#主题一览)
+[![Themes](https://img.shields.io/badge/Themes-30_Dark_Anime-f497ba?style=flat-square)](#主题一览)
 
 面向 **Antigravity** 的深色二次元主题仓库（**方案 B：多插件 Monorepo**）。
 
@@ -43,6 +43,9 @@
 | <img src="plugins/ff7-tifa-theme/assets/home-wallpaper.jpg" width="190" alt="蒂法"> | **蒂法** | `ff7-tifa-theme` | 最终幻想 VII | 暗炭钢蓝 `#1b1c26` · 第七天堂绯红 `#ff6e7a` · 魔晄翡翠 `#72ebc4` |
 | <img src="plugins/ff7-aerith-theme/assets/home-wallpaper.jpg" width="190" alt="爱丽丝"> | **爱丽丝** | `ff7-aerith-theme` | 最终幻想 VII | 生命之泉暮青 `#16242b` · 粉红缎带 `#ff94b8` · 魔晄碧绿 `#76f0c2` |
 | <img src="plugins/re-ada-wong-theme/assets/home-wallpaper.jpg" width="190" alt="艾达·王"> | **艾达·王** | `re-ada-wong-theme` | 生化危机 | 哥特暗炭 `#1f161a` · 标志绯红 `#ff6b7a` · 战术琥珀金 `#ffcb77` |
+| <img src="plugins/doax-nyotengu-theme/assets/home-wallpaper.jpg" width="190" alt="女天狗"> | **女天狗** | `doax-nyotengu-theme` | 死或生沙滩排球 | 鸦羽靛紫 `#1d162e` · 绯红折扇 `#f06c8e` · 暮紫星辉 `#cfa8ff` |
+| <img src="plugins/doax-momiji-theme/assets/home-wallpaper.jpg" width="190" alt="红叶"> | **红叶** | `doax-momiji-theme` | 死或生沙滩排球 | 暗红枫夜 `#25191d` · 珊瑚枫红 `#ff7e6b` · 灯火鎏金 `#ffd27d` |
+| <img src="plugins/doax-leifang-theme/assets/home-wallpaper.jpg" width="190" alt="雷芳"> | **雷芳** | `doax-leifang-theme` | 死或生沙滩排球 | 星海宝蓝 `#162233` · 织锦鎏金 `#ffcb6b` · 碧澜青绿 `#7ce6dc` |
 
 ---
 
@@ -138,7 +141,10 @@ my-antigravity-themes/
 │   ├── doa-kasumi-theme/
 │   ├── ff7-tifa-theme/
 │   ├── ff7-aerith-theme/
-│   └── re-ada-wong-theme/
+│   ├── re-ada-wong-theme/
+│   ├── doax-nyotengu-theme/
+│   ├── doax-momiji-theme/
+│   └── doax-leifang-theme/
 ├── scripts/
 │   ├── install.sh                 # macOS / Linux 安装、更新、卸载脚本
 │   └── install.ps1                # Windows PowerShell 安装、卸载脚本
