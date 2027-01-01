@@ -2,7 +2,7 @@
 
 [![GitHub Pages](https://img.shields.io/badge/Live_Preview-GitHub_Pages-39c5bb?style=flat-square)](https://ahao430.github.io/my-antigravity-themes/)
 [![Architecture](https://img.shields.io/badge/Architecture-Multi--Plugin_Monorepo-7ec4ff?style=flat-square)](#目录结构)
-[![Themes](https://img.shields.io/badge/Themes-15_Dark_Anime-f497ba?style=flat-square)](#主题一览)
+[![Themes](https://img.shields.io/badge/Themes-27_Dark_Anime-f497ba?style=flat-square)](#主题一览)
 
 面向 **Antigravity** 的深色二次元主题仓库（**方案 B：多插件 Monorepo**）。
 
@@ -31,6 +31,18 @@
 | <img src="plugins/kof-athena-asamiya-theme/assets/home-wallpaper.jpg" width="190" alt="麻宫雅典娜"> | **麻宫雅典娜** | `kof-athena-asamiya-theme` | 拳皇 | 星夜紫 `#1c1736` · 超能幻紫 `#d98cff` · 星光青 `#8be6ff` |
 | <img src="plugins/doax-misaki-theme/assets/home-wallpaper.jpg" width="190" alt="海咲"> | **海咲** | `doax-misaki-theme` | 死或生沙滩排球 | 深海蓝 `#132333` · 珊瑚橘 `#ff9c7a` · 海浪青 `#74ebe5` |
 | <img src="plugins/quints-miku-nakano-theme/assets/home-wallpaper.jpg" width="190" alt="中野三玖"> | **中野三玖** | `quints-miku-nakano-theme` | 五等分的花嫁 | 深海蓝 `#132036` · 晴蓝 `#6cb8ff` · 抹茶薄荷 `#85ebc0` |
+| <img src="plugins/k-on-theme/assets/home-wallpaper.jpg" width="190" alt="轻音少女"> | **轻音少女** | `k-on-theme` | 轻音少女 | 咖啡深棕 `#221a18` · 琥珀橙 `#ff9e6d` · 草莓粉 `#ffb3c6` |
+| <img src="plugins/girls-last-tour-theme/assets/home-wallpaper.jpg" width="190" alt="少女终末旅行"> | **少女终末旅行** | `girls-last-tour-theme` | 少女终末旅行 | 废土青灰 `#181f24` · 军绿微光 `#c8d6a3` · 暖灯琥珀 `#f5cb86` |
+| <img src="plugins/sailor-moon-theme/assets/home-wallpaper.jpg" width="190" alt="美少女战士"> | **美少女战士** | `sailor-moon-theme` | 美少女战士 | 皇家星穹 `#171a38` · 新月流金 `#ffd86b` · 幻彩玫瑰 `#ff94c8` |
+| <img src="plugins/shakugan-no-shana-theme/assets/home-wallpaper.jpg" width="190" alt="灼眼的夏娜"> | **灼眼的夏娜** | `shakugan-no-shana-theme` | 灼眼的夏娜 | 封绝暗绯 `#24151a` · 炎发绯红 `#ff6b63` · 火粉金 `#ffc875` |
+| <img src="plugins/gintama-theme/assets/home-wallpaper.jpg" width="190" alt="银魂"> | **银魂** | `gintama-theme` | 银魂 | 午夜靛蓝 `#161e30` · 晴空蓝 `#82caff` · 草莓粉 `#ffa3bf` |
+| <img src="plugins/slayers-lina-theme/assets/home-wallpaper.jpg" width="190" alt="秀逗魔导士 · 丽娜"> | **秀逗魔导士 · 丽娜** | `slayers-lina-theme` | 秀逗魔导士 | 奥术暮紫 `#22172e` · 龙破斩红莲 `#ff7b72` · 符文金 `#ffd470` |
+| <img src="plugins/sakura-wars-shinguji-theme/assets/home-wallpaper.jpg" width="190" alt="真宫寺樱"> | **真宫寺樱** | `sakura-wars-shinguji-theme` | 樱花大战 | 大正暮紫 `#231829` · 帝剧樱粉 `#ff8fb8` · 纸灯流金 `#ffd17a` |
+| <img src="plugins/eromanga-sensei-theme/assets/home-wallpaper.jpg" width="190" alt="埃罗芒阿老师"> | **埃罗芒阿老师** | `eromanga-sensei-theme` | 埃罗芒阿老师 | 画室粉靛 `#1b1d33` · 纱雾柔粉 `#ff9ec7` · 薄荷青 `#7ee8e0` |
+| <img src="plugins/doa-kasumi-theme/assets/home-wallpaper.jpg" width="190" alt="死或生 · 霞"> | **死或生 · 霞** | `doa-kasumi-theme` | 死或生 | 忍道宝蓝 `#142034` · 雾幻苍蓝 `#6ec2ff` · 夜樱粉 `#ff9ec0` |
+| <img src="plugins/ff7-tifa-theme/assets/home-wallpaper.jpg" width="190" alt="蒂法"> | **蒂法** | `ff7-tifa-theme` | 最终幻想 VII | 暗炭钢蓝 `#1b1c26` · 第七天堂绯红 `#ff6e7a` · 魔晄翡翠 `#72ebc4` |
+| <img src="plugins/ff7-aerith-theme/assets/home-wallpaper.jpg" width="190" alt="爱丽丝"> | **爱丽丝** | `ff7-aerith-theme` | 最终幻想 VII | 生命之泉暮青 `#16242b` · 粉红缎带 `#ff94b8` · 魔晄碧绿 `#76f0c2` |
+| <img src="plugins/re-ada-wong-theme/assets/home-wallpaper.jpg" width="190" alt="艾达·王"> | **艾达·王** | `re-ada-wong-theme` | 生化危机 | 哥特暗炭 `#1f161a` · 标志绯红 `#ff6b7a` · 战术琥珀金 `#ffcb77` |
 
 ---
 
@@ -114,7 +126,19 @@ my-antigravity-themes/
 │   ├── kof-mai-shiranui-theme/
 │   ├── kof-athena-asamiya-theme/
 │   ├── doax-misaki-theme/
-│   └── quints-miku-nakano-theme/
+│   ├── quints-miku-nakano-theme/
+│   ├── k-on-theme/
+│   ├── girls-last-tour-theme/
+│   ├── sailor-moon-theme/
+│   ├── shakugan-no-shana-theme/
+│   ├── gintama-theme/
+│   ├── slayers-lina-theme/
+│   ├── sakura-wars-shinguji-theme/
+│   ├── eromanga-sensei-theme/
+│   ├── doa-kasumi-theme/
+│   ├── ff7-tifa-theme/
+│   ├── ff7-aerith-theme/
+│   └── re-ada-wong-theme/
 ├── scripts/
 │   ├── install.sh                 # macOS / Linux 安装、更新、卸载脚本
 │   └── install.ps1                # Windows PowerShell 安装、卸载脚本

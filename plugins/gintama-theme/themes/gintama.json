@@ -1,0 +1,62 @@
+{
+  "id": "gintama",
+  "label": "银魂 (Gintama)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101521",
+    "foreground": "#eef4fa",
+    "primary": "#82caff",
+    "primaryForeground": "#0a1421",
+    "codeForeground": "#ffa3bf",
+    "link": "#82caff",
+    "sidebar": "#161e30",
+    "card": "#1d2840",
+    "homeGlow": "#82caff38",
+    "border": "#82caff38",
+    "cardBorder": "#82caff61",
+    "success": "#82ebc2",
+    "warning": "#ffd178",
+    "error": "#ff8095",
+    "sidebarStrong": "#0c101a",
+    "cardStrong": "#253352",
+    "borderStrong": "#82caff54",
+    "cardBorderStrong": "#82caff85"
+  },
+  "syntax": {
+    "comment": "#8a9ec2",
+    "punctuation": "#a8b9d9",
+    "property": "#82caff",
+    "deleted": "#ff8095",
+    "inserted": "#82ebc2",
+    "tag": "#82caff",
+    "constant": "#ccb5ff",
+    "number": "#ffd178",
+    "string": "#94f0ca",
+    "attrName": "#ffd178",
+    "builtin": "#7ee3eb",
+    "operator": "#ffa3bf",
+    "variable": "#eef4fa",
+    "attrValue": "#94f0ca",
+    "keyword": "#ffa3bf",
+    "function": "#82caff",
+    "className": "#ffe099",
+    "regex": "#82caff"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

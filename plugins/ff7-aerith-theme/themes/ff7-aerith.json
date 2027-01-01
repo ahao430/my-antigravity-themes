@@ -1,0 +1,62 @@
+{
+  "id": "ff7-aerith",
+  "label": "爱丽丝 (FF7 Aerith)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#10191e",
+    "foreground": "#eff6f4",
+    "primary": "#ff94b8",
+    "primaryForeground": "#1f0b13",
+    "codeForeground": "#76f0c2",
+    "link": "#8cd4ff",
+    "sidebar": "#16242b",
+    "card": "#1e3038",
+    "homeGlow": "#76f0c233",
+    "border": "#ff94b838",
+    "cardBorder": "#ff94b861",
+    "success": "#76f0c2",
+    "warning": "#ffe082",
+    "error": "#ff8299",
+    "sidebarStrong": "#0c1317",
+    "cardStrong": "#263c47",
+    "borderStrong": "#ff94b854",
+    "cardBorderStrong": "#ff94b885"
+  },
+  "syntax": {
+    "comment": "#8ca8b0",
+    "punctuation": "#aac4cc",
+    "property": "#8cd4ff",
+    "deleted": "#ff8299",
+    "inserted": "#76f0c2",
+    "tag": "#ff94b8",
+    "constant": "#ccb8ff",
+    "number": "#ffe082",
+    "string": "#94f2ce",
+    "attrName": "#ffe082",
+    "builtin": "#7ee6e8",
+    "operator": "#ff94b8",
+    "variable": "#eff6f4",
+    "attrValue": "#94f2ce",
+    "keyword": "#ffa6c4",
+    "function": "#8cd4ff",
+    "className": "#ffe89e",
+    "regex": "#76f0c2"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

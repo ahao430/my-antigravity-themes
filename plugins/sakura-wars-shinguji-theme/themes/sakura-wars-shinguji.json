@@ -1,0 +1,62 @@
+{
+  "id": "sakura-wars-shinguji",
+  "label": "真宫寺樱 (Sakura Wars)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#18111c",
+    "foreground": "#f8eef4",
+    "primary": "#ff8fb8",
+    "primaryForeground": "#1f0b14",
+    "codeForeground": "#ffd17a",
+    "link": "#9bc4ff",
+    "sidebar": "#231829",
+    "card": "#2e2036",
+    "homeGlow": "#ff8fb838",
+    "border": "#ff8fb838",
+    "cardBorder": "#ff8fb861",
+    "success": "#86e8bc",
+    "warning": "#ffd17a",
+    "error": "#ff7d96",
+    "sidebarStrong": "#120d16",
+    "cardStrong": "#392842",
+    "borderStrong": "#ff8fb854",
+    "cardBorderStrong": "#ff8fb885"
+  },
+  "syntax": {
+    "comment": "#a893b0",
+    "punctuation": "#c4b1cc",
+    "property": "#9bc4ff",
+    "deleted": "#ff7d96",
+    "inserted": "#86e8bc",
+    "tag": "#ff8fb8",
+    "constant": "#d6b8ff",
+    "number": "#ffd17a",
+    "string": "#94edb8",
+    "attrName": "#ffd17a",
+    "builtin": "#85dce8",
+    "operator": "#ff8fb8",
+    "variable": "#f8eef4",
+    "attrValue": "#94edb8",
+    "keyword": "#ff9ec2",
+    "function": "#9bc4ff",
+    "className": "#ffe099",
+    "regex": "#ffd17a"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

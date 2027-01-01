@@ -1,0 +1,62 @@
+{
+  "id": "girls-last-tour",
+  "label": "少女终末旅行 (Girls' Last Tour)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#121619",
+    "foreground": "#eef2f0",
+    "primary": "#c8d6a3",
+    "primaryForeground": "#10160d",
+    "codeForeground": "#f5cb86",
+    "link": "#8ecbe8",
+    "sidebar": "#181f24",
+    "card": "#202a30",
+    "homeGlow": "#c8d6a333",
+    "border": "#c8d6a333",
+    "cardBorder": "#c8d6a359",
+    "success": "#8de3b5",
+    "warning": "#f5cb86",
+    "error": "#ff8787",
+    "sidebarStrong": "#0e1214",
+    "cardStrong": "#28343c",
+    "borderStrong": "#c8d6a350",
+    "cardBorderStrong": "#c8d6a380"
+  },
+  "syntax": {
+    "comment": "#8fa3ad",
+    "punctuation": "#adbfc7",
+    "property": "#8ecbe8",
+    "deleted": "#ff8787",
+    "inserted": "#8de3b5",
+    "tag": "#c8d6a3",
+    "constant": "#c4b8f0",
+    "number": "#f5cb86",
+    "string": "#9ae8bc",
+    "attrName": "#f5cb86",
+    "builtin": "#85dce0",
+    "operator": "#e0c294",
+    "variable": "#eef2f0",
+    "attrValue": "#9ae8bc",
+    "keyword": "#d8c89e",
+    "function": "#8ecbe8",
+    "className": "#f7d99c",
+    "regex": "#c8d6a3"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

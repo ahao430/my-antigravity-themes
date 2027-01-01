@@ -1,0 +1,62 @@
+{
+  "id": "re-ada-wong",
+  "label": "艾达·王 (RE Ada Wong)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#141013",
+    "foreground": "#f5eff1",
+    "primary": "#ff6b7a",
+    "primaryForeground": "#1f070a",
+    "codeForeground": "#ffcb77",
+    "link": "#85d2ff",
+    "sidebar": "#1f161a",
+    "card": "#2a1d22",
+    "homeGlow": "#ff6b7a38",
+    "border": "#ff6b7a38",
+    "cardBorder": "#ff6b7a61",
+    "success": "#82e8b8",
+    "warning": "#ffcb77",
+    "error": "#ff7585",
+    "sidebarStrong": "#0f0c0e",
+    "cardStrong": "#36252c",
+    "borderStrong": "#ff6b7a54",
+    "cardBorderStrong": "#ff6b7a85"
+  },
+  "syntax": {
+    "comment": "#a89098",
+    "punctuation": "#c4adb5",
+    "property": "#85d2ff",
+    "deleted": "#ff7585",
+    "inserted": "#82e8b8",
+    "tag": "#ff6b7a",
+    "constant": "#d2b5ff",
+    "number": "#ffcb77",
+    "string": "#94edb8",
+    "attrName": "#ffcb77",
+    "builtin": "#7ee3eb",
+    "operator": "#ff6b7a",
+    "variable": "#f5eff1",
+    "attrValue": "#94edb8",
+    "keyword": "#ff8596",
+    "function": "#85d2ff",
+    "className": "#ffda94",
+    "regex": "#ffcb77"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

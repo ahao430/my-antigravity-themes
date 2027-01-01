@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff9e6d" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#ff9e6d" stop-opacity="0.26"/>
+      <stop offset="56%" stop-color="#ffb3c6" stop-opacity="0.20"/>
+      <stop offset="86%" stop-color="#ff9e6d" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ff9e6d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffb3c6" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#ffb3c6" stop-opacity="0.20"/>
+      <stop offset="58%" stop-color="#ff9e6d" stop-opacity="0.24"/>
+      <stop offset="86%" stop-color="#ffb3c6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffb3c6" stop-opacity="0"/>
+    </linearGradient>
+    <g id="motif"><path d="M-3,6 C-3,2 3,2 3,6 C3,9 -3,9 -3,6 Z M2,6 L2,-7 L8,-9" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <style>
+      .pulse-a { animation: glowPulse 6.4s ease-in-out infinite; }
+      .pulse-b { animation: glowPulse 8.2s ease-in-out infinite 2s; }
+      @keyframes glowPulse {
+        0%, 100% { opacity: 0.24; }
+        50% { opacity: 0.56; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-a, .pulse-b { animation: none !important; }
+      }
+    </style>
+  </defs>
+  <rect x="1.5" y="0" width="1.8" height="1000" fill="url(#leftGlow)"/>
+  <rect x="956.7" y="0" width="1.8" height="1000" fill="url(#rightGlow)"/>
+  <use href="#motif" class="pulse-a" transform="translate(26, 142)" stroke="#ff9e6d" stroke-opacity="0.44"/>
+  <path d="M8 292 C28 332 10 376 26 418" fill="none" stroke="#ffb3c6" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.32"/>
+  <circle class="pulse-b" cx="22" cy="566" r="2.2" fill="#ffb3c6" fill-opacity="0.48"/>
+  <use href="#motif" class="pulse-b" transform="translate(30, 742) scale(0.9)" stroke="#ffb3c6" stroke-opacity="0.38"/>
+  <circle class="pulse-a" cx="24" cy="906" r="2.0" fill="#ff9e6d" fill-opacity="0.44"/>
+  <circle class="pulse-b" cx="932" cy="120" r="2.1" fill="#ff9e6d" fill-opacity="0.46"/>
+  <use href="#motif" class="pulse-a" transform="translate(932, 306) scale(0.95)" stroke="#ffb3c6" stroke-opacity="0.40"/>
+  <path d="M952 468 C932 510 948 554 930 598" fill="none" stroke="#ff9e6d" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.30"/>
+  <circle class="pulse-a" cx="936" cy="756" r="2.2" fill="#ffb3c6" fill-opacity="0.46"/>
+  <use href="#motif" class="pulse-b" transform="translate(928, 902) scale(0.9)" stroke="#ff9e6d" stroke-opacity="0.40"/>
+</svg>

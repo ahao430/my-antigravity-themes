@@ -1,0 +1,62 @@
+{
+  "id": "eromanga-sensei",
+  "label": "埃罗芒阿老师 (Eromanga Sensei)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#131424",
+    "foreground": "#f2f2fa",
+    "primary": "#ff9ec7",
+    "primaryForeground": "#1c0c15",
+    "codeForeground": "#7ee8e0",
+    "link": "#b8b0ff",
+    "sidebar": "#1b1d33",
+    "card": "#232642",
+    "homeGlow": "#ff9ec738",
+    "border": "#ff9ec738",
+    "cardBorder": "#ff9ec761",
+    "success": "#7ee8e0",
+    "warning": "#ffd685",
+    "error": "#ff829e",
+    "sidebarStrong": "#0e0f1c",
+    "cardStrong": "#2c3052",
+    "borderStrong": "#ff9ec754",
+    "cardBorderStrong": "#ff9ec785"
+  },
+  "syntax": {
+    "comment": "#9699bf",
+    "punctuation": "#b4b7d9",
+    "property": "#b8b0ff",
+    "deleted": "#ff829e",
+    "inserted": "#7ee8e0",
+    "tag": "#ff9ec7",
+    "constant": "#d4b8ff",
+    "number": "#ffd685",
+    "string": "#8ef0d8",
+    "attrName": "#ffd685",
+    "builtin": "#7ee8e0",
+    "operator": "#ff9ec7",
+    "variable": "#f2f2fa",
+    "attrValue": "#8ef0d8",
+    "keyword": "#ff9ec7",
+    "function": "#b8b0ff",
+    "className": "#ffe29e",
+    "regex": "#7ee8e0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "doa-kasumi",
+  "label": "死或生 · 霞 (DOA Kasumi)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e1624",
+    "foreground": "#edf4fc",
+    "primary": "#6ec2ff",
+    "primaryForeground": "#081524",
+    "codeForeground": "#ff9ec0",
+    "link": "#82ccff",
+    "sidebar": "#142034",
+    "card": "#1b2b45",
+    "homeGlow": "#6ec2ff38",
+    "border": "#6ec2ff38",
+    "cardBorder": "#6ec2ff61",
+    "success": "#82ebc0",
+    "warning": "#ffd680",
+    "error": "#ff8099",
+    "sidebarStrong": "#0a101c",
+    "cardStrong": "#223657",
+    "borderStrong": "#6ec2ff54",
+    "cardBorderStrong": "#6ec2ff85"
+  },
+  "syntax": {
+    "comment": "#89a1c4",
+    "punctuation": "#a6bddb",
+    "property": "#82ccff",
+    "deleted": "#ff8099",
+    "inserted": "#82ebc0",
+    "tag": "#6ec2ff",
+    "constant": "#c9b5ff",
+    "number": "#ffd680",
+    "string": "#94f0ca",
+    "attrName": "#ffd680",
+    "builtin": "#7ee3eb",
+    "operator": "#ff9ec0",
+    "variable": "#edf4fc",
+    "attrValue": "#94f0ca",
+    "keyword": "#ff9ec0",
+    "function": "#82ccff",
+    "className": "#ffe099",
+    "regex": "#6ec2ff"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

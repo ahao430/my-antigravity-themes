@@ -1,0 +1,62 @@
+{
+  "id": "sailor-moon",
+  "label": "美少女战士 (Sailor Moon)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101226",
+    "foreground": "#f2f0fc",
+    "primary": "#ffd86b",
+    "primaryForeground": "#1d1405",
+    "codeForeground": "#ff94c8",
+    "link": "#87d7ff",
+    "sidebar": "#171a38",
+    "card": "#20244a",
+    "homeGlow": "#ffd86b38",
+    "border": "#ffd86b38",
+    "cardBorder": "#ffd86b61",
+    "success": "#84ebc0",
+    "warning": "#ffd86b",
+    "error": "#ff7d9c",
+    "sidebarStrong": "#0c0e1f",
+    "cardStrong": "#282d5c",
+    "borderStrong": "#ffd86b54",
+    "cardBorderStrong": "#ffd86b85"
+  },
+  "syntax": {
+    "comment": "#9399c4",
+    "punctuation": "#b0b5db",
+    "property": "#87d7ff",
+    "deleted": "#ff7d9c",
+    "inserted": "#84ebc0",
+    "tag": "#ff94c8",
+    "constant": "#d2b5ff",
+    "number": "#ffd86b",
+    "string": "#94f0ca",
+    "attrName": "#ffd86b",
+    "builtin": "#80e3f0",
+    "operator": "#ff94c8",
+    "variable": "#f2f0fc",
+    "attrValue": "#94f0ca",
+    "keyword": "#ff94c8",
+    "function": "#87d7ff",
+    "className": "#ffe494",
+    "regex": "#ffd86b"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

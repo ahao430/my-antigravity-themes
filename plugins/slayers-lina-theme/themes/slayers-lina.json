@@ -1,0 +1,62 @@
+{
+  "id": "slayers-lina",
+  "label": "秀逗魔导士 · 丽娜 (Lina Inverse)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#17101f",
+    "foreground": "#f7eef6",
+    "primary": "#ff7b72",
+    "primaryForeground": "#1d090a",
+    "codeForeground": "#ffd470",
+    "link": "#b5a8ff",
+    "sidebar": "#22172e",
+    "card": "#2d1f3d",
+    "homeGlow": "#ff7b7238",
+    "border": "#ff7b7238",
+    "cardBorder": "#ff7b7261",
+    "success": "#82e8b8",
+    "warning": "#ffd470",
+    "error": "#ff7d96",
+    "sidebarStrong": "#120c18",
+    "cardStrong": "#38274d",
+    "borderStrong": "#ff7b7254",
+    "cardBorderStrong": "#ff7b7285"
+  },
+  "syntax": {
+    "comment": "#a391b8",
+    "punctuation": "#bfaecd",
+    "property": "#b5a8ff",
+    "deleted": "#ff7d96",
+    "inserted": "#82e8b8",
+    "tag": "#ff7b72",
+    "constant": "#d4b5ff",
+    "number": "#ffd470",
+    "string": "#94edb8",
+    "attrName": "#ffd470",
+    "builtin": "#85dce8",
+    "operator": "#ff7b72",
+    "variable": "#f7eef6",
+    "attrValue": "#94edb8",
+    "keyword": "#ff91a8",
+    "function": "#b5a8ff",
+    "className": "#ffe094",
+    "regex": "#ffd470"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

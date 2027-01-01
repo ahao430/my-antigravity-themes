@@ -1,0 +1,62 @@
+{
+  "id": "ff7-tifa",
+  "label": "蒂法 (FF7 Tifa)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#13131a",
+    "foreground": "#f2f2f7",
+    "primary": "#ff6e7a",
+    "primaryForeground": "#1f090c",
+    "codeForeground": "#72ebc4",
+    "link": "#89c4ff",
+    "sidebar": "#1b1c26",
+    "card": "#242634",
+    "homeGlow": "#ff6e7a38",
+    "border": "#ff6e7a38",
+    "cardBorder": "#ff6e7a61",
+    "success": "#72ebc4",
+    "warning": "#ffd37a",
+    "error": "#ff7885",
+    "sidebarStrong": "#0e0e14",
+    "cardStrong": "#2d3042",
+    "borderStrong": "#ff6e7a54",
+    "cardBorderStrong": "#ff6e7a85"
+  },
+  "syntax": {
+    "comment": "#9396b0",
+    "punctuation": "#b0b3cc",
+    "property": "#89c4ff",
+    "deleted": "#ff7885",
+    "inserted": "#72ebc4",
+    "tag": "#ff6e7a",
+    "constant": "#c9b5ff",
+    "number": "#ffd37a",
+    "string": "#8ef0cf",
+    "attrName": "#ffd37a",
+    "builtin": "#7ee3eb",
+    "operator": "#ff6e7a",
+    "variable": "#f2f2f7",
+    "attrValue": "#8ef0cf",
+    "keyword": "#ff8596",
+    "function": "#89c4ff",
+    "className": "#ffe099",
+    "regex": "#72ebc4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

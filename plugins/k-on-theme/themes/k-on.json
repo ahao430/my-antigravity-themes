@@ -1,0 +1,62 @@
+{
+  "id": "k-on",
+  "label": "轻音少女 (K-ON!)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#181312",
+    "foreground": "#f7efe8",
+    "primary": "#ff9e6d",
+    "primaryForeground": "#1f0e08",
+    "codeForeground": "#ffb3c6",
+    "sidebar": "#221a18",
+    "card": "#2c211e",
+    "homeGlow": "#ff9e6d38",
+    "border": "#ff9e6d38",
+    "cardBorder": "#ff9e6d61",
+    "link": "#89d2ff",
+    "success": "#88e8b8",
+    "warning": "#ffd57a",
+    "error": "#ff7d85",
+    "sidebarStrong": "#140f0e",
+    "cardStrong": "#362824",
+    "borderStrong": "#ff9e6d54",
+    "cardBorderStrong": "#ff9e6d85"
+  },
+  "syntax": {
+    "comment": "#a6958e",
+    "punctuation": "#c4b3ab",
+    "property": "#89d2ff",
+    "deleted": "#ff7d85",
+    "inserted": "#88e8b8",
+    "tag": "#ff9e6d",
+    "constant": "#d4b8ff",
+    "number": "#ffd57a",
+    "string": "#94edb8",
+    "attrName": "#ffd57a",
+    "builtin": "#7ee3e8",
+    "operator": "#ffb3c6",
+    "variable": "#f7efe8",
+    "attrValue": "#94edb8",
+    "keyword": "#ffb3c6",
+    "function": "#89d2ff",
+    "className": "#ffe09e",
+    "regex": "#ff9e6d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}
