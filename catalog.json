@@ -438,6 +438,45 @@
       "tags": ["格斗", "海边", "泳装"],
       "themeFile": "themes/kof-mai-swimsuit.json",
       "logo": "assets/logo.svg"
+    },
+    {
+      "id": "eva-misato",
+      "pluginName": "eva-misato-theme",
+      "pluginDir": "plugins/eva-misato-theme",
+      "title": "葛城美里",
+      "englishTitle": "EVA Misato",
+      "series": "新世纪福音战士",
+      "tagline": "午夜深紫 × 经典红夹克 × 战术琥珀金",
+      "description": "第 3 新东京市午夜深紫菜单搭配经典红夹克绯红主色与战术琥珀金代码高亮，融入银十字架与暮色天际线意境。",
+      "tags": ["经典", "角色", "机甲"],
+      "themeFile": "themes/eva-misato.json",
+      "logo": "assets/logo.svg"
+    },
+    {
+      "id": "naruto-hinata-swimsuit",
+      "pluginName": "naruto-hinata-swimsuit-theme",
+      "pluginDir": "plugins/naruto-hinata-swimsuit-theme",
+      "title": "日向雏田 · 月夜海滨",
+      "englishTitle": "Naruto Hinata Swimsuit",
+      "series": "火影忍者",
+      "tagline": "星夜靛蓝 × 丁香柔紫 × 月光青蓝",
+      "description": "白眼星夜靛蓝菜单搭配丁香柔紫主色与月光青蓝代码高亮，呈现满月海滨与紫瓣柔风的治愈氛围。",
+      "tags": ["经典", "海边", "泳装"],
+      "themeFile": "themes/naruto-hinata-swimsuit.json",
+      "logo": "assets/logo.svg"
+    },
+    {
+      "id": "umaru-chan",
+      "pluginName": "umaru-chan-theme",
+      "pluginDir": "plugins/umaru-chan-theme",
+      "title": "干物妹小埋",
+      "englishTitle": "Umaru-chan",
+      "series": "干物妹！小埋",
+      "tagline": "可可暗褐 × 仓鼠活力橙 × 薯片暖金",
+      "description": "温暖可可暗褐菜单搭配仓鼠披风活力橙主色与薯片暖金代码高亮，呈现深夜可乐、手柄与仓鼠抱枕的治愈宅家氛围。",
+      "tags": ["番剧", "日常", "治愈"],
+      "themeFile": "themes/umaru-chan.json",
+      "logo": "assets/logo.svg"
     }
   ]
 }

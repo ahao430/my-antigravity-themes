@@ -1,0 +1,62 @@
+{
+  "id": "umaru-chan",
+  "label": "干物妹小埋 (Umaru-chan)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1a1412",
+    "foreground": "#faf2eb",
+    "primary": "#ff9b4a",
+    "primaryForeground": "#220f03",
+    "codeForeground": "#ffe07a",
+    "sidebar": "#261c18",
+    "card": "#33251f",
+    "homeGlow": "#ff9b4a38",
+    "border": "#ffe07a36",
+    "cardBorder": "#ff9b4a61",
+    "link": "#7fd8ff",
+    "success": "#88ebb8",
+    "warning": "#ffe07a",
+    "error": "#ff7888",
+    "sidebarStrong": "#16100e",
+    "cardStrong": "#3e2d26",
+    "borderStrong": "#ffe07a54",
+    "cardBorderStrong": "#ff9b4a85"
+  },
+  "syntax": {
+    "comment": "#ad988e",
+    "punctuation": "#c9b5ab",
+    "property": "#7fd8ff",
+    "deleted": "#ff7888",
+    "inserted": "#88ebb8",
+    "tag": "#ff9b4a",
+    "constant": "#d6b8ff",
+    "number": "#ffe07a",
+    "string": "#94f0c4",
+    "attrName": "#ffe07a",
+    "builtin": "#7ee3e8",
+    "operator": "#ff9b4a",
+    "variable": "#faf2eb",
+    "attrValue": "#94f0c4",
+    "keyword": "#ffb06e",
+    "function": "#7fd8ff",
+    "className": "#ffe899",
+    "regex": "#ffb499"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

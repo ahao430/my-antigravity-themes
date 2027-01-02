@@ -1,0 +1,62 @@
+{
+  "id": "eva-misato",
+  "label": "葛城美里 (EVA Misato)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#141020",
+    "foreground": "#f5effa",
+    "primary": "#f5627b",
+    "primaryForeground": "#22060c",
+    "codeForeground": "#ffb85c",
+    "sidebar": "#1d162e",
+    "card": "#271d3d",
+    "homeGlow": "#f5627b38",
+    "border": "#ffb85c36",
+    "cardBorder": "#f5627b61",
+    "link": "#8ac8ff",
+    "success": "#82e8b8",
+    "warning": "#ffd47a",
+    "error": "#ff6e82",
+    "sidebarStrong": "#110d1c",
+    "cardStrong": "#31244c",
+    "borderStrong": "#ffb85c54",
+    "cardBorderStrong": "#f5627b85"
+  },
+  "syntax": {
+    "comment": "#9e92b8",
+    "punctuation": "#bcb1d4",
+    "property": "#8ac8ff",
+    "deleted": "#ff6e82",
+    "inserted": "#82e8b8",
+    "tag": "#f5627b",
+    "constant": "#cfa8ff",
+    "number": "#ffb85c",
+    "string": "#94f0c4",
+    "attrName": "#ffd47a",
+    "builtin": "#7ee3e8",
+    "operator": "#f5627b",
+    "variable": "#f5effa",
+    "attrValue": "#94f0c4",
+    "keyword": "#ff8599",
+    "function": "#8ac8ff",
+    "className": "#ffe09e",
+    "regex": "#ffb85c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}
