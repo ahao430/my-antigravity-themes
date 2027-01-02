@@ -1,0 +1,62 @@
+{
+  "id": "fate-saber",
+  "label": "Saber (Fate/stay night)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e1526",
+    "foreground": "#f0f5fc",
+    "primary": "#ffd369",
+    "primaryForeground": "#1f1503",
+    "codeForeground": "#7ee8c4",
+    "sidebar": "#15203a",
+    "card": "#1d2b4d",
+    "homeGlow": "#ffd36936",
+    "border": "#7ee8c436",
+    "cardBorder": "#ffd3695e",
+    "link": "#85c9ff",
+    "success": "#7ee8c4",
+    "warning": "#ffd369",
+    "error": "#ff7a8a",
+    "sidebarStrong": "#0b1120",
+    "cardStrong": "#243660",
+    "borderStrong": "#7ee8c454",
+    "cardBorderStrong": "#ffd36985"
+  },
+  "syntax": {
+    "comment": "#8fa4c4",
+    "punctuation": "#aec0db",
+    "property": "#85c9ff",
+    "deleted": "#ff7a8a",
+    "inserted": "#7ee8c4",
+    "tag": "#ffd369",
+    "constant": "#d4b8ff",
+    "number": "#ffd369",
+    "string": "#94f0cc",
+    "attrName": "#ffd369",
+    "builtin": "#7ee8c4",
+    "operator": "#ff9ea8",
+    "variable": "#f0f5fc",
+    "attrValue": "#94f0cc",
+    "keyword": "#ffd369",
+    "function": "#85c9ff",
+    "className": "#ffe69e",
+    "regex": "#7ee8c4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    },
+    "chatColumn": {
+      "src": "assets/column-decor.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

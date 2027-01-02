@@ -477,6 +477,19 @@
       "tags": ["番剧", "日常", "治愈"],
       "themeFile": "themes/umaru-chan.json",
       "logo": "assets/logo.svg"
+    },
+    {
+      "id": "fate-saber",
+      "pluginName": "fate-saber-theme",
+      "pluginDir": "plugins/fate-saber-theme",
+      "title": "Saber",
+      "englishTitle": "Fate Saber",
+      "series": "Fate/stay night",
+      "tagline": "骑士皇家蓝 × 誓约圣剑金 × 阿瓦隆翠绿",
+      "description": "骑士皇家深蓝菜单搭配誓约胜利之剑鎏金主色与阿瓦隆风王翠绿代码高亮，呈现满月星夜与卡美洛剪影意境。",
+      "tags": ["经典", "奇幻", "骑士"],
+      "themeFile": "themes/fate-saber.json",
+      "logo": "assets/logo.svg"
     }
   ]
 }

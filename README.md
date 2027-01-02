@@ -2,7 +2,7 @@
 
 [![GitHub Pages](https://img.shields.io/badge/Live_Preview-GitHub_Pages-39c5bb?style=flat-square)](https://ahao430.github.io/my-antigravity-themes/)
 [![Architecture](https://img.shields.io/badge/Architecture-Multi--Plugin_Monorepo-7ec4ff?style=flat-square)](#目录结构)
-[![Themes](https://img.shields.io/badge/Themes-36_Dark_Anime-f497ba?style=flat-square)](#主题一览)
+[![Themes](https://img.shields.io/badge/Themes-37_Dark_Anime-f497ba?style=flat-square)](#主题一览)
 
 面向 **Antigravity** 的深色二次元主题仓库（**方案 B：多插件 Monorepo**）。
 
@@ -52,6 +52,7 @@
 | <img src="plugins/eva-misato-theme/assets/home-wallpaper.jpg" width="190" alt="葛城美里"> | **葛城美里** | `eva-misato-theme` | 新世纪福音战士 | 午夜深紫 `#1d162e` · 红夹克绯红 `#f5627b` · 战术琥珀金 `#ffb85c` |
 | <img src="plugins/naruto-hinata-swimsuit-theme/assets/home-wallpaper.jpg" width="190" alt="日向雏田 · 月夜海滨"> | **日向雏田 · 月夜海滨** | `naruto-hinata-swimsuit-theme` | 火影忍者 | 星夜靛蓝 `#1a1933` · 丁香柔紫 `#c79eff` · 月光青蓝 `#8be4ff` |
 | <img src="plugins/umaru-chan-theme/assets/home-wallpaper.jpg" width="190" alt="干物妹小埋"> | **干物妹小埋** | `umaru-chan-theme` | 干物妹！小埋 | 可可暗褐 `#261c18` · 仓鼠活力橙 `#ff9b4a` · 薯片暖金 `#ffe07a` |
+| <img src="plugins/fate-saber-theme/assets/home-wallpaper.jpg" width="190" alt="Saber"> | **Saber** | `fate-saber-theme` | Fate/stay night | 皇家深蓝 `#15203a` · 誓约圣剑金 `#ffd369` · 阿瓦隆翠绿 `#7ee8c4` |
 
 ---
 
@@ -156,7 +157,8 @@ my-antigravity-themes/
 │   ├── kof-mai-swimsuit-theme/
 │   ├── eva-misato-theme/
 │   ├── naruto-hinata-swimsuit-theme/
-│   └── umaru-chan-theme/
+│   ├── umaru-chan-theme/
+│   └── fate-saber-theme/
 ├── scripts/
 │   ├── install.sh                 # macOS / Linux 安装、更新、卸载脚本
 │   └── install.ps1                # Windows PowerShell 安装、卸载脚本

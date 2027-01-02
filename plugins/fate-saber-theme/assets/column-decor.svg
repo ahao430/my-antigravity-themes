@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="leftGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd369" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#ffd369" stop-opacity="0.24"/>
+      <stop offset="56%" stop-color="#7ee8c4" stop-opacity="0.20"/>
+      <stop offset="86%" stop-color="#85c9ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffd369" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7ee8c4" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#7ee8c4" stop-opacity="0.22"/>
+      <stop offset="58%" stop-color="#ffd369" stop-opacity="0.22"/>
+      <stop offset="86%" stop-color="#7ee8c4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7ee8c4" stop-opacity="0"/>
+    </linearGradient>
+    <g id="spark">
+      <path d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2 Z"/>
+    </g>
+    <style>
+      .twinkle-a { animation: glow 6.4s ease-in-out infinite; }
+      .twinkle-b { animation: glow 8.2s ease-in-out infinite 2s; }
+      @keyframes glow { 0%, 100% { opacity: 0.24; } 50% { opacity: 0.56; } }
+      @media (prefers-reduced-motion: reduce) { .twinkle-a, .twinkle-b { animation: none !important; } }
+    </style>
+  </defs>
+  <rect x="1.5" y="0" width="1.8" height="1000" fill="url(#leftGlow)"/>
+  <rect x="956.7" y="0" width="1.8" height="1000" fill="url(#rightGlow)"/>
+  <use href="#spark" transform="translate(26, 134) scale(0.9)" fill="#ffd369" fill-opacity="0.44"/>
+  <path d="M8 228 C26 270 10 314 26 356" fill="none" stroke="#7ee8c4" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.32"/>
+  <circle class="twinkle-a" cx="22" cy="498" r="2.2" fill="#ffd369" fill-opacity="0.50"/>
+  <circle class="twinkle-b" cx="24" cy="884" r="2.0" fill="#85c9ff" fill-opacity="0.46"/>
+  <circle class="twinkle-b" cx="932" cy="118" r="2.1" fill="#ffd369" fill-opacity="0.50"/>
+  <path d="M952 292 C932 336 948 382 930 428" fill="none" stroke="#ffd369" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.30"/>
+  <use href="#spark" transform="translate(932, 560) scale(0.9)" fill="#7ee8c4" fill-opacity="0.42"/>
+  <circle class="twinkle-a" cx="936" cy="756" r="2.2" fill="#7ee8c4" fill-opacity="0.48"/>
+</svg>
